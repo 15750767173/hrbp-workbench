@@ -219,7 +219,7 @@
       }
     ],
     "data_through_day": 29,
-    "generated_at": "2026-11-30 10:44",
+    "generated_at": "2026-11-30 11:07",
     "expect_day": 29,
     "dept_last_day": {
       "一部": 29,
@@ -393,7 +393,37 @@
           "pp_group": "一组",
           "sep_net_tc": 65117.65,
           "sep_comm_tc": 5037.32,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 118643.07,
+          "oct_comm_tc": 8299.26,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 208624.42,
+              "comm": 9191.2,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 250254.36,
+              "comm": 23176.91,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 222372.07,
+              "comm": 15029.92,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 65117.65,
+              "comm": 5037.32,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 118643.07,
+              "comm": 8299.26,
+              "bad": false
+            }
+          }
         },
         {
           "name": "吴璐阳",
@@ -429,7 +459,37 @@
           "pp_group": "一组",
           "sep_net_tc": 47254.85,
           "sep_comm_tc": 1490.19,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 34265.68,
+          "oct_comm_tc": 1092.35,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 72597.08,
+              "comm": 3548.74,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 164945.77,
+              "comm": 7047.3,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 61911.89,
+              "comm": 2076.48,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 47254.85,
+              "comm": 1490.19,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 34265.68,
+              "comm": 1092.35,
+              "bad": false
+            }
+          }
         },
         {
           "name": "孙甜甜",
@@ -460,7 +520,17 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "朱叶杰",
@@ -496,7 +566,37 @@
           "pp_group": "一组",
           "sep_net_tc": 116744.94,
           "sep_comm_tc": 4637.25,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 151992.26,
+          "oct_comm_tc": 6456.63,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 237389.3,
+              "comm": 14178.23,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 271717.28,
+              "comm": 12385.9,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 149640.71,
+              "comm": 6282.04,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 116744.94,
+              "comm": 4637.25,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 151992.26,
+              "comm": 6456.63,
+              "bad": false
+            }
+          }
         },
         {
           "name": "汪燕资",
@@ -530,7 +630,37 @@
           "pp_group": "一组",
           "sep_net_tc": 22375.45,
           "sep_comm_tc": 671.26,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 29405.34,
+          "oct_comm_tc": 882.16,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 252015.26,
+              "comm": 15128.91,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 225263.45,
+              "comm": 10063.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 78804.9,
+              "comm": 2752.2,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 22375.45,
+              "comm": 671.26,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 29405.34,
+              "comm": 882.16,
+              "bad": false
+            }
+          }
         },
         {
           "name": "常雨佳",
@@ -561,7 +691,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "张吉祥",
@@ -595,7 +729,37 @@
           "pp_group": "百货一组",
           "sep_net_tc": 28956.41,
           "sep_comm_tc": 579.13,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 47819.84,
+          "oct_comm_tc": 956.4,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 13387.0,
+              "comm": 566.39,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 24900.73,
+              "comm": 498.01,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 43438.73,
+              "comm": 868.77,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 28956.41,
+              "comm": 579.13,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 47819.84,
+              "comm": 956.4,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张甜静",
@@ -629,7 +793,32 @@
           "pp_group": "百货一组",
           "sep_net_tc": 26589.0,
           "sep_comm_tc": 531.78,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 51980.82,
+          "oct_comm_tc": 1039.62,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 16259.64,
+              "comm": 325.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 48693.67,
+              "comm": 973.87,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 26589.0,
+              "comm": 531.78,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 51980.82,
+              "comm": 1039.62,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王硕硕",
@@ -663,7 +852,32 @@
           "pp_group": "百货一组",
           "sep_net_tc": 45499.16,
           "sep_comm_tc": 909.98,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 58078.51,
+          "oct_comm_tc": 1161.57,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 14900.37,
+              "comm": 298.0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 13773.52,
+              "comm": 275.47,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 45499.16,
+              "comm": 909.98,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 58078.51,
+              "comm": 1161.57,
+              "bad": false
+            }
+          }
         },
         {
           "name": "马赛赛",
@@ -699,7 +913,37 @@
           "pp_group": "百货一组",
           "sep_net_tc": 7715.68,
           "sep_comm_tc": 1632.99,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 16240.24,
+          "oct_comm_tc": 3943.65,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 37896.9,
+              "comm": 1112.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 15822.73,
+              "comm": 1157.41,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 12892.24,
+              "comm": 2022.0,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 7715.68,
+              "comm": 1632.99,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 16240.24,
+              "comm": 3943.65,
+              "bad": false
+            }
+          }
         },
         {
           "name": "蔺姣",
@@ -733,7 +977,37 @@
           "pp_group": "百货二组",
           "sep_net_tc": 31252.78,
           "sep_comm_tc": 625.06,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 55330.08,
+          "oct_comm_tc": 1106.6,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 72146.4,
+              "comm": 2497.1,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 38529.32,
+              "comm": 770.6,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 26540.87,
+              "comm": 530.82,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 31252.78,
+              "comm": 625.06,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 55330.08,
+              "comm": 1106.6,
+              "bad": false
+            }
+          }
         },
         {
           "name": "杨兰兰",
@@ -767,7 +1041,37 @@
           "pp_group": "二组",
           "sep_net_tc": 29393.5,
           "sep_comm_tc": 1724.78,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 34370.36,
+          "oct_comm_tc": 1916.77,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 62946.25,
+              "comm": 2858.63,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 82209.38,
+              "comm": 4213.78,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 56848.13,
+              "comm": 2969.59,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 29393.5,
+              "comm": 1724.78,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 34370.36,
+              "comm": 1916.77,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李泽",
@@ -798,7 +1102,37 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 79309.52,
+              "comm": 3472.25,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 31730.73,
+              "comm": 951.92,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 3618.29,
+              "comm": 108.55,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "贾怡帆",
@@ -832,7 +1166,37 @@
           "pp_group": "二组",
           "sep_net_tc": 106951.69,
           "sep_comm_tc": 4793.45,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 81872.66,
+          "oct_comm_tc": 3461.35,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 121714.83,
+              "comm": 5855.23,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 79690.05,
+              "comm": 4249.64,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 126214.08,
+              "comm": 6409.02,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 106951.69,
+              "comm": 4793.45,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 81872.66,
+              "comm": 3461.35,
+              "bad": false
+            }
+          }
         },
         {
           "name": "沈雪妮",
@@ -869,7 +1233,37 @@
           "pp_group": "二组",
           "sep_net_tc": 43518.85,
           "sep_comm_tc": 1315.03,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 42663.13,
+          "oct_comm_tc": 1281.51,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 120712.05,
+              "comm": 6473.76,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 95468.45,
+              "comm": 3583.48,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 80332.79,
+              "comm": 2850.88,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 43518.85,
+              "comm": 1315.03,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 42663.13,
+              "comm": 1281.51,
+              "bad": false
+            }
+          }
         },
         {
           "name": "文富豪",
@@ -900,7 +1294,37 @@
           "m7_mgmt": 0,
           "sep_net_tc": 4040.74,
           "sep_comm_tc": 121.22,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 14013.83,
+              "comm": 528.53,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 30230.84,
+              "comm": 906.93,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 6624.42,
+              "comm": 198.73,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 4040.74,
+              "comm": 121.22,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "宋洋洋",
@@ -931,7 +1355,22 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 5255.19,
+              "comm": 178.14,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 494.62,
+              "comm": 14.84,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王曼绮",
@@ -962,7 +1401,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 1784.22,
           "sep_comm_tc": 53.53,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 2011.78,
+              "comm": 60.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 6848.15,
+              "comm": 205.44,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 1784.22,
+              "comm": 53.53,
+              "bad": false
+            }
+          }
         },
         {
           "name": "谢西倩",
@@ -993,7 +1452,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 10610.37,
+              "comm": 318.31,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         }
       ],
       "dept_end_row": null,
@@ -1076,7 +1555,16 @@
       "aug_net_total": 949164.83,
       "aug_comm_person_total": 43872.09,
       "sep_net_total": 577194.92,
-      "sep_comm_person_total": 24122.97
+      "sep_comm_person_total": 24122.97,
+      "oct_net_total": 722661.99,
+      "oct_comm_person_total": 31597.87,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "二部",
@@ -1298,7 +1786,37 @@
           "pp_group": "一组",
           "sep_net_tc": 17415.61,
           "sep_comm_tc": 2554.01,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 39393.36,
+          "oct_comm_tc": 3108.06,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 80008.93,
+              "comm": 2262.2,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 69866.47,
+              "comm": 4817.59,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 80946.33,
+              "comm": 4492.4,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 17415.61,
+              "comm": 2554.01,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 39393.36,
+              "comm": 3108.06,
+              "bad": false
+            }
+          }
         },
         {
           "name": "孟大蒙",
@@ -1337,7 +1855,37 @@
           "pp_group": "二组",
           "sep_net_tc": 20613.03,
           "sep_comm_tc": 618.39,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 21321.95,
+          "oct_comm_tc": 639.66,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 50718.68,
+              "comm": 2305.18,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 22360.52,
+              "comm": 670.82,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 13650.47,
+              "comm": 409.51,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 20613.03,
+              "comm": 618.39,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 21321.95,
+              "comm": 639.66,
+              "bad": false
+            }
+          }
         },
         {
           "name": "马怡琪",
@@ -1376,7 +1924,37 @@
           "pp_group": "一组",
           "sep_net_tc": 1568.13,
           "sep_comm_tc": 47.04,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 52402.88,
+          "oct_comm_tc": 1696.12,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 30738.6,
+              "comm": 1314.28,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 56748.6,
+              "comm": 1869.94,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 25379.5,
+              "comm": 761.39,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 1568.13,
+              "comm": 47.04,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 52402.88,
+              "comm": 1696.12,
+              "bad": false
+            }
+          }
         },
         {
           "name": "甘佳欣",
@@ -1415,7 +1993,37 @@
           "pp_group": "一组",
           "sep_net_tc": 3469.3,
           "sep_comm_tc": 104.08,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 16922.37,
+          "oct_comm_tc": 507.67,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 8119.24,
+              "comm": 296.39,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 61245.77,
+              "comm": 2049.83,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 67315.78,
+              "comm": 2292.63,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 3469.3,
+              "comm": 104.08,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 16922.37,
+              "comm": 507.67,
+              "bad": false
+            }
+          }
         },
         {
           "name": "商务",
@@ -1449,7 +2057,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "天猫复购",
@@ -1483,7 +2095,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "邵静芳",
@@ -1514,7 +2130,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 124818.21,
           "sep_comm_tc": 5247.04,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 60397.82,
+          "oct_comm_tc": 2229.13,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 3158.56,
+              "comm": 94.76,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 124818.21,
+              "comm": 5247.04,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 60397.82,
+              "comm": 2229.13,
+              "bad": false
+            }
+          }
         },
         {
           "name": "田颖",
@@ -1545,7 +2181,17 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 16569.85,
+              "comm": 497.1,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李紫怡",
@@ -1576,7 +2222,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 36263.25,
+              "comm": 995.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 44009.55,
+              "comm": 1360.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 13490.11,
+              "comm": 504.49,
+              "bad": false
+            }
+          }
         },
         {
           "name": "郭世慧",
@@ -1612,7 +2278,32 @@
           "pp_group": "一组",
           "sep_net_tc": 3210.05,
           "sep_comm_tc": 96.3,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 8690.89,
+          "oct_comm_tc": 260.73,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 24514.52,
+              "comm": 735.44,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 9978.71,
+              "comm": 299.36,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 3210.05,
+              "comm": 96.3,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 8690.89,
+              "comm": 260.73,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新1",
@@ -1643,7 +2334,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "胡宵雪",
@@ -1678,7 +2373,37 @@
           "pp_group": "三组",
           "sep_net_tc": 14232.55,
           "sep_comm_tc": 994.17,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 50400.28,
+          "oct_comm_tc": 4325.67,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 83352.7,
+              "comm": 2881.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 79662.3,
+              "comm": 4499.47,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 60596.9,
+              "comm": 3407.56,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 14232.55,
+              "comm": 994.17,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 50400.28,
+              "comm": 4325.67,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李成龙",
@@ -1709,7 +2434,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "张颖柯",
@@ -1743,7 +2472,37 @@
           "pp_group": "三组",
           "sep_net_tc": 33593.8,
           "sep_comm_tc": 839.85,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 71880.3,
+          "oct_comm_tc": 2315.81,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 50297.41,
+              "comm": 2238.16,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 25686.38,
+              "comm": 642.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 79264.57,
+              "comm": 2574.26,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 33593.8,
+              "comm": 839.85,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 71880.3,
+              "comm": 2315.81,
+              "bad": false
+            }
+          }
         },
         {
           "name": "许晓宁",
@@ -1777,7 +2536,37 @@
           "pp_group": "三组",
           "sep_net_tc": 8963.48,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 40369.03,
+          "oct_comm_tc": 1212.92,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 45267.66,
+              "comm": 2005.42,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 101731.47,
+              "comm": 3777.92,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 19846.67,
+              "comm": 496.17,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 8963.48,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 40369.03,
+              "comm": 1212.92,
+              "bad": false
+            }
+          }
         },
         {
           "name": "吴俊豪",
@@ -1815,7 +2604,37 @@
           "pp_group": "四组",
           "sep_net_tc": 7711.31,
           "sep_comm_tc": 859.18,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 18199.1,
+          "oct_comm_tc": 1510.59,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 84513.09,
+              "comm": 2552.8,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 61398.0,
+              "comm": 3026.05,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 21364.72,
+              "comm": 2168.15,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 7711.31,
+              "comm": 859.18,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 18199.1,
+              "comm": 1510.59,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李佳音",
@@ -1846,7 +2665,37 @@
           "m7_mgmt": 0,
           "sep_net_tc": 20974.5,
           "sep_comm_tc": 629.24,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 13788.32,
+          "oct_comm_tc": 413.65,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 40367.3,
+              "comm": 1747.51,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 6795.26,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 38327.97,
+              "comm": 1149.84,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 20974.5,
+              "comm": 629.24,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 13788.32,
+              "comm": 413.65,
+              "bad": false
+            }
+          }
         },
         {
           "name": "吴若寒",
@@ -1881,7 +2730,37 @@
           "pp_group": "四组",
           "sep_net_tc": 14118.47,
           "sep_comm_tc": 446.34,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 32573.82,
+          "oct_comm_tc": 977.21,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 58517.56,
+              "comm": 2649.26,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 51146.26,
+              "comm": 1645.9,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 62829.09,
+              "comm": 2113.16,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 14118.47,
+              "comm": 446.34,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 32573.82,
+              "comm": 977.21,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王小雨-试岗",
@@ -1915,7 +2794,27 @@
           "pp_group": "四组",
           "sep_net_tc": 4557.29,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 27868.82,
+          "oct_comm_tc": 836.06,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 985.42,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 4557.29,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 27868.82,
+              "comm": 836.06,
+              "bad": false
+            }
+          }
         },
         {
           "name": "赵寒冰-试岗",
@@ -1946,7 +2845,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "王思妤",
@@ -1978,7 +2881,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -2053,7 +2960,16 @@
       "aug_net_total": 497134.8,
       "aug_comm_person_total": 20763.68,
       "sep_net_total": 275245.73,
-      "sep_comm_person_total": 12435.64
+      "sep_comm_person_total": 12435.64,
+      "oct_net_total": 454208.94,
+      "oct_comm_person_total": 20033.28,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "三部",
@@ -2146,7 +3062,37 @@
           "pp_group": "一组",
           "sep_net_tc": 71449.23,
           "sep_comm_tc": 2611.04,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 19085.5,
+          "oct_comm_tc": 845.06,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 62065.74,
+              "comm": 1686.2,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 46480.24,
+              "comm": 1648.67,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 140788.24,
+              "comm": 5776.82,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 71449.23,
+              "comm": 2611.04,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 19085.5,
+              "comm": 845.06,
+              "bad": false
+            }
+          }
         },
         {
           "name": "翟文裕",
@@ -2180,7 +3126,32 @@
           "pp_group": "一组",
           "sep_net_tc": 31031.66,
           "sep_comm_tc": 775.79,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 36792.19,
+          "oct_comm_tc": 919.8,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 13173.06,
+              "comm": 395.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 24134.66,
+              "comm": 603.37,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 31031.66,
+              "comm": 775.79,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 36792.19,
+              "comm": 919.8,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新人",
@@ -2211,7 +3182,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "张楠楠",
@@ -2245,7 +3220,37 @@
           "pp_group": "二组",
           "sep_net_tc": 25864.45,
           "sep_comm_tc": 783.05,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 27649.34,
+          "oct_comm_tc": 695.24,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 33967.63,
+              "comm": 850.7,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 57118.45,
+              "comm": 1750.51,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 40719.6,
+              "comm": 1452.36,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 25864.45,
+              "comm": 783.05,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 27649.34,
+              "comm": 695.24,
+              "bad": false
+            }
+          }
         },
         {
           "name": "史梦棋",
@@ -2276,7 +3281,37 @@
           "m7_mgmt": 0,
           "sep_net_tc": 689.75,
           "sep_comm_tc": 20.69,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 1170.88,
+          "oct_comm_tc": 35.13,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 14507.08,
+              "comm": 361.44,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 6099.49,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 1739.6,
+              "comm": 52.19,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 689.75,
+              "comm": 20.69,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 1170.88,
+              "comm": 35.13,
+              "bad": false
+            }
+          }
         },
         {
           "name": "雍梦鸽",
@@ -2307,7 +3342,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 16581.4,
+              "comm": 497.44,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 21337.17,
+              "comm": 640.12,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新人",
@@ -2338,7 +3393,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -2361,7 +3420,16 @@
       "aug_net_total": 228719.27,
       "aug_comm_person_total": 8524.86,
       "sep_net_total": 129035.09,
-      "sep_comm_person_total": 4190.57
+      "sep_comm_person_total": 4190.57,
+      "oct_net_total": 84697.91,
+      "oct_comm_person_total": 2495.23,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "六部",
@@ -2490,7 +3558,37 @@
           "pp_group": "一组",
           "sep_net_tc": 33955.44,
           "sep_comm_tc": 334.7,
-          "sep_comm_bad": true
+          "sep_comm_bad": true,
+          "oct_net_tc": 6630.63,
+          "oct_comm_tc": 565.15,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 34850.6,
+              "comm": 1022.5,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 74678.46,
+              "comm": 3505.97,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 33675.76,
+              "comm": 2487.67,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 33955.44,
+              "comm": 334.7,
+              "bad": true
+            },
+            "2026-10": {
+              "net": 6630.63,
+              "comm": 565.15,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张梦歌",
@@ -2525,7 +3623,32 @@
           "pp_group": "一组",
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 25993.91,
+          "oct_comm_tc": 779.82,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 36567.64,
+              "comm": 1611.0,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 42374.16,
+              "comm": 1271.22,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 71431.75,
+              "comm": 2032.91,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 25993.91,
+              "comm": 779.82,
+              "bad": false
+            }
+          }
         },
         {
           "name": "陈蕊",
@@ -2560,7 +3683,37 @@
           "pp_group": "一组",
           "sep_net_tc": 2561.04,
           "sep_comm_tc": 76.8,
-          "sep_comm_bad": true
+          "sep_comm_bad": true,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 26989.22,
+              "comm": 1214.54,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 4487.56,
+              "comm": 134.63,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 30833.08,
+              "comm": 924.99,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 2561.04,
+              "comm": 76.8,
+              "bad": true
+            },
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "冯东平",
@@ -2592,7 +3745,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "王鑫",
@@ -2624,7 +3781,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 7079.49,
+              "comm": 106.19,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 13383.57,
+              "comm": 401.51,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "赵梦瑶",
@@ -2658,7 +3835,37 @@
           "pp_group": "一组",
           "sep_net_tc": 6454.45,
           "sep_comm_tc": 193.6,
-          "sep_comm_bad": true
+          "sep_comm_bad": true,
+          "oct_net_tc": 6300.16,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 9298.81,
+              "comm": 127.97,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 5499.1,
+              "comm": 165.0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 6812.67,
+              "comm": 154.38,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 6454.45,
+              "comm": 193.6,
+              "bad": true
+            },
+            "2026-10": {
+              "net": 6300.16,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "于鹏展",
@@ -2693,7 +3900,37 @@
           "pp_group": "二组",
           "sep_net_tc": 22875.45,
           "sep_comm_tc": 751.19,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 20429.62,
+          "oct_comm_tc": 818.68,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 122367.95,
+              "comm": 6704.01,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 120334.64,
+              "comm": 4925.56,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 33989.99,
+              "comm": 1171.01,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 22875.45,
+              "comm": 751.19,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 20429.62,
+              "comm": 818.68,
+              "bad": false
+            }
+          }
         },
         {
           "name": "庾云龙",
@@ -2728,7 +3965,37 @@
           "pp_group": "二组",
           "sep_net_tc": 20864.61,
           "sep_comm_tc": 625.94,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 9130.51,
+          "oct_comm_tc": 273.92,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 39956.88,
+              "comm": 1763.55,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 21294.51,
+              "comm": 638.84,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 27709.75,
+              "comm": 831.29,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 20864.61,
+              "comm": 625.94,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 9130.51,
+              "comm": 273.92,
+              "bad": false
+            }
+          }
         },
         {
           "name": "陈书慧",
@@ -2763,7 +4030,37 @@
           "pp_group": "二组",
           "sep_net_tc": 12985.12,
           "sep_comm_tc": 389.55,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 41158.13,
+          "oct_comm_tc": 1246.33,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 11181.25,
+              "comm": 167.72,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 21766.41,
+              "comm": 653.0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 30262.83,
+              "comm": 907.88,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 12985.12,
+              "comm": 389.55,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 41158.13,
+              "comm": 1246.33,
+              "bad": false
+            }
+          }
         },
         {
           "name": "商务",
@@ -2794,7 +4091,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "张楠",
@@ -2830,7 +4131,37 @@
           "pp_group": "二组",
           "sep_net_tc": 22386.89,
           "sep_comm_tc": 1959.55,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 30672.56,
+          "oct_comm_tc": 1775.16,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 84318.16,
+              "comm": 1948.46,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 60046.36,
+              "comm": 4082.3,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 46004.18,
+              "comm": 2536.55,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 22386.89,
+              "comm": 1959.55,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 30672.56,
+              "comm": 1775.16,
+              "bad": false
+            }
+          }
         },
         {
           "name": "林源月",
@@ -2861,7 +4192,22 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 16687.95,
+              "comm": 333.8,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 5042.58,
+              "comm": 100.85,
+              "bad": false
+            }
+          }
         }
       ],
       "dept_end_row": null,
@@ -2900,7 +4246,16 @@
       "aug_net_total": 285762.59,
       "aug_comm_person_total": 11147.53,
       "sep_net_total": 122083.0,
-      "sep_comm_person_total": 4331.33
+      "sep_comm_person_total": 4331.33,
+      "oct_net_total": 140315.52,
+      "oct_comm_person_total": 5459.06,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "七部",
@@ -3046,7 +4401,27 @@
           "pp_group": "二组",
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 19136.53,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 903.12,
+              "comm": 27.1,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 131.1,
+              "comm": 3.93,
+              "bad": false
+            }
+          }
         },
         {
           "name": "段云洁",
@@ -3083,7 +4458,37 @@
           "pp_group": "一组",
           "sep_net_tc": 67890.93,
           "sep_comm_tc": 3372.02,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 76856.68,
+          "oct_comm_tc": 3457.73,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 41962.27,
+              "comm": 1224.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 16427.27,
+              "comm": 2318.69,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 27699.36,
+              "comm": 2610.56,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 67890.93,
+              "comm": 3372.02,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 76856.68,
+              "comm": 3457.73,
+              "bad": false
+            }
+          }
         },
         {
           "name": "韦向前",
@@ -3118,7 +4523,37 @@
           "pp_group": "一组",
           "sep_net_tc": 46396.25,
           "sep_comm_tc": 1455.85,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 51403.78,
+              "comm": 2116.64,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 52567.27,
+              "comm": 1702.7,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 50030.7,
+              "comm": 1601.23,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 46396.25,
+              "comm": 1455.85,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李依晨",
@@ -3153,7 +4588,27 @@
           "pp_group": "一组",
           "sep_net_tc": 32021.67,
           "sep_comm_tc": 960.65,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 42605.2,
+          "oct_comm_tc": 1304.21,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 32254.1,
+              "comm": 967.62,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 32021.67,
+              "comm": 960.65,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 42605.2,
+              "comm": 1304.21,
+              "bad": false
+            }
+          }
         },
         {
           "name": "宋一鸣",
@@ -3184,7 +4639,32 @@
           "m7_mgmt": 0,
           "sep_net_tc": 7176.34,
           "sep_comm_tc": 215.29,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 15295.18,
+              "comm": 641.43,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 27394.33,
+              "comm": 821.83,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 54921.42,
+              "comm": 1796.86,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 7176.34,
+              "comm": 215.29,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李春利",
@@ -3228,7 +4708,37 @@
           "pp_group": "二组",
           "sep_net_tc": 63401.94,
           "sep_comm_tc": 2230.09,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 76361.11,
+          "oct_comm_tc": 2556.9,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 101967.88,
+              "comm": 4851.08,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 94026.41,
+              "comm": 3200.94,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 60143.68,
+              "comm": 2206.78,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 63401.94,
+              "comm": 2230.09,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 76361.11,
+              "comm": 2556.9,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王淼淼",
@@ -3259,7 +4769,17 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 829.44,
+              "comm": 24.88,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王诗琪",
@@ -3290,7 +4810,22 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 1346.69,
+              "comm": 40.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 18836.67,
+              "comm": 565.1,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新人组长1",
@@ -3323,7 +4858,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -3366,7 +4905,16 @@
       "aug_net_total": 244846.47,
       "aug_comm_person_total": 9776.96,
       "sep_net_total": 216887.13,
-      "sep_comm_person_total": 8233.9
+      "sep_comm_person_total": 8233.9,
+      "oct_net_total": 195822.99,
+      "oct_comm_person_total": 7318.84,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "宠元气友组",
@@ -3450,7 +4998,32 @@
           "pp_group": "一组",
           "sep_net_tc": 1873.83,
           "sep_comm_tc": 253.03,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 5862.38,
+          "oct_comm_tc": 781.78,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 12029.76,
+              "comm": 1448.93,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 18998.57,
+              "comm": 1008.3,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 1873.83,
+              "comm": 253.03,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 5862.38,
+              "comm": 781.78,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张东帅",
@@ -3484,7 +5057,32 @@
           "pp_group": "二组",
           "sep_net_tc": 4503.25,
           "sep_comm_tc": 135.1,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 3025.35,
+          "oct_comm_tc": 90.76,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 92709.3,
+              "comm": 3435.5,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 38162.24,
+              "comm": 1144.87,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 4503.25,
+              "comm": 135.1,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 3025.35,
+              "comm": 90.76,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李浩勇",
@@ -3518,7 +5116,32 @@
           "pp_group": "二组",
           "sep_net_tc": 3263.46,
           "sep_comm_tc": 97.9,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 183.41,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 2845.26,
+              "comm": 85.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 2365.68,
+              "comm": 70.97,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 3263.46,
+              "comm": 97.9,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 183.41,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "谢梦丹",
@@ -3552,7 +5175,32 @@
           "pp_group": "一组",
           "sep_net_tc": 15177.61,
           "sep_comm_tc": 455.33,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 57287.24,
+          "oct_comm_tc": 1891.49,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 3424.32,
+              "comm": 102.73,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 3306.2,
+              "comm": 99.19,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 15177.61,
+              "comm": 455.33,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 57287.24,
+              "comm": 1891.49,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李岩",
@@ -3583,7 +5231,22 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 9824.53,
+              "comm": 294.74,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新人1",
@@ -3614,7 +5277,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "新人2",
@@ -3645,7 +5312,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -3658,7 +5329,15 @@
       "aug_net_total": 62832.69,
       "aug_comm_person_total": 2323.33,
       "sep_net_total": 24818.15,
-      "sep_comm_person_total": 941.36
+      "sep_comm_person_total": 941.36,
+      "oct_net_total": 66358.38,
+      "oct_comm_person_total": 2764.03,
+      "hist_m_keys": [
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     }
   ],
   "targets_9": [
@@ -3775,7 +5454,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 65117.65,
           "sep_comm_tc": 5037.32,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 118643.07,
+          "oct_comm_tc": 8299.26,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 208624.42,
+              "comm": 9191.2,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 250254.36,
+              "comm": 23176.91,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 222372.07,
+              "comm": 15029.92,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 65117.65,
+              "comm": 5037.32,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 118643.07,
+              "comm": 8299.26,
+              "bad": false
+            }
+          }
         },
         {
           "name": "吴璐阳",
@@ -3800,7 +5509,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 47254.85,
           "sep_comm_tc": 1490.19,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 34265.68,
+          "oct_comm_tc": 1092.35,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 72597.08,
+              "comm": 3548.74,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 164945.77,
+              "comm": 7047.3,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 61911.89,
+              "comm": 2076.48,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 47254.85,
+              "comm": 1490.19,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 34265.68,
+              "comm": 1092.35,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王馨毅",
@@ -3825,7 +5564,22 @@
           "aug_comm_bad": false,
           "sep_net_tc": 2465.66,
           "sep_comm_tc": 73.97,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 12876.76,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-09": {
+              "net": 2465.66,
+              "comm": 73.97,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 12876.76,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "朱叶杰",
@@ -3850,7 +5604,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 116744.94,
           "sep_comm_tc": 4637.25,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 151992.26,
+          "oct_comm_tc": 6456.63,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 237389.3,
+              "comm": 14178.23,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 271717.28,
+              "comm": 12385.9,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 149640.71,
+              "comm": 6282.04,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 116744.94,
+              "comm": 4637.25,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 151992.26,
+              "comm": 6456.63,
+              "bad": false
+            }
+          }
         },
         {
           "name": "汪燕资",
@@ -3875,7 +5659,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 22375.45,
           "sep_comm_tc": 671.26,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 29405.34,
+          "oct_comm_tc": 882.16,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 252015.26,
+              "comm": 15128.91,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 225263.45,
+              "comm": 10063.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 78804.9,
+              "comm": 2752.2,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 22375.45,
+              "comm": 671.26,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 29405.34,
+              "comm": 882.16,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张吉祥",
@@ -3900,7 +5714,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 28956.41,
           "sep_comm_tc": 579.13,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 47819.84,
+          "oct_comm_tc": 956.4,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 13387.0,
+              "comm": 566.39,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 24900.73,
+              "comm": 498.01,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 43438.73,
+              "comm": 868.77,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 28956.41,
+              "comm": 579.13,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 47819.84,
+              "comm": 956.4,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张甜静",
@@ -3925,7 +5769,32 @@
           "aug_comm_bad": false,
           "sep_net_tc": 26589.0,
           "sep_comm_tc": 531.78,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 51980.82,
+          "oct_comm_tc": 1039.62,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 16259.64,
+              "comm": 325.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 48693.67,
+              "comm": 973.87,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 26589.0,
+              "comm": 531.78,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 51980.82,
+              "comm": 1039.62,
+              "bad": false
+            }
+          }
         },
         {
           "name": "马赛赛",
@@ -3950,7 +5819,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 7715.68,
           "sep_comm_tc": 1632.99,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 16240.24,
+          "oct_comm_tc": 3943.65,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 37896.9,
+              "comm": 1112.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 15822.73,
+              "comm": 1157.41,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 12892.24,
+              "comm": 2022.0,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 7715.68,
+              "comm": 1632.99,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 16240.24,
+              "comm": 3943.65,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王硕硕",
@@ -3975,7 +5874,32 @@
           "aug_comm_bad": false,
           "sep_net_tc": 45499.16,
           "sep_comm_tc": 909.98,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 58078.51,
+          "oct_comm_tc": 1161.57,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 14900.37,
+              "comm": 298.0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 13773.52,
+              "comm": 275.47,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 45499.16,
+              "comm": 909.98,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 58078.51,
+              "comm": 1161.57,
+              "bad": false
+            }
+          }
         },
         {
           "name": "赖佳",
@@ -4000,7 +5924,27 @@
           "aug_comm_bad": false,
           "sep_net_tc": 30175.07,
           "sep_comm_tc": 603.5,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 50735.95,
+          "oct_comm_tc": 1014.72,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 11704.52,
+              "comm": 234.09,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 30175.07,
+              "comm": 603.5,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 50735.95,
+              "comm": 1014.72,
+              "bad": false
+            }
+          }
         },
         {
           "name": "蔺姣",
@@ -4025,7 +5969,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 31252.78,
           "sep_comm_tc": 625.06,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 55330.08,
+          "oct_comm_tc": 1106.6,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 72146.4,
+              "comm": 2497.1,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 38529.32,
+              "comm": 770.6,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 26540.87,
+              "comm": 530.82,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 31252.78,
+              "comm": 625.06,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 55330.08,
+              "comm": 1106.6,
+              "bad": false
+            }
+          }
         },
         {
           "name": "杨兰兰",
@@ -4050,7 +6024,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 29393.5,
           "sep_comm_tc": 1724.78,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 34370.36,
+          "oct_comm_tc": 1916.77,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 62946.25,
+              "comm": 2858.63,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 82209.38,
+              "comm": 4213.78,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 56848.13,
+              "comm": 2969.59,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 29393.5,
+              "comm": 1724.78,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 34370.36,
+              "comm": 1916.77,
+              "bad": false
+            }
+          }
         },
         {
           "name": "贾怡帆",
@@ -4075,7 +6079,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 106951.69,
           "sep_comm_tc": 4793.45,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 81872.66,
+          "oct_comm_tc": 3461.35,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 121714.83,
+              "comm": 5855.23,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 79690.05,
+              "comm": 4249.64,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 126214.08,
+              "comm": 6409.02,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 106951.69,
+              "comm": 4793.45,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 81872.66,
+              "comm": 3461.35,
+              "bad": false
+            }
+          }
         },
         {
           "name": "陈硕佳",
@@ -4100,7 +6134,17 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 594.03,
+          "oct_comm_tc": 17.82,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-10": {
+              "net": 594.03,
+              "comm": 17.82,
+              "bad": false
+            }
+          }
         },
         {
           "name": "闫诗佳",
@@ -4125,7 +6169,17 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 988.53,
+          "oct_comm_tc": 29.66,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-10": {
+              "net": 988.53,
+              "comm": 29.66,
+              "bad": false
+            }
+          }
         },
         {
           "name": "沈雪妮",
@@ -4150,7 +6204,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 43518.85,
           "sep_comm_tc": 1315.03,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 42663.13,
+          "oct_comm_tc": 1281.51,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 120712.05,
+              "comm": 6473.76,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 95468.45,
+              "comm": 3583.48,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 80332.79,
+              "comm": 2850.88,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 43518.85,
+              "comm": 1315.03,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 42663.13,
+              "comm": 1281.51,
+              "bad": false
+            }
+          }
         },
         {
           "name": "复购业绩",
@@ -4175,7 +6259,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -4259,7 +6347,16 @@
       "aug_net_total": 933168.12,
       "aug_comm_person_total": 43275.15,
       "sep_net_total": 604010.69,
-      "sep_comm_person_total": 24625.69
+      "sep_comm_person_total": 24625.69,
+      "oct_net_total": 787857.26,
+      "oct_comm_person_total": 32660.07,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "二部",
@@ -4417,7 +6514,27 @@
           "aug_comm_bad": false,
           "sep_net_tc": 55658.31,
           "sep_comm_tc": 1826.33,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 86866.28,
+          "oct_comm_tc": 3230.22,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 53792.54,
+              "comm": 1951.7,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 55658.31,
+              "comm": 1826.33,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 86866.28,
+              "comm": 3230.22,
+              "bad": false
+            }
+          }
         },
         {
           "name": "马怡琪",
@@ -4442,7 +6559,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 1568.13,
           "sep_comm_tc": 47.04,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 52402.88,
+          "oct_comm_tc": 1696.12,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 30738.6,
+              "comm": 1314.28,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 56748.6,
+              "comm": 1869.94,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 25379.5,
+              "comm": 761.39,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 1568.13,
+              "comm": 47.04,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 52402.88,
+              "comm": 1696.12,
+              "bad": false
+            }
+          }
         },
         {
           "name": "甘佳欣",
@@ -4467,7 +6614,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 3469.3,
           "sep_comm_tc": 104.08,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 16922.37,
+          "oct_comm_tc": 507.67,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 8119.24,
+              "comm": 296.39,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 61245.77,
+              "comm": 2049.83,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 67315.78,
+              "comm": 2292.63,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 3469.3,
+              "comm": 104.08,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 16922.37,
+              "comm": 507.67,
+              "bad": false
+            }
+          }
         },
         {
           "name": "商务",
@@ -4492,7 +6669,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "天猫复购",
@@ -4517,7 +6698,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "庄盼盼",
@@ -4542,7 +6727,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 17415.61,
           "sep_comm_tc": 2554.01,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 39393.36,
+          "oct_comm_tc": 3108.06,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 80008.93,
+              "comm": 2262.2,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 69866.47,
+              "comm": 4817.59,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 80946.33,
+              "comm": 4492.4,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 17415.61,
+              "comm": 2554.01,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 39393.36,
+              "comm": 3108.06,
+              "bad": false
+            }
+          }
         },
         {
           "name": "胡宵雪",
@@ -4567,7 +6782,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 14232.55,
           "sep_comm_tc": 994.17,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 50400.28,
+          "oct_comm_tc": 4325.67,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 83352.7,
+              "comm": 2881.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 79662.3,
+              "comm": 4499.47,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 60596.9,
+              "comm": 3407.56,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 14232.55,
+              "comm": 994.17,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 50400.28,
+              "comm": 4325.67,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王常红",
@@ -4592,7 +6837,22 @@
           "aug_comm_bad": false,
           "sep_net_tc": 4025.56,
           "sep_comm_tc": 100.64,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 71861.55,
+          "oct_comm_tc": 2315.15,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-09": {
+              "net": 4025.56,
+              "comm": 100.64,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 71861.55,
+              "comm": 2315.15,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张颖柯",
@@ -4617,7 +6877,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 33593.8,
           "sep_comm_tc": 839.85,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 71880.3,
+          "oct_comm_tc": 2315.81,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 50297.41,
+              "comm": 2238.16,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 25686.38,
+              "comm": 642.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 79264.57,
+              "comm": 2574.26,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 33593.8,
+              "comm": 839.85,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 71880.3,
+              "comm": 2315.81,
+              "bad": false
+            }
+          }
         },
         {
           "name": "许晓宁",
@@ -4642,7 +6932,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 8963.48,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 40369.03,
+          "oct_comm_tc": 1212.92,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 45267.66,
+              "comm": 2005.42,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 101731.47,
+              "comm": 3777.92,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 19846.67,
+              "comm": 496.17,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 8963.48,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 40369.03,
+              "comm": 1212.92,
+              "bad": false
+            }
+          }
         },
         {
           "name": "吴俊豪",
@@ -4667,7 +6987,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 7711.31,
           "sep_comm_tc": 859.18,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 18199.1,
+          "oct_comm_tc": 1510.59,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 84513.09,
+              "comm": 2552.8,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 61398.0,
+              "comm": 3026.05,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 21364.72,
+              "comm": 2168.15,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 7711.31,
+              "comm": 859.18,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 18199.1,
+              "comm": 1510.59,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王小雨",
@@ -4692,7 +7042,27 @@
           "aug_comm_bad": false,
           "sep_net_tc": 4557.29,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 27868.82,
+          "oct_comm_tc": 836.06,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 985.42,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 4557.29,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 27868.82,
+              "comm": 836.06,
+              "bad": false
+            }
+          }
         },
         {
           "name": "吴若寒",
@@ -4717,7 +7087,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 14118.47,
           "sep_comm_tc": 446.34,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 32573.82,
+          "oct_comm_tc": 977.21,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 58517.56,
+              "comm": 2649.26,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 51146.26,
+              "comm": 1645.9,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 62829.09,
+              "comm": 2113.16,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 14118.47,
+              "comm": 446.34,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 32573.82,
+              "comm": 977.21,
+              "bad": false
+            }
+          }
         }
       ],
       "dept_end_row": null,
@@ -4793,7 +7193,16 @@
       "aug_net_total": 418528.98,
       "aug_comm_person_total": 18305.72,
       "sep_net_total": 165313.81,
-      "sep_comm_person_total": 7771.64
+      "sep_comm_person_total": 7771.64,
+      "oct_net_total": 508737.79,
+      "oct_comm_person_total": 22035.48,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "三部",
@@ -4868,7 +7277,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 71449.23,
           "sep_comm_tc": 2611.04,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 19085.5,
+          "oct_comm_tc": 845.06,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 62065.74,
+              "comm": 1686.2,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 46480.24,
+              "comm": 1648.67,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 140788.24,
+              "comm": 5776.82,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 71449.23,
+              "comm": 2611.04,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 19085.5,
+              "comm": 845.06,
+              "bad": false
+            }
+          }
         },
         {
           "name": "翟文裕",
@@ -4893,7 +7332,32 @@
           "aug_comm_bad": false,
           "sep_net_tc": 31031.66,
           "sep_comm_tc": 775.79,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 36792.19,
+          "oct_comm_tc": 919.8,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 13173.06,
+              "comm": 395.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 24134.66,
+              "comm": 603.37,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 31031.66,
+              "comm": 775.79,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 36792.19,
+              "comm": 919.8,
+              "bad": false
+            }
+          }
         },
         {
           "name": "田荣娴",
@@ -4918,7 +7382,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "张楠楠",
@@ -4943,7 +7411,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 25864.45,
           "sep_comm_tc": 783.05,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 27649.34,
+          "oct_comm_tc": 695.24,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 33967.63,
+              "comm": 850.7,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 57118.45,
+              "comm": 1750.51,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 40719.6,
+              "comm": 1452.36,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 25864.45,
+              "comm": 783.05,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 27649.34,
+              "comm": 695.24,
+              "bad": false
+            }
+          }
         }
       ],
       "dept_end_row": null,
@@ -4967,7 +7465,16 @@
       "aug_net_total": 205642.5,
       "aug_comm_person_total": 7832.55,
       "sep_net_total": 128345.34,
-      "sep_comm_person_total": 4169.88
+      "sep_comm_person_total": 4169.88,
+      "oct_net_total": 83527.03,
+      "oct_comm_person_total": 2460.1,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "六部",
@@ -5042,7 +7549,32 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 25993.91,
+          "oct_comm_tc": 779.82,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 36567.64,
+              "comm": 1611.0,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 42374.16,
+              "comm": 1271.22,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 71431.75,
+              "comm": 2032.91,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 25993.91,
+              "comm": 779.82,
+              "bad": false
+            }
+          }
         },
         {
           "name": "黄丽雯",
@@ -5067,7 +7599,22 @@
           "aug_comm_bad": false,
           "sep_net_tc": 3456.24,
           "sep_comm_tc": 103.7,
-          "sep_comm_bad": true
+          "sep_comm_bad": true,
+          "oct_net_tc": 1925.8,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-09": {
+              "net": 3456.24,
+              "comm": 103.7,
+              "bad": true
+            },
+            "2026-10": {
+              "net": 1925.8,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "董戈",
@@ -5092,7 +7639,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "于鹏展",
@@ -5117,7 +7668,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 22875.45,
           "sep_comm_tc": 751.19,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 20429.62,
+          "oct_comm_tc": 818.68,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 122367.95,
+              "comm": 6704.01,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 120334.64,
+              "comm": 4925.56,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 33989.99,
+              "comm": 1171.01,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 22875.45,
+              "comm": 751.19,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 20429.62,
+              "comm": 818.68,
+              "bad": false
+            }
+          }
         },
         {
           "name": "庾云龙",
@@ -5142,7 +7723,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 20864.61,
           "sep_comm_tc": 625.94,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 9130.51,
+          "oct_comm_tc": 273.92,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 39956.88,
+              "comm": 1763.55,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 21294.51,
+              "comm": 638.84,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 27709.75,
+              "comm": 831.29,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 20864.61,
+              "comm": 625.94,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 9130.51,
+              "comm": 273.92,
+              "bad": false
+            }
+          }
         },
         {
           "name": "陈书慧",
@@ -5167,7 +7778,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 12985.12,
           "sep_comm_tc": 389.55,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 41158.13,
+          "oct_comm_tc": 1246.33,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 11181.25,
+              "comm": 167.72,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 21766.41,
+              "comm": 653.0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 30262.83,
+              "comm": 907.88,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 12985.12,
+              "comm": 389.55,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 41158.13,
+              "comm": 1246.33,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张楠",
@@ -5192,7 +7833,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 22386.89,
           "sep_comm_tc": 1959.55,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 30672.56,
+          "oct_comm_tc": 1775.16,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 84318.16,
+              "comm": 1948.46,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 60046.36,
+              "comm": 4082.3,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 46004.18,
+              "comm": 2536.55,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 22386.89,
+              "comm": 1959.55,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 30672.56,
+              "comm": 1775.16,
+              "bad": false
+            }
+          }
         },
         {
           "name": "常明珠",
@@ -5217,7 +7888,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -5257,7 +7932,16 @@
       "aug_net_total": 209398.5,
       "aug_comm_person_total": 7479.64,
       "sep_net_total": 82568.31,
-      "sep_comm_person_total": 3829.93
+      "sep_comm_person_total": 3829.93,
+      "oct_net_total": 129310.53,
+      "oct_comm_person_total": 4893.91,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "七部",
@@ -5352,7 +8036,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 67890.93,
           "sep_comm_tc": 3372.02,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 76856.68,
+          "oct_comm_tc": 3457.73,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 41962.27,
+              "comm": 1224.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 16427.27,
+              "comm": 2318.69,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 27699.36,
+              "comm": 2610.56,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 67890.93,
+              "comm": 3372.02,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 76856.68,
+              "comm": 3457.73,
+              "bad": false
+            }
+          }
         },
         {
           "name": "韦向前",
@@ -5377,7 +8091,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 46396.25,
           "sep_comm_tc": 1455.85,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 51403.78,
+              "comm": 2116.64,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 52567.27,
+              "comm": 1702.7,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 50030.7,
+              "comm": 1601.23,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 46396.25,
+              "comm": 1455.85,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李依晨",
@@ -5402,7 +8146,27 @@
           "aug_comm_bad": false,
           "sep_net_tc": 32021.67,
           "sep_comm_tc": 960.65,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 42605.2,
+          "oct_comm_tc": 1304.21,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 32254.1,
+              "comm": 967.62,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 32021.67,
+              "comm": 960.65,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 42605.2,
+              "comm": 1304.21,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李春利",
@@ -5427,7 +8191,37 @@
           "aug_comm_bad": false,
           "sep_net_tc": 63401.94,
           "sep_comm_tc": 2230.09,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 76361.11,
+          "oct_comm_tc": 2556.9,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 101967.88,
+              "comm": 4851.08,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 94026.41,
+              "comm": 3200.94,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 60143.68,
+              "comm": 2206.78,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 63401.94,
+              "comm": 2230.09,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 76361.11,
+              "comm": 2556.9,
+              "bad": false
+            }
+          }
         },
         {
           "name": "闫柳洋",
@@ -5452,7 +8246,27 @@
           "aug_comm_bad": false,
           "sep_net_tc": 11888.47,
           "sep_comm_tc": 356.65,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 9599.55,
+          "oct_comm_tc": 287.99,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 4404.42,
+              "comm": 132.13,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 11888.47,
+              "comm": 356.65,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 9599.55,
+              "comm": 287.99,
+              "bad": false
+            }
+          }
         },
         {
           "name": "刘璐璐1",
@@ -5477,7 +8291,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "周慧慧",
@@ -5502,7 +8320,22 @@
           "aug_comm_bad": false,
           "sep_net_tc": 29352.85,
           "sep_comm_tc": 880.6,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 7159.06,
+          "oct_comm_tc": 214.8,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-09": {
+              "net": 29352.85,
+              "comm": 880.6,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 7159.06,
+              "comm": 214.8,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王岩岩",
@@ -5527,7 +8360,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -5571,7 +8408,16 @@
       "aug_net_total": 174532.26,
       "aug_comm_person_total": 7518.32,
       "sep_net_total": 250952.11,
-      "sep_comm_person_total": 9255.86
+      "sep_comm_person_total": 9255.86,
+      "oct_net_total": 212581.6,
+      "oct_comm_person_total": 7821.63,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "宠元气友组",
@@ -5657,7 +8503,17 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "魏思涵",
@@ -5682,7 +8538,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "谢梦丹",
@@ -5707,7 +8567,32 @@
           "aug_comm_bad": false,
           "sep_net_tc": 15177.61,
           "sep_comm_tc": 455.33,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 57287.24,
+          "oct_comm_tc": 1891.49,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 3424.32,
+              "comm": 102.73,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 3306.2,
+              "comm": 99.19,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 15177.61,
+              "comm": 455.33,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 57287.24,
+              "comm": 1891.49,
+              "bad": false
+            }
+          }
         },
         {
           "name": "鲁起飞",
@@ -5732,7 +8617,32 @@
           "aug_comm_bad": false,
           "sep_net_tc": 1873.83,
           "sep_comm_tc": 253.03,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 5862.38,
+          "oct_comm_tc": 781.78,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 12029.76,
+              "comm": 1448.93,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 18998.57,
+              "comm": 1008.3,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 1873.83,
+              "comm": 253.03,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 5862.38,
+              "comm": 781.78,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李浩勇",
@@ -5757,7 +8667,32 @@
           "aug_comm_bad": false,
           "sep_net_tc": 3263.46,
           "sep_comm_tc": 97.9,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 183.41,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 2845.26,
+              "comm": 85.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 2365.68,
+              "comm": 70.97,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 3263.46,
+              "comm": 97.9,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 183.41,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "殷嘉蕾",
@@ -5782,7 +8717,17 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张东帅",
@@ -5807,7 +8752,32 @@
           "aug_comm_bad": false,
           "sep_net_tc": 4503.25,
           "sep_comm_tc": 135.1,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 3025.35,
+          "oct_comm_tc": 90.76,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 92709.3,
+              "comm": 3435.5,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 38162.24,
+              "comm": 1144.87,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 4503.25,
+              "comm": 135.1,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 3025.35,
+              "comm": 90.76,
+              "bad": false
+            }
+          }
         }
       ],
       "dept_end_row": null,
@@ -5821,7 +8791,15 @@
       "aug_net_total": 62832.69,
       "aug_comm_person_total": 2323.33,
       "sep_net_total": 24818.15,
-      "sep_comm_person_total": 941.36
+      "sep_comm_person_total": 941.36,
+      "oct_net_total": 66358.38,
+      "oct_comm_person_total": 2764.03,
+      "hist_m_keys": [
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "八部",
@@ -5853,7 +8831,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "王静",
@@ -5874,7 +8856,11 @@
           "aug_comm_bad": false,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "m6_net_total": 0,
@@ -5882,7 +8868,10 @@
       "aug_net_total": 0,
       "aug_comm_person_total": 0,
       "sep_net_total": 0,
-      "sep_comm_person_total": 0
+      "sep_comm_person_total": 0,
+      "oct_net_total": 0,
+      "oct_comm_person_total": 0,
+      "hist_m_keys": []
     }
   ],
   "targets_8": [
@@ -6047,7 +9036,37 @@
           "pp_group": "一组",
           "sep_net_tc": 65117.65,
           "sep_comm_tc": 5037.32,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 118643.07,
+          "oct_comm_tc": 8299.26,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 208624.42,
+              "comm": 9191.2,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 250254.36,
+              "comm": 23176.91,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 222372.07,
+              "comm": 15029.92,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 65117.65,
+              "comm": 5037.32,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 118643.07,
+              "comm": 8299.26,
+              "bad": false
+            }
+          }
         },
         {
           "name": "吴璐阳",
@@ -6083,7 +9102,37 @@
           "pp_group": "一组",
           "sep_net_tc": 47254.85,
           "sep_comm_tc": 1490.19,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 34265.68,
+          "oct_comm_tc": 1092.35,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 72597.08,
+              "comm": 3548.74,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 164945.77,
+              "comm": 7047.3,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 61911.89,
+              "comm": 2076.48,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 47254.85,
+              "comm": 1490.19,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 34265.68,
+              "comm": 1092.35,
+              "bad": false
+            }
+          }
         },
         {
           "name": "孙甜甜",
@@ -6114,7 +9163,17 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "朱叶杰",
@@ -6150,7 +9209,37 @@
           "pp_group": "一组",
           "sep_net_tc": 116744.94,
           "sep_comm_tc": 4637.25,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 151992.26,
+          "oct_comm_tc": 6456.63,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 237389.3,
+              "comm": 14178.23,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 271717.28,
+              "comm": 12385.9,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 149640.71,
+              "comm": 6282.04,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 116744.94,
+              "comm": 4637.25,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 151992.26,
+              "comm": 6456.63,
+              "bad": false
+            }
+          }
         },
         {
           "name": "汪燕资",
@@ -6184,7 +9273,37 @@
           "pp_group": "一组",
           "sep_net_tc": 22375.45,
           "sep_comm_tc": 671.26,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 29405.34,
+          "oct_comm_tc": 882.16,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 252015.26,
+              "comm": 15128.91,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 225263.45,
+              "comm": 10063.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 78804.9,
+              "comm": 2752.2,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 22375.45,
+              "comm": 671.26,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 29405.34,
+              "comm": 882.16,
+              "bad": false
+            }
+          }
         },
         {
           "name": "常雨佳",
@@ -6215,7 +9334,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "张吉祥",
@@ -6249,7 +9372,37 @@
           "pp_group": "百货一组",
           "sep_net_tc": 28956.41,
           "sep_comm_tc": 579.13,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 47819.84,
+          "oct_comm_tc": 956.4,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 13387.0,
+              "comm": 566.39,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 24900.73,
+              "comm": 498.01,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 43438.73,
+              "comm": 868.77,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 28956.41,
+              "comm": 579.13,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 47819.84,
+              "comm": 956.4,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张甜静",
@@ -6283,7 +9436,32 @@
           "pp_group": "百货一组",
           "sep_net_tc": 26589.0,
           "sep_comm_tc": 531.78,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 51980.82,
+          "oct_comm_tc": 1039.62,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 16259.64,
+              "comm": 325.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 48693.67,
+              "comm": 973.87,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 26589.0,
+              "comm": 531.78,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 51980.82,
+              "comm": 1039.62,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王硕硕",
@@ -6317,7 +9495,32 @@
           "pp_group": "百货一组",
           "sep_net_tc": 45499.16,
           "sep_comm_tc": 909.98,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 58078.51,
+          "oct_comm_tc": 1161.57,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 14900.37,
+              "comm": 298.0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 13773.52,
+              "comm": 275.47,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 45499.16,
+              "comm": 909.98,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 58078.51,
+              "comm": 1161.57,
+              "bad": false
+            }
+          }
         },
         {
           "name": "马赛赛",
@@ -6353,7 +9556,37 @@
           "pp_group": "百货一组",
           "sep_net_tc": 7715.68,
           "sep_comm_tc": 1632.99,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 16240.24,
+          "oct_comm_tc": 3943.65,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 37896.9,
+              "comm": 1112.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 15822.73,
+              "comm": 1157.41,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 12892.24,
+              "comm": 2022.0,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 7715.68,
+              "comm": 1632.99,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 16240.24,
+              "comm": 3943.65,
+              "bad": false
+            }
+          }
         },
         {
           "name": "蔺姣",
@@ -6387,7 +9620,37 @@
           "pp_group": "百货二组",
           "sep_net_tc": 31252.78,
           "sep_comm_tc": 625.06,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 55330.08,
+          "oct_comm_tc": 1106.6,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 72146.4,
+              "comm": 2497.1,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 38529.32,
+              "comm": 770.6,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 26540.87,
+              "comm": 530.82,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 31252.78,
+              "comm": 625.06,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 55330.08,
+              "comm": 1106.6,
+              "bad": false
+            }
+          }
         },
         {
           "name": "杨兰兰",
@@ -6421,7 +9684,37 @@
           "pp_group": "二组",
           "sep_net_tc": 29393.5,
           "sep_comm_tc": 1724.78,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 34370.36,
+          "oct_comm_tc": 1916.77,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 62946.25,
+              "comm": 2858.63,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 82209.38,
+              "comm": 4213.78,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 56848.13,
+              "comm": 2969.59,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 29393.5,
+              "comm": 1724.78,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 34370.36,
+              "comm": 1916.77,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李泽",
@@ -6452,7 +9745,37 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 79309.52,
+              "comm": 3472.25,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 31730.73,
+              "comm": 951.92,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 3618.29,
+              "comm": 108.55,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "贾怡帆",
@@ -6486,7 +9809,37 @@
           "pp_group": "二组",
           "sep_net_tc": 106951.69,
           "sep_comm_tc": 4793.45,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 81872.66,
+          "oct_comm_tc": 3461.35,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 121714.83,
+              "comm": 5855.23,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 79690.05,
+              "comm": 4249.64,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 126214.08,
+              "comm": 6409.02,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 106951.69,
+              "comm": 4793.45,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 81872.66,
+              "comm": 3461.35,
+              "bad": false
+            }
+          }
         },
         {
           "name": "沈雪妮",
@@ -6523,7 +9876,37 @@
           "pp_group": "二组",
           "sep_net_tc": 43518.85,
           "sep_comm_tc": 1315.03,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 42663.13,
+          "oct_comm_tc": 1281.51,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 120712.05,
+              "comm": 6473.76,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 95468.45,
+              "comm": 3583.48,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 80332.79,
+              "comm": 2850.88,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 43518.85,
+              "comm": 1315.03,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 42663.13,
+              "comm": 1281.51,
+              "bad": false
+            }
+          }
         },
         {
           "name": "文富豪",
@@ -6554,7 +9937,37 @@
           "m7_mgmt": 0,
           "sep_net_tc": 4040.74,
           "sep_comm_tc": 121.22,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 14013.83,
+              "comm": 528.53,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 30230.84,
+              "comm": 906.93,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 6624.42,
+              "comm": 198.73,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 4040.74,
+              "comm": 121.22,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "宋洋洋",
@@ -6585,7 +9998,22 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 5255.19,
+              "comm": 178.14,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 494.62,
+              "comm": 14.84,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王曼绮",
@@ -6616,7 +10044,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 1784.22,
           "sep_comm_tc": 53.53,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 2011.78,
+              "comm": 60.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 6848.15,
+              "comm": 205.44,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 1784.22,
+              "comm": 53.53,
+              "bad": false
+            }
+          }
         },
         {
           "name": "谢西倩",
@@ -6647,7 +10095,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 10610.37,
+              "comm": 318.31,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         }
       ],
       "dept_end_row": null,
@@ -6730,7 +10198,16 @@
       "aug_net_total": 949164.83,
       "aug_comm_person_total": 43872.09,
       "sep_net_total": 577194.92,
-      "sep_comm_person_total": 24122.97
+      "sep_comm_person_total": 24122.97,
+      "oct_net_total": 722661.99,
+      "oct_comm_person_total": 31597.87,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "二部",
@@ -6952,7 +10429,37 @@
           "pp_group": "一组",
           "sep_net_tc": 17415.61,
           "sep_comm_tc": 2554.01,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 39393.36,
+          "oct_comm_tc": 3108.06,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 80008.93,
+              "comm": 2262.2,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 69866.47,
+              "comm": 4817.59,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 80946.33,
+              "comm": 4492.4,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 17415.61,
+              "comm": 2554.01,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 39393.36,
+              "comm": 3108.06,
+              "bad": false
+            }
+          }
         },
         {
           "name": "孟大蒙",
@@ -6991,7 +10498,37 @@
           "pp_group": "二组",
           "sep_net_tc": 20613.03,
           "sep_comm_tc": 618.39,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 21321.95,
+          "oct_comm_tc": 639.66,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 50718.68,
+              "comm": 2305.18,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 22360.52,
+              "comm": 670.82,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 13650.47,
+              "comm": 409.51,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 20613.03,
+              "comm": 618.39,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 21321.95,
+              "comm": 639.66,
+              "bad": false
+            }
+          }
         },
         {
           "name": "马怡琪",
@@ -7030,7 +10567,37 @@
           "pp_group": "一组",
           "sep_net_tc": 1568.13,
           "sep_comm_tc": 47.04,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 52402.88,
+          "oct_comm_tc": 1696.12,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 30738.6,
+              "comm": 1314.28,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 56748.6,
+              "comm": 1869.94,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 25379.5,
+              "comm": 761.39,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 1568.13,
+              "comm": 47.04,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 52402.88,
+              "comm": 1696.12,
+              "bad": false
+            }
+          }
         },
         {
           "name": "甘佳欣",
@@ -7069,7 +10636,37 @@
           "pp_group": "一组",
           "sep_net_tc": 3469.3,
           "sep_comm_tc": 104.08,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 16922.37,
+          "oct_comm_tc": 507.67,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 8119.24,
+              "comm": 296.39,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 61245.77,
+              "comm": 2049.83,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 67315.78,
+              "comm": 2292.63,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 3469.3,
+              "comm": 104.08,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 16922.37,
+              "comm": 507.67,
+              "bad": false
+            }
+          }
         },
         {
           "name": "商务",
@@ -7103,7 +10700,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "天猫复购",
@@ -7137,7 +10738,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "邵静芳",
@@ -7168,7 +10773,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 124818.21,
           "sep_comm_tc": 5247.04,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 60397.82,
+          "oct_comm_tc": 2229.13,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 3158.56,
+              "comm": 94.76,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 124818.21,
+              "comm": 5247.04,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 60397.82,
+              "comm": 2229.13,
+              "bad": false
+            }
+          }
         },
         {
           "name": "田颖",
@@ -7199,7 +10824,17 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 16569.85,
+              "comm": 497.1,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李紫怡",
@@ -7230,7 +10865,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 36263.25,
+              "comm": 995.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 44009.55,
+              "comm": 1360.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 13490.11,
+              "comm": 504.49,
+              "bad": false
+            }
+          }
         },
         {
           "name": "郭世慧",
@@ -7266,7 +10921,32 @@
           "pp_group": "一组",
           "sep_net_tc": 3210.05,
           "sep_comm_tc": 96.3,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 8690.89,
+          "oct_comm_tc": 260.73,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 24514.52,
+              "comm": 735.44,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 9978.71,
+              "comm": 299.36,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 3210.05,
+              "comm": 96.3,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 8690.89,
+              "comm": 260.73,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新1",
@@ -7297,7 +10977,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "胡宵雪",
@@ -7332,7 +11016,37 @@
           "pp_group": "三组",
           "sep_net_tc": 14232.55,
           "sep_comm_tc": 994.17,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 50400.28,
+          "oct_comm_tc": 4325.67,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 83352.7,
+              "comm": 2881.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 79662.3,
+              "comm": 4499.47,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 60596.9,
+              "comm": 3407.56,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 14232.55,
+              "comm": 994.17,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 50400.28,
+              "comm": 4325.67,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李成龙",
@@ -7363,7 +11077,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "张颖柯",
@@ -7397,7 +11115,37 @@
           "pp_group": "三组",
           "sep_net_tc": 33593.8,
           "sep_comm_tc": 839.85,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 71880.3,
+          "oct_comm_tc": 2315.81,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 50297.41,
+              "comm": 2238.16,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 25686.38,
+              "comm": 642.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 79264.57,
+              "comm": 2574.26,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 33593.8,
+              "comm": 839.85,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 71880.3,
+              "comm": 2315.81,
+              "bad": false
+            }
+          }
         },
         {
           "name": "许晓宁",
@@ -7431,7 +11179,37 @@
           "pp_group": "三组",
           "sep_net_tc": 8963.48,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 40369.03,
+          "oct_comm_tc": 1212.92,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 45267.66,
+              "comm": 2005.42,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 101731.47,
+              "comm": 3777.92,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 19846.67,
+              "comm": 496.17,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 8963.48,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 40369.03,
+              "comm": 1212.92,
+              "bad": false
+            }
+          }
         },
         {
           "name": "吴俊豪",
@@ -7469,7 +11247,37 @@
           "pp_group": "四组",
           "sep_net_tc": 7711.31,
           "sep_comm_tc": 859.18,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 18199.1,
+          "oct_comm_tc": 1510.59,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 84513.09,
+              "comm": 2552.8,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 61398.0,
+              "comm": 3026.05,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 21364.72,
+              "comm": 2168.15,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 7711.31,
+              "comm": 859.18,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 18199.1,
+              "comm": 1510.59,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李佳音",
@@ -7500,7 +11308,37 @@
           "m7_mgmt": 0,
           "sep_net_tc": 20974.5,
           "sep_comm_tc": 629.24,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 13788.32,
+          "oct_comm_tc": 413.65,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 40367.3,
+              "comm": 1747.51,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 6795.26,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 38327.97,
+              "comm": 1149.84,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 20974.5,
+              "comm": 629.24,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 13788.32,
+              "comm": 413.65,
+              "bad": false
+            }
+          }
         },
         {
           "name": "吴若寒",
@@ -7535,7 +11373,37 @@
           "pp_group": "四组",
           "sep_net_tc": 14118.47,
           "sep_comm_tc": 446.34,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 32573.82,
+          "oct_comm_tc": 977.21,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 58517.56,
+              "comm": 2649.26,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 51146.26,
+              "comm": 1645.9,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 62829.09,
+              "comm": 2113.16,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 14118.47,
+              "comm": 446.34,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 32573.82,
+              "comm": 977.21,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王小雨-试岗",
@@ -7569,7 +11437,27 @@
           "pp_group": "四组",
           "sep_net_tc": 4557.29,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 27868.82,
+          "oct_comm_tc": 836.06,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 985.42,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 4557.29,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 27868.82,
+              "comm": 836.06,
+              "bad": false
+            }
+          }
         },
         {
           "name": "赵寒冰-试岗",
@@ -7600,7 +11488,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "王思妤",
@@ -7632,7 +11524,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -7707,7 +11603,16 @@
       "aug_net_total": 497134.8,
       "aug_comm_person_total": 20763.68,
       "sep_net_total": 275245.73,
-      "sep_comm_person_total": 12435.64
+      "sep_comm_person_total": 12435.64,
+      "oct_net_total": 454208.94,
+      "oct_comm_person_total": 20033.28,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "三部",
@@ -7800,7 +11705,37 @@
           "pp_group": "一组",
           "sep_net_tc": 71449.23,
           "sep_comm_tc": 2611.04,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 19085.5,
+          "oct_comm_tc": 845.06,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 62065.74,
+              "comm": 1686.2,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 46480.24,
+              "comm": 1648.67,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 140788.24,
+              "comm": 5776.82,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 71449.23,
+              "comm": 2611.04,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 19085.5,
+              "comm": 845.06,
+              "bad": false
+            }
+          }
         },
         {
           "name": "翟文裕",
@@ -7834,7 +11769,32 @@
           "pp_group": "一组",
           "sep_net_tc": 31031.66,
           "sep_comm_tc": 775.79,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 36792.19,
+          "oct_comm_tc": 919.8,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 13173.06,
+              "comm": 395.2,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 24134.66,
+              "comm": 603.37,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 31031.66,
+              "comm": 775.79,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 36792.19,
+              "comm": 919.8,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新人",
@@ -7865,7 +11825,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "张楠楠",
@@ -7899,7 +11863,37 @@
           "pp_group": "二组",
           "sep_net_tc": 25864.45,
           "sep_comm_tc": 783.05,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 27649.34,
+          "oct_comm_tc": 695.24,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 33967.63,
+              "comm": 850.7,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 57118.45,
+              "comm": 1750.51,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 40719.6,
+              "comm": 1452.36,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 25864.45,
+              "comm": 783.05,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 27649.34,
+              "comm": 695.24,
+              "bad": false
+            }
+          }
         },
         {
           "name": "史梦棋",
@@ -7930,7 +11924,37 @@
           "m7_mgmt": 0,
           "sep_net_tc": 689.75,
           "sep_comm_tc": 20.69,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 1170.88,
+          "oct_comm_tc": 35.13,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 14507.08,
+              "comm": 361.44,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 6099.49,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 1739.6,
+              "comm": 52.19,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 689.75,
+              "comm": 20.69,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 1170.88,
+              "comm": 35.13,
+              "bad": false
+            }
+          }
         },
         {
           "name": "雍梦鸽",
@@ -7961,7 +11985,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 16581.4,
+              "comm": 497.44,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 21337.17,
+              "comm": 640.12,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新人",
@@ -7992,7 +12036,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -8015,7 +12063,16 @@
       "aug_net_total": 228719.27,
       "aug_comm_person_total": 8524.86,
       "sep_net_total": 129035.09,
-      "sep_comm_person_total": 4190.57
+      "sep_comm_person_total": 4190.57,
+      "oct_net_total": 84697.91,
+      "oct_comm_person_total": 2495.23,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "六部",
@@ -8144,7 +12201,37 @@
           "pp_group": "一组",
           "sep_net_tc": 33955.44,
           "sep_comm_tc": 334.7,
-          "sep_comm_bad": true
+          "sep_comm_bad": true,
+          "oct_net_tc": 6630.63,
+          "oct_comm_tc": 565.15,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 34850.6,
+              "comm": 1022.5,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 74678.46,
+              "comm": 3505.97,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 33675.76,
+              "comm": 2487.67,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 33955.44,
+              "comm": 334.7,
+              "bad": true
+            },
+            "2026-10": {
+              "net": 6630.63,
+              "comm": 565.15,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张梦歌",
@@ -8179,7 +12266,32 @@
           "pp_group": "一组",
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 25993.91,
+          "oct_comm_tc": 779.82,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 36567.64,
+              "comm": 1611.0,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 42374.16,
+              "comm": 1271.22,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 71431.75,
+              "comm": 2032.91,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 25993.91,
+              "comm": 779.82,
+              "bad": false
+            }
+          }
         },
         {
           "name": "陈蕊",
@@ -8214,7 +12326,37 @@
           "pp_group": "一组",
           "sep_net_tc": 2561.04,
           "sep_comm_tc": 76.8,
-          "sep_comm_bad": true
+          "sep_comm_bad": true,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 26989.22,
+              "comm": 1214.54,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 4487.56,
+              "comm": 134.63,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 30833.08,
+              "comm": 924.99,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 2561.04,
+              "comm": 76.8,
+              "bad": true
+            },
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "冯东平",
@@ -8246,7 +12388,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "王鑫",
@@ -8278,7 +12424,27 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 7079.49,
+              "comm": 106.19,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 13383.57,
+              "comm": 401.51,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "赵梦瑶",
@@ -8312,7 +12478,37 @@
           "pp_group": "一组",
           "sep_net_tc": 6454.45,
           "sep_comm_tc": 193.6,
-          "sep_comm_bad": true
+          "sep_comm_bad": true,
+          "oct_net_tc": 6300.16,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 9298.81,
+              "comm": 127.97,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 5499.1,
+              "comm": 165.0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 6812.67,
+              "comm": 154.38,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 6454.45,
+              "comm": 193.6,
+              "bad": true
+            },
+            "2026-10": {
+              "net": 6300.16,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "于鹏展",
@@ -8347,7 +12543,37 @@
           "pp_group": "二组",
           "sep_net_tc": 22875.45,
           "sep_comm_tc": 751.19,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 20429.62,
+          "oct_comm_tc": 818.68,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 122367.95,
+              "comm": 6704.01,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 120334.64,
+              "comm": 4925.56,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 33989.99,
+              "comm": 1171.01,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 22875.45,
+              "comm": 751.19,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 20429.62,
+              "comm": 818.68,
+              "bad": false
+            }
+          }
         },
         {
           "name": "庾云龙",
@@ -8382,7 +12608,37 @@
           "pp_group": "二组",
           "sep_net_tc": 20864.61,
           "sep_comm_tc": 625.94,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 9130.51,
+          "oct_comm_tc": 273.92,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 39956.88,
+              "comm": 1763.55,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 21294.51,
+              "comm": 638.84,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 27709.75,
+              "comm": 831.29,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 20864.61,
+              "comm": 625.94,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 9130.51,
+              "comm": 273.92,
+              "bad": false
+            }
+          }
         },
         {
           "name": "陈书慧",
@@ -8417,7 +12673,37 @@
           "pp_group": "二组",
           "sep_net_tc": 12985.12,
           "sep_comm_tc": 389.55,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 41158.13,
+          "oct_comm_tc": 1246.33,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 11181.25,
+              "comm": 167.72,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 21766.41,
+              "comm": 653.0,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 30262.83,
+              "comm": 907.88,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 12985.12,
+              "comm": 389.55,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 41158.13,
+              "comm": 1246.33,
+              "bad": false
+            }
+          }
         },
         {
           "name": "商务",
@@ -8448,7 +12734,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "张楠",
@@ -8484,7 +12774,37 @@
           "pp_group": "二组",
           "sep_net_tc": 22386.89,
           "sep_comm_tc": 1959.55,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 30672.56,
+          "oct_comm_tc": 1775.16,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 84318.16,
+              "comm": 1948.46,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 60046.36,
+              "comm": 4082.3,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 46004.18,
+              "comm": 2536.55,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 22386.89,
+              "comm": 1959.55,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 30672.56,
+              "comm": 1775.16,
+              "bad": false
+            }
+          }
         },
         {
           "name": "林源月",
@@ -8515,7 +12835,22 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 16687.95,
+              "comm": 333.8,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 5042.58,
+              "comm": 100.85,
+              "bad": false
+            }
+          }
         }
       ],
       "dept_end_row": null,
@@ -8554,7 +12889,16 @@
       "aug_net_total": 285762.59,
       "aug_comm_person_total": 11147.53,
       "sep_net_total": 122083.0,
-      "sep_comm_person_total": 4331.33
+      "sep_comm_person_total": 4331.33,
+      "oct_net_total": 140315.52,
+      "oct_comm_person_total": 5459.06,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "七部",
@@ -8700,7 +13044,27 @@
           "pp_group": "二组",
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 19136.53,
+              "comm": 0,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 903.12,
+              "comm": 27.1,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 131.1,
+              "comm": 3.93,
+              "bad": false
+            }
+          }
         },
         {
           "name": "段云洁",
@@ -8737,7 +13101,37 @@
           "pp_group": "一组",
           "sep_net_tc": 67890.93,
           "sep_comm_tc": 3372.02,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 76856.68,
+          "oct_comm_tc": 3457.73,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 41962.27,
+              "comm": 1224.9,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 16427.27,
+              "comm": 2318.69,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 27699.36,
+              "comm": 2610.56,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 67890.93,
+              "comm": 3372.02,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 76856.68,
+              "comm": 3457.73,
+              "bad": false
+            }
+          }
         },
         {
           "name": "韦向前",
@@ -8772,7 +13166,37 @@
           "pp_group": "一组",
           "sep_net_tc": 46396.25,
           "sep_comm_tc": 1455.85,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 51403.78,
+              "comm": 2116.64,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 52567.27,
+              "comm": 1702.7,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 50030.7,
+              "comm": 1601.23,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 46396.25,
+              "comm": 1455.85,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李依晨",
@@ -8807,7 +13231,27 @@
           "pp_group": "一组",
           "sep_net_tc": 32021.67,
           "sep_comm_tc": 960.65,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 42605.2,
+          "oct_comm_tc": 1304.21,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 32254.1,
+              "comm": 967.62,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 32021.67,
+              "comm": 960.65,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 42605.2,
+              "comm": 1304.21,
+              "bad": false
+            }
+          }
         },
         {
           "name": "宋一鸣",
@@ -8838,7 +13282,32 @@
           "m7_mgmt": 0,
           "sep_net_tc": 7176.34,
           "sep_comm_tc": 215.29,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 15295.18,
+              "comm": 641.43,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 27394.33,
+              "comm": 821.83,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 54921.42,
+              "comm": 1796.86,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 7176.34,
+              "comm": 215.29,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李春利",
@@ -8882,7 +13351,37 @@
           "pp_group": "二组",
           "sep_net_tc": 63401.94,
           "sep_comm_tc": 2230.09,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 76361.11,
+          "oct_comm_tc": 2556.9,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-06": {
+              "net": 101967.88,
+              "comm": 4851.08,
+              "bad": false
+            },
+            "2026-07": {
+              "net": 94026.41,
+              "comm": 3200.94,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 60143.68,
+              "comm": 2206.78,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 63401.94,
+              "comm": 2230.09,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 76361.11,
+              "comm": 2556.9,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王淼淼",
@@ -8913,7 +13412,17 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-08": {
+              "net": 829.44,
+              "comm": 24.88,
+              "bad": false
+            }
+          }
         },
         {
           "name": "王诗琪",
@@ -8944,7 +13453,22 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 1346.69,
+              "comm": 40.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 18836.67,
+              "comm": 565.1,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新人组长1",
@@ -8977,7 +13501,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -9020,7 +13548,16 @@
       "aug_net_total": 244846.47,
       "aug_comm_person_total": 9776.96,
       "sep_net_total": 216887.13,
-      "sep_comm_person_total": 8233.9
+      "sep_comm_person_total": 8233.9,
+      "oct_net_total": 195822.99,
+      "oct_comm_person_total": 7318.84,
+      "hist_m_keys": [
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "宠元气友组",
@@ -9104,7 +13641,32 @@
           "pp_group": "一组",
           "sep_net_tc": 1873.83,
           "sep_comm_tc": 253.03,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 5862.38,
+          "oct_comm_tc": 781.78,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 12029.76,
+              "comm": 1448.93,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 18998.57,
+              "comm": 1008.3,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 1873.83,
+              "comm": 253.03,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 5862.38,
+              "comm": 781.78,
+              "bad": false
+            }
+          }
         },
         {
           "name": "张东帅",
@@ -9138,7 +13700,32 @@
           "pp_group": "二组",
           "sep_net_tc": 4503.25,
           "sep_comm_tc": 135.1,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 3025.35,
+          "oct_comm_tc": 90.76,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 92709.3,
+              "comm": 3435.5,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 38162.24,
+              "comm": 1144.87,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 4503.25,
+              "comm": 135.1,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 3025.35,
+              "comm": 90.76,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李浩勇",
@@ -9172,7 +13759,32 @@
           "pp_group": "二组",
           "sep_net_tc": 3263.46,
           "sep_comm_tc": 97.9,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 183.41,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 2845.26,
+              "comm": 85.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 2365.68,
+              "comm": 70.97,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 3263.46,
+              "comm": 97.9,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 183.41,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "谢梦丹",
@@ -9206,7 +13818,32 @@
           "pp_group": "一组",
           "sep_net_tc": 15177.61,
           "sep_comm_tc": 455.33,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 57287.24,
+          "oct_comm_tc": 1891.49,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 3424.32,
+              "comm": 102.73,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 3306.2,
+              "comm": 99.19,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 15177.61,
+              "comm": 455.33,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 57287.24,
+              "comm": 1891.49,
+              "bad": false
+            }
+          }
         },
         {
           "name": "李岩",
@@ -9237,7 +13874,22 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 9824.53,
+              "comm": 294.74,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 0,
+              "comm": 0,
+              "bad": false
+            }
+          }
         },
         {
           "name": "新人1",
@@ -9268,7 +13920,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         },
         {
           "name": "新人2",
@@ -9299,7 +13955,11 @@
           "m7_mgmt": 0,
           "sep_net_tc": 0,
           "sep_comm_tc": 0,
-          "sep_comm_bad": false
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
         }
       ],
       "dept_end_row": null,
@@ -9312,7 +13972,15 @@
       "aug_net_total": 62832.69,
       "aug_comm_person_total": 2323.33,
       "sep_net_total": 24818.15,
-      "sep_comm_person_total": 941.36
+      "sep_comm_person_total": 941.36,
+      "oct_net_total": 66358.38,
+      "oct_comm_person_total": 2764.03,
+      "hist_m_keys": [
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     }
   ],
   "targets_7": [
@@ -111513,8 +116181,8 @@
     },
     "full_pull": {
       "ok": true,
-      "last_at": "2026-11-30 10:44",
-      "age_h": 0.0,
+      "last_at": "2026-11-30 10:45:15",
+      "age_h": 0.4,
       "today_count": 2,
       "daily": {
         "2026-11-23": 9,
@@ -111528,7 +116196,7 @@
       "runs": 111,
       "fail_streak": 0,
       "gap_h": 8,
-      "note": "最近一次全量 2026-11-30 10:44（0.0 小时前）· 今日已完成 2 轮"
+      "note": "最近一次全量 2026-11-30 10:45:15（0.4 小时前）· 今日已完成 2 轮"
     }
   },
   "dingtalk_org": {
