@@ -2,21 +2,21 @@
   "overview": {
     "current_month": "2026-12",
     "last_month": "2026-11",
-    "cutoff_day": 1,
-    "period_label": "1日",
-    "last_month_period": "11月1-0日",
-    "yesterday": "2026-11-30",
+    "cutoff_day": 2,
+    "period_label": "2日",
+    "last_month_period": "11月1-1日",
+    "yesterday": "2026-12-01",
     "departments": [
       {
         "name": "一部",
         "leader": "王雪娅",
         "base_target": 0,
         "stretch_target": 0,
-        "actual": 0.0,
-        "actual_jul": 0.0,
-        "actual_prev": 0.0,
+        "actual": 22245.57,
+        "actual_jul": 28417.34,
+        "actual_prev": 28417.34,
         "completion": null,
-        "mom_change": 0,
+        "mom_change": -21.7,
         "target_ready": false,
         "group_count": 4,
         "person_count": 19,
@@ -25,20 +25,20 @@
         "trial_count": 6,
         "shigang_count": 0,
         "shigang_list": [],
-        "yesterday_actual": 13645.64,
-        "daily_eff": 682.28,
-        "monthly_eff": 0.0
+        "yesterday_actual": 22245.57,
+        "daily_eff": 1112.28,
+        "monthly_eff": 1112.28
       },
       {
         "name": "二部",
         "leader": "高营",
         "base_target": 0,
         "stretch_target": 0,
-        "actual": -9.0,
-        "actual_jul": 0.0,
-        "actual_prev": 0.0,
+        "actual": 21735.56,
+        "actual_jul": 16596.42,
+        "actual_prev": 16596.42,
         "completion": null,
-        "mom_change": 0,
+        "mom_change": 31.0,
         "target_ready": false,
         "group_count": 5,
         "person_count": 21,
@@ -68,20 +68,20 @@
             "status": "在职"
           }
         ],
-        "yesterday_actual": 12009.02,
-        "daily_eff": 1091.73,
-        "monthly_eff": -0.82
+        "yesterday_actual": 21735.56,
+        "daily_eff": 1975.96,
+        "monthly_eff": 1975.96
       },
       {
         "name": "三部",
         "leader": "高营",
         "base_target": 0,
         "stretch_target": 0,
-        "actual": 0.0,
-        "actual_jul": 0.0,
-        "actual_prev": 0.0,
+        "actual": 2684.49,
+        "actual_jul": 1440.02,
+        "actual_prev": 1440.02,
         "completion": null,
-        "mom_change": 0,
+        "mom_change": 86.4,
         "target_ready": false,
         "group_count": 2,
         "person_count": 7,
@@ -90,20 +90,20 @@
         "trial_count": 1,
         "shigang_count": 0,
         "shigang_list": [],
-        "yesterday_actual": 1148.27,
-        "daily_eff": 287.07,
-        "monthly_eff": 0.0
+        "yesterday_actual": 2684.49,
+        "daily_eff": 671.12,
+        "monthly_eff": 671.12
       },
       {
         "name": "六部",
         "leader": "李秀琦",
         "base_target": 0,
         "stretch_target": 0,
-        "actual": 0.0,
-        "actual_jul": 0.0,
-        "actual_prev": 0.0,
+        "actual": 5276.9,
+        "actual_jul": 4971.61,
+        "actual_prev": 4971.61,
         "completion": null,
-        "mom_change": 0,
+        "mom_change": 6.1,
         "target_ready": false,
         "group_count": 3,
         "person_count": 12,
@@ -112,20 +112,20 @@
         "trial_count": 3,
         "shigang_count": 0,
         "shigang_list": [],
-        "yesterday_actual": 3680.75,
-        "daily_eff": 525.82,
-        "monthly_eff": 0.0
+        "yesterday_actual": 5276.9,
+        "daily_eff": 753.84,
+        "monthly_eff": 753.84
       },
       {
         "name": "七部",
         "leader": "韩晴",
         "base_target": 0,
         "stretch_target": 0,
-        "actual": 0.0,
-        "actual_jul": 0.0,
-        "actual_prev": 0.0,
+        "actual": 9473.68,
+        "actual_jul": 7506.12,
+        "actual_prev": 7506.12,
         "completion": null,
-        "mom_change": 0,
+        "mom_change": 26.2,
         "target_ready": false,
         "group_count": 4,
         "person_count": 9,
@@ -145,21 +145,21 @@
             "status": "在职"
           }
         ],
-        "yesterday_actual": 6717.93,
-        "daily_eff": 671.79,
-        "monthly_eff": 0.0
+        "yesterday_actual": 9473.68,
+        "daily_eff": 947.37,
+        "monthly_eff": 947.37
       },
       {
         "name": "宠元气友组",
         "leader": "陈华锋",
-        "base_target": 0,
-        "stretch_target": 0,
-        "actual": 0.0,
-        "actual_jul": 0.0,
-        "actual_prev": 0.0,
-        "completion": null,
-        "mom_change": 0,
-        "target_ready": false,
+        "base_target": 140000,
+        "stretch_target": 160000,
+        "actual": 514.0,
+        "actual_jul": 1308.0,
+        "actual_prev": 1308.0,
+        "completion": 0.4,
+        "mom_change": -60.7,
+        "target_ready": true,
         "group_count": 2,
         "person_count": 7,
         "staff_count": 9,
@@ -167,20 +167,20 @@
         "trial_count": 5,
         "shigang_count": 0,
         "shigang_list": [],
-        "yesterday_actual": 523.09,
-        "daily_eff": 58.12,
-        "monthly_eff": 0.0
+        "yesterday_actual": 514.0,
+        "daily_eff": 57.11,
+        "monthly_eff": 57.11
       },
       {
         "name": "八部",
         "leader": "孙雅莉",
         "base_target": 150000.0,
         "stretch_target": 0.0,
-        "actual": 0.0,
-        "actual_jul": 0.0,
-        "actual_prev": 0.0,
-        "completion": 0.0,
-        "mom_change": 0,
+        "actual": 1042.4,
+        "actual_jul": 383.06,
+        "actual_prev": 383.06,
+        "completion": 0.7,
+        "mom_change": 172.1,
         "target_ready": true,
         "group_count": 1,
         "person_count": 2,
@@ -191,7 +191,7 @@
         "shigang_list": [],
         "yesterday_actual": 0,
         "daily_eff": 0.0,
-        "monthly_eff": 0.0,
+        "monthly_eff": 521.2,
         "no_daily": false,
         "target_source": "用户提供《11月宠物目标拆解·八部》截图（小组总目标15万；个人 孙雅莉10万/王静5万；无冲刺目标）",
         "person_targets": [
@@ -235,15 +235,15 @@
       }
     ],
     "data_through_day": 1,
-    "generated_at": "2026-12-01 18:02",
-    "expect_day": 0,
+    "generated_at": "2026-12-02 10:15",
+    "expect_day": 1,
     "dept_last_day": {
-      "一部": 0,
+      "一部": 1,
       "二部": 1,
-      "三部": 0,
-      "六部": 0,
-      "七部": 0,
-      "宠元气友组": 0
+      "三部": 1,
+      "六部": 1,
+      "七部": 1,
+      "宠元气友组": 1
     },
     "pending_depts": []
   },
@@ -6542,67 +6542,395 @@
       "name": "宠元气友组",
       "leader": "陈华锋",
       "month": "12月",
-      "base_target_total": 0,
-      "stretch_target_total": 0,
+      "base_target_total": 140000,
+      "stretch_target_total": 160000,
       "actual_total": 0,
       "groups": [
         {
-          "name": "维生素团队",
+          "name": "一组",
           "lead_clean_name": "鲁起飞",
           "members": [],
           "products": [
             {
-              "name": "元气友复合维生素片",
-              "base_target": 120000,
-              "stretch_target": 160000,
-              "actual": 59305.16,
-              "daily_keys": [
-                "元气友维生素"
-              ],
-              "actual_jul": 122488.86
-            }
-          ],
-          "base_target": 120000,
-          "stretch_target": 160000,
-          "actual": 59305.16
-        },
-        {
-          "name": "猫粮团队",
-          "lead_clean_name": "鲁起飞",
-          "members": [],
-          "products": [
-            {
-              "name": "元气友全价全期鲜肉冻干猫粮",
+              "name": "元气友复合维生素片+猫粮+化毛片",
               "base_target": 70000,
-              "stretch_target": 100000,
-              "actual": 4258.01,
-              "daily_keys": [
-                "元气友猫粮"
-              ],
+              "stretch_target": 80000,
+              "actual": 0,
+              "daily_keys": [],
               "actual_jul": 0
             }
           ],
           "base_target": 70000,
-          "stretch_target": 100000,
-          "actual": 4258.01
+          "stretch_target": 80000
+        },
+        {
+          "name": "二组",
+          "lead_clean_name": "张东帅",
+          "members": [],
+          "products": [
+            {
+              "name": "漱口水",
+              "base_target": 70000,
+              "stretch_target": 80000,
+              "actual": 0,
+              "daily_keys": [],
+              "actual_jul": 0
+            }
+          ],
+          "base_target": 70000,
+          "stretch_target": 80000
         }
       ],
-      "persons": [],
+      "persons": [
+        {
+          "name": "高诗雅",
+          "product": "元气友复合维生素片",
+          "group_base": 50000,
+          "group_stretch": 60000,
+          "person_base": 20000,
+          "person_stretch": 30000,
+          "actual": 0,
+          "daily_keys": [],
+          "actual_jul": 0,
+          "jul_net": 0,
+          "jul_comm": 0,
+          "m6_net": 0,
+          "m6_comm": 0,
+          "m6_mgmt": 0,
+          "m7_net": 0,
+          "m7_comm": 0,
+          "m7_mgmt": 0,
+          "aug_net_tc": 0,
+          "aug_comm_tc": 0,
+          "aug_comm_bad": false,
+          "sep_net_tc": 0,
+          "sep_comm_tc": 0,
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-10": {
+              "net": 0.0,
+              "comm": 0.0,
+              "bad": false
+            }
+          }
+        },
+        {
+          "name": "鲁起飞",
+          "product": "元气友复合维生素片",
+          "group_base": 0,
+          "group_stretch": 0,
+          "person_base": 30000,
+          "person_stretch": 30000,
+          "actual": 0,
+          "daily_keys": [],
+          "actual_jul": 0,
+          "jul_net": 0,
+          "jul_comm": 0,
+          "m6_net": 0,
+          "m6_comm": 0,
+          "m6_mgmt": 0,
+          "m7_net": 12029.76,
+          "m7_comm": 1448.93,
+          "m7_mgmt": 0,
+          "aug_net_tc": 18998.57,
+          "aug_comm_tc": 1008.3,
+          "aug_comm_bad": false,
+          "sep_net_tc": 1873.83,
+          "sep_comm_tc": 253.03,
+          "sep_comm_bad": false,
+          "oct_net_tc": 5862.38,
+          "oct_comm_tc": 781.78,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 12029.76,
+              "comm": 1448.93,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 18998.57,
+              "comm": 1008.3,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 1873.83,
+              "comm": 253.03,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 5862.38,
+              "comm": 781.78,
+              "bad": false
+            }
+          }
+        },
+        {
+          "name": "张东帅",
+          "product": "元气友漱口水",
+          "group_base": 60000,
+          "group_stretch": 70000,
+          "person_base": 20000,
+          "person_stretch": 20000,
+          "actual": 0,
+          "daily_keys": [],
+          "actual_jul": 0,
+          "jul_net": 0,
+          "jul_comm": 0,
+          "m6_net": 0,
+          "m6_comm": 0,
+          "m6_mgmt": 0,
+          "m7_net": 92709.3,
+          "m7_comm": 3435.5,
+          "m7_mgmt": 0,
+          "aug_net_tc": 38162.24,
+          "aug_comm_tc": 1144.87,
+          "aug_comm_bad": false,
+          "sep_net_tc": 4503.25,
+          "sep_comm_tc": 135.1,
+          "sep_comm_bad": false,
+          "oct_net_tc": 3025.35,
+          "oct_comm_tc": 90.76,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 92709.3,
+              "comm": 3435.5,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 38162.24,
+              "comm": 1144.87,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 4503.25,
+              "comm": 135.1,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 3025.35,
+              "comm": 90.76,
+              "bad": false
+            }
+          }
+        },
+        {
+          "name": "李浩勇",
+          "product": "元气友漱口水",
+          "group_base": 0,
+          "group_stretch": 0,
+          "person_base": 15000,
+          "person_stretch": 20000,
+          "actual": 0,
+          "daily_keys": [],
+          "actual_jul": 0,
+          "jul_net": 0,
+          "jul_comm": 0,
+          "m6_net": 0,
+          "m6_comm": 0,
+          "m6_mgmt": 0,
+          "m7_net": 2845.26,
+          "m7_comm": 85.4,
+          "m7_mgmt": 0,
+          "aug_net_tc": 2365.68,
+          "aug_comm_tc": 70.97,
+          "aug_comm_bad": false,
+          "sep_net_tc": 3263.46,
+          "sep_comm_tc": 97.9,
+          "sep_comm_bad": false,
+          "oct_net_tc": 183.41,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 2845.26,
+              "comm": 85.4,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 2365.68,
+              "comm": 70.97,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 3263.46,
+              "comm": 97.9,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 183.41,
+              "comm": 0.0,
+              "bad": false
+            }
+          }
+        },
+        {
+          "name": "史甜笑",
+          "product": "元气友漱口水",
+          "group_base": 0,
+          "group_stretch": 0,
+          "person_base": 15000,
+          "person_stretch": 20000,
+          "actual": 0,
+          "daily_keys": [],
+          "actual_jul": 0,
+          "jul_net": 0,
+          "jul_comm": 0,
+          "m6_net": 0,
+          "m6_comm": 0,
+          "m6_mgmt": 0,
+          "m7_net": 0,
+          "m7_comm": 0,
+          "m7_mgmt": 0,
+          "aug_net_tc": 0,
+          "aug_comm_tc": 0,
+          "aug_comm_bad": false,
+          "sep_net_tc": 0,
+          "sep_comm_tc": 0,
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
+        },
+        {
+          "name": "吕旭敏",
+          "product": "元气友漱口水",
+          "group_base": 0,
+          "group_stretch": 0,
+          "person_base": 10000,
+          "person_stretch": 10000,
+          "actual": 0,
+          "daily_keys": [],
+          "actual_jul": 0,
+          "jul_net": 0,
+          "jul_comm": 0,
+          "m6_net": 0,
+          "m6_comm": 0,
+          "m6_mgmt": 0,
+          "m7_net": 0,
+          "m7_comm": 0,
+          "m7_mgmt": 0,
+          "aug_net_tc": 0,
+          "aug_comm_tc": 0,
+          "aug_comm_bad": false,
+          "sep_net_tc": 0,
+          "sep_comm_tc": 0,
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {}
+        },
+        {
+          "name": "殷嘉蕾",
+          "product": "元气友全价全期鲜肉冻干猫粮",
+          "group_base": 10000,
+          "group_stretch": 20000,
+          "person_base": 10000,
+          "person_stretch": 20000,
+          "actual": 0,
+          "daily_keys": [],
+          "actual_jul": 0,
+          "jul_net": 0,
+          "jul_comm": 0,
+          "m6_net": 0,
+          "m6_comm": 0,
+          "m6_mgmt": 0,
+          "m7_net": 0,
+          "m7_comm": 0,
+          "m7_mgmt": 0,
+          "aug_net_tc": 0,
+          "aug_comm_tc": 0,
+          "aug_comm_bad": false,
+          "sep_net_tc": 0,
+          "sep_comm_tc": 0,
+          "sep_comm_bad": false,
+          "oct_net_tc": 0,
+          "oct_comm_tc": 0,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-10": {
+              "net": 0.0,
+              "comm": 0.0,
+              "bad": false
+            }
+          }
+        },
+        {
+          "name": "谢梦丹",
+          "product": "元气友化毛片",
+          "group_base": 20000,
+          "group_stretch": 30000,
+          "person_base": 20000,
+          "person_stretch": 30000,
+          "actual": 0,
+          "daily_keys": [],
+          "actual_jul": 0,
+          "jul_net": 0,
+          "jul_comm": 0,
+          "m6_net": 0,
+          "m6_comm": 0,
+          "m6_mgmt": 0,
+          "m7_net": 3424.32,
+          "m7_comm": 102.73,
+          "m7_mgmt": 0,
+          "aug_net_tc": 3306.2,
+          "aug_comm_tc": 99.19,
+          "aug_comm_bad": false,
+          "sep_net_tc": 15177.61,
+          "sep_comm_tc": 455.33,
+          "sep_comm_bad": false,
+          "oct_net_tc": 57287.24,
+          "oct_comm_tc": 1891.49,
+          "oct_comm_bad": false,
+          "hist_m": {
+            "2026-07": {
+              "net": 3424.32,
+              "comm": 102.73,
+              "bad": false
+            },
+            "2026-08": {
+              "net": 3306.2,
+              "comm": 99.19,
+              "bad": false
+            },
+            "2026-09": {
+              "net": 15177.61,
+              "comm": 455.33,
+              "bad": false
+            },
+            "2026-10": {
+              "net": 57287.24,
+              "comm": 1891.49,
+              "bad": false
+            }
+          }
+        }
+      ],
       "dept_end_row": null,
       "actual_jul": 0,
       "jul_net_total": 120833.17,
       "jul_comm_total": 6575.55,
       "m5_net_total": 0,
       "m6_net_total": 0,
-      "m7_net_total": 0,
-      "target_ready": false,
-      "aug_net_total": 0,
-      "aug_comm_person_total": 0,
-      "sep_net_total": 0,
-      "sep_comm_person_total": 0,
-      "oct_net_total": 0,
-      "oct_comm_person_total": 0,
-      "hist_m_keys": []
+      "m7_net_total": 111008.64,
+      "target_ready": true,
+      "aug_net_total": 62832.69,
+      "aug_comm_person_total": 2323.33,
+      "sep_net_total": 24818.15,
+      "sep_comm_person_total": 941.36,
+      "oct_net_total": 66358.38,
+      "oct_comm_person_total": 2764.03,
+      "hist_m_keys": [
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     {
       "name": "八部",
@@ -13487,8 +13815,8 @@
         "stretch": 0.0
       },
       "宠元气友组": {
-        "base": 0.0,
-        "stretch": 0.0
+        "base": 140000.0,
+        "stretch": 160000.0
       },
       "八部": {
         "base": 150000.0,
@@ -13691,7 +14019,7 @@
           "2026-08": "1,104,041.97",
           "2026-09": "701,858.60",
           "2026-10": "916,606.04",
-          "2026-11": "0.00"
+          "2026-11": "22,245.57"
         },
         "rate": {
           "2026-08": "112.66%",
@@ -13703,7 +14031,7 @@
           "2026-08": "53,855.71",
           "2026-09": "35,992.75",
           "2026-10": "40,738.05",
-          "2026-11": "0.00"
+          "2026-11": "988.69"
         },
         "regular": {
           "2026-08": "11",
@@ -14158,7 +14486,7 @@
           "2026-08": "617,440.01",
           "2026-09": "436,376.80",
           "2026-10": "718,787.77",
-          "2026-11": "-9.00"
+          "2026-11": "21,735.56"
         },
         "rate": {
           "2026-08": "57.70%",
@@ -14170,7 +14498,7 @@
           "2026-08": "34,302.22",
           "2026-09": "26,447.08",
           "2026-10": "46,373.40",
-          "2026-11": "-0.60"
+          "2026-11": "1,449.04"
         },
         "regular": {
           "2026-08": "11",
@@ -14660,7 +14988,7 @@
           "2026-08": "237,724.44",
           "2026-09": "144,161.59",
           "2026-10": "91,184.95",
-          "2026-11": "0.00"
+          "2026-11": "2,684.49"
         },
         "rate": {
           "2026-08": "67.92%",
@@ -14672,7 +15000,7 @@
           "2026-08": "29,715.56",
           "2026-09": "20,594.51",
           "2026-10": "16,579.08",
-          "2026-11": "0.00"
+          "2026-11": "536.90"
         },
         "regular": {
           "2026-08": "3",
@@ -15086,7 +15414,7 @@
           "2026-08": "328,911.17",
           "2026-09": "201,765.66",
           "2026-10": "183,830.51",
-          "2026-11": "0.00"
+          "2026-11": "5,276.90"
         },
         "rate": {
           "2026-08": "69.98%",
@@ -15098,7 +15426,7 @@
           "2026-08": "26,312.89",
           "2026-09": "16,813.80",
           "2026-10": "15,319.21",
-          "2026-11": "0.00"
+          "2026-11": "555.46"
         },
         "regular": {
           "2026-08": "7",
@@ -15448,7 +15776,7 @@
           "2026-08": "305,339.17",
           "2026-09": "311,929.00",
           "2026-10": "285,364.00",
-          "2026-11": "0.00"
+          "2026-11": "9,473.68"
         },
         "rate": {
           "2026-08": "78.29%",
@@ -15460,7 +15788,7 @@
           "2026-08": "26,551.23",
           "2026-09": "29,707.52",
           "2026-10": "27,177.52",
-          "2026-11": "0.00"
+          "2026-11": "789.47"
         },
         "regular": {
           "2026-08": "4",
@@ -16086,25 +16414,25 @@
           "2026-08": "190,000",
           "2026-09": "190,000",
           "2026-10": "160,000",
-          "2026-11": "0"
+          "2026-11": "140,000"
         },
         "actual": {
           "2026-08": "62,832.69",
           "2026-09": "25,549.15",
           "2026-10": "66,358.38",
-          "2026-11": "0.00"
+          "2026-11": "514.00"
         },
         "rate": {
           "2026-08": "33.07%",
           "2026-09": "13.45%",
           "2026-10": "41.47%",
-          "2026-11": ""
+          "2026-11": "0.4%"
         },
         "avg_eff": {
           "2026-08": "9,666.57",
           "2026-09": "3,649.88",
           "2026-10": "8,847.78",
-          "2026-11": "0.00"
+          "2026-11": "60.47"
         },
         "regular": {
           "2026-08": "3",
@@ -16527,6 +16855,19 @@
         "冬马满分粮": -729.6499999999999,
         "uiko辅酶": 198.05
       },
+      "2026-12": {
+        "uiko化毛球片": 745.69,
+        "uiko南极磷虾油": 329.93,
+        "uiko猫粮": 572.65,
+        "uiko维生素": 6907.19,
+        "uiko鱼油": 272.0,
+        "元气友滑板": 2422.44,
+        "元气友缝纫机": 5660.64,
+        "冬马猫粮": 4613.45,
+        "冬马维生素": 389.88,
+        "冬马试吃50g": 108.7,
+        "孕妇枕": 223.0
+      },
       "2026-02": {
         "uiko便携装试吃": 332.86,
         "uiko化毛球片": 570.81,
@@ -16943,7 +17284,22 @@
         "虎太郎泌尿片": 67.2
       },
       "2026-12": {
-        "虎太郎漱口水": -9.0
+        "优小可猫粮": 737.88,
+        "优小可猫粮试吃": 304.52,
+        "冬马漱口水": 5715.86,
+        "虎太郎乳化鱼油": 389.22,
+        "虎太郎化毛片": 722.81,
+        "虎太郎升级猫粮": 1020.8,
+        "虎太郎夹心猫粮": 1593.57,
+        "虎太郎夹心试吃": 111.01,
+        "虎太郎排毛晶球三角酥": 2362.72,
+        "虎太郎漱口水": 2159.72,
+        "虎太郎猫条": 106.19,
+        "虎太郎生骨肉猫粮": 5528.45,
+        "虎太郎生骨肉试吃": 233.54,
+        "虎太郎磷虾油": 19.6,
+        "虎太郎维生素": 694.55,
+        "虎太郎罐头": 35.12
       }
     },
     "三部": {
@@ -17035,6 +17391,11 @@
         "幽兔维生素": 30620.320000000003,
         "幽兔乳化鱼油": 401.31000000000006,
         "幽兔卵磷脂": 220.92000000000002
+      },
+      "2026-12": {
+        "幽兔排毛粉": 1328.16,
+        "幽兔猫粮": 713.94,
+        "幽兔维生素": 642.39
       }
     },
     "六部": {
@@ -17188,6 +17549,15 @@
         "映鹿辅酶": 488.76,
         "映鹿罐头": 414.73,
         "映鹿大型犬狗粮": 460.8
+      },
+      "2026-12": {
+        "映鹿乳化鱼油": 672.72,
+        "映鹿犬粮": 114.79,
+        "映鹿猫粮": 3738.11,
+        "映鹿猫粮试吃": 99.62,
+        "映鹿维生素": 405.74,
+        "益生熊试吃": 166.92,
+        "益生熊钙片": 79.0
       }
     },
     "七部": {
@@ -17322,6 +17692,21 @@
         "桂姨冻干卵磷脂": 370.82000000000005,
         "益生熊试吃": 9.9
       },
+      "2026-12": {
+        "桂姨乳化鱼油": 81.1,
+        "桂姨化毛片": 84.65,
+        "桂姨烘焙猫粮": 3335.35,
+        "桂姨烘焙猫粮试吃": 138.19,
+        "桂姨牙膏": 82.9,
+        "桂姨维生素": 339.01,
+        "桂姨膨化猫粮": 2882.29,
+        "桂姨膨化猫粮试吃": 239.41,
+        "益生熊漱口水": 630.53,
+        "益生熊猫粮": 1327.3,
+        "益生熊维生素": 87.03,
+        "益生熊试吃": 166.92,
+        "益生熊钙片": 79.0
+      },
       "2026-02": {
         "桂姨乳化鱼油": 37239.880000000005,
         "桂姨烘焙猫粮": 85708.45,
@@ -17377,6 +17762,9 @@
       "2026-11": {
         "元气友猫粮": 4390.51,
         "元气友维生素": 30795.809999999998
+      },
+      "2026-12": {
+        "元气友维生素": 514.0
       }
     },
     "八部": {
@@ -17389,6 +17777,10 @@
         "优小可猫粮": 18041.16,
         "优小可猫粮试吃": 3748.309999999999,
         "优小可辅酶": 380.23
+      },
+      "2026-12": {
+        "优小可猫粮": 737.88,
+        "优小可猫粮试吃": 304.52
       }
     }
   },
@@ -21187,6 +21579,22 @@
         }
       },
       "2026-12-01": {
+        "t": 22245.57,
+        "p": {
+          "uiko化毛球片": 745.69,
+          "uiko南极磷虾油": 329.93,
+          "uiko猫粮": 572.65,
+          "uiko维生素": 6907.19,
+          "uiko鱼油": 272.0,
+          "元气友滑板": 2422.44,
+          "元气友缝纫机": 5660.64,
+          "冬马猫粮": 4613.45,
+          "冬马维生素": 389.88,
+          "冬马试吃50g": 108.7,
+          "孕妇枕": 223.0
+        }
+      },
+      "2026-12-02": {
         "t": 0.0
       }
     },
@@ -25625,10 +26033,28 @@
         }
       },
       "2026-12-01": {
-        "t": -9.0,
+        "t": 21735.56,
         "p": {
-          "虎太郎漱口水": -9.0
+          "优小可猫粮": 737.88,
+          "优小可猫粮试吃": 304.52,
+          "冬马漱口水": 5715.86,
+          "虎太郎乳化鱼油": 389.22,
+          "虎太郎化毛片": 722.81,
+          "虎太郎升级猫粮": 1020.8,
+          "虎太郎夹心猫粮": 1593.57,
+          "虎太郎夹心试吃": 111.01,
+          "虎太郎排毛晶球三角酥": 2362.72,
+          "虎太郎漱口水": 2159.72,
+          "虎太郎猫条": 106.19,
+          "虎太郎生骨肉猫粮": 5528.45,
+          "虎太郎生骨肉试吃": 233.54,
+          "虎太郎磷虾油": 19.6,
+          "虎太郎维生素": 694.55,
+          "虎太郎罐头": 35.12
         }
+      },
+      "2026-12-02": {
+        "t": 0.0
       }
     },
     "三部": {
@@ -27324,6 +27750,14 @@
         }
       },
       "2026-12-01": {
+        "t": 2684.49,
+        "p": {
+          "幽兔排毛粉": 1328.16,
+          "幽兔猫粮": 713.94,
+          "幽兔维生素": 642.39
+        }
+      },
+      "2026-12-02": {
         "t": 0.0
       }
     },
@@ -29606,6 +30040,18 @@
         }
       },
       "2026-12-01": {
+        "t": 5276.9,
+        "p": {
+          "映鹿乳化鱼油": 672.72,
+          "映鹿犬粮": 114.79,
+          "映鹿猫粮": 3738.11,
+          "映鹿猫粮试吃": 99.62,
+          "映鹿维生素": 405.74,
+          "益生熊试吃": 166.92,
+          "益生熊钙片": 79.0
+        }
+      },
+      "2026-12-02": {
         "t": 0.0
       }
     },
@@ -30118,6 +30564,24 @@
         }
       },
       "2026-12-01": {
+        "t": 9473.68,
+        "p": {
+          "桂姨乳化鱼油": 81.1,
+          "桂姨化毛片": 84.65,
+          "桂姨烘焙猫粮": 3335.35,
+          "桂姨烘焙猫粮试吃": 138.19,
+          "桂姨牙膏": 82.9,
+          "桂姨维生素": 339.01,
+          "桂姨膨化猫粮": 2882.29,
+          "桂姨膨化猫粮试吃": 239.41,
+          "益生熊漱口水": 630.53,
+          "益生熊猫粮": 1327.3,
+          "益生熊维生素": 87.03,
+          "益生熊试吃": 166.92,
+          "益生熊钙片": 79.0
+        }
+      },
+      "2026-12-02": {
         "t": 0.0
       },
       "2026-06-10": {
@@ -33135,6 +33599,12 @@
         }
       },
       "2026-12-01": {
+        "t": 514.0,
+        "p": {
+          "元气友维生素": 514.0
+        }
+      },
+      "2026-12-02": {
         "t": 0.0
       }
     },
@@ -33438,6 +33908,13 @@
         }
       },
       "2026-12-01": {
+        "t": 1042.4,
+        "p": {
+          "优小可猫粮": 737.88,
+          "优小可猫粮试吃": 304.52
+        }
+      },
+      "2026-12-02": {
         "t": 0.0
       }
     }
@@ -33451,7 +33928,7 @@
         "hire_date": "2025/10/13",
         "regular_date": "2025/12/1",
         "enter_date": "2026/06/23",
-        "cycle": "161.00",
+        "cycle": "162.00",
         "remark": null,
         "archive": ""
       },
@@ -33462,7 +33939,7 @@
         "hire_date": "2025/12/01",
         "regular_date": "2026/3/1",
         "enter_date": "2026/06/15",
-        "cycle": "169.00",
+        "cycle": "170.00",
         "remark": "晋升P3",
         "archive": ""
       },
@@ -33473,7 +33950,7 @@
         "hire_date": "2026/03/09",
         "regular_date": "2026/6/1",
         "enter_date": "2026/08/13",
-        "cycle": "110.00",
+        "cycle": "111.00",
         "remark": null,
         "archive": ""
       },
@@ -33484,7 +33961,7 @@
         "hire_date": "2026/05/14",
         "regular_date": "2026/7/1",
         "enter_date": "2026/06/01",
-        "cycle": "183.00",
+        "cycle": "184.00",
         "remark": "转正晋升P2",
         "archive": ""
       },
@@ -33495,7 +33972,7 @@
         "hire_date": "2026/04/07",
         "regular_date": "2026/7/1",
         "enter_date": "2026/06/24",
-        "cycle": "160.00",
+        "cycle": "161.00",
         "remark": null,
         "archive": ""
       },
@@ -33506,7 +33983,7 @@
         "hire_date": "2025/01/13",
         "regular_date": "2025/4/1",
         "enter_date": "2026/06/23",
-        "cycle": "161.00",
+        "cycle": "162.00",
         "remark": null,
         "archive": ""
       },
@@ -33517,7 +33994,7 @@
         "hire_date": "2025/11/24",
         "regular_date": "2026/2/1",
         "enter_date": "2026/04/20",
-        "cycle": "225.00",
+        "cycle": "226.00",
         "remark": null,
         "archive": ""
       },
@@ -33528,7 +34005,7 @@
         "hire_date": "2025/12/29",
         "regular_date": "2026/6/1",
         "enter_date": "2026/05/01",
-        "cycle": "214.00",
+        "cycle": "215.00",
         "remark": null,
         "archive": ""
       },
@@ -33539,7 +34016,7 @@
         "hire_date": "2025/06/16",
         "regular_date": "2025/12/1",
         "enter_date": "2026/06/23",
-        "cycle": "161.00",
+        "cycle": "162.00",
         "remark": null,
         "archive": ""
       },
@@ -33550,7 +34027,7 @@
         "hire_date": "2025/12/05",
         "regular_date": "2026/3/1",
         "enter_date": "2026/06/23",
-        "cycle": "161.00",
+        "cycle": "162.00",
         "remark": "晋升P3\n2026.11.7变回潜力",
         "archive": ""
       },
@@ -33561,7 +34038,7 @@
         "hire_date": "2025/04/24",
         "regular_date": "2025/10/1",
         "enter_date": "2026/06/23",
-        "cycle": "161.00",
+        "cycle": "162.00",
         "remark": null,
         "archive": ""
       },
@@ -33572,7 +34049,7 @@
         "hire_date": "2025/05/15",
         "regular_date": "2025/8/11",
         "enter_date": "2026/06/23",
-        "cycle": "161.00",
+        "cycle": "162.00",
         "remark": null,
         "archive": ""
       },
@@ -33583,7 +34060,7 @@
         "hire_date": "2025/08/18",
         "regular_date": "2025/12/1",
         "enter_date": "2026/06/23",
-        "cycle": "161.00",
+        "cycle": "162.00",
         "remark": null,
         "archive": ""
       },
@@ -33594,7 +34071,7 @@
         "hire_date": "2025/03/20",
         "regular_date": "2025/5/1",
         "enter_date": "2026/06/20",
-        "cycle": "164.00",
+        "cycle": "165.00",
         "remark": null,
         "archive": ""
       },
@@ -33605,7 +34082,7 @@
         "hire_date": "2026/11/05",
         "regular_date": "",
         "enter_date": "2026/05/21",
-        "cycle": "194.00",
+        "cycle": "195.00",
         "remark": null,
         "archive": ""
       },
@@ -33616,7 +34093,7 @@
         "hire_date": "2025/06/24",
         "regular_date": "2025/8/1",
         "enter_date": "2026/07/02",
-        "cycle": "152.00",
+        "cycle": "153.00",
         "remark": null,
         "archive": ""
       },
@@ -33627,7 +34104,7 @@
         "hire_date": "2026/05/18",
         "regular_date": "2026/9/1",
         "enter_date": "2026/08/12",
-        "cycle": "111.00",
+        "cycle": "112.00",
         "remark": null,
         "archive": ""
       },
@@ -33638,7 +34115,7 @@
         "hire_date": "2026/06/12",
         "regular_date": "",
         "enter_date": "2026/08/14",
-        "cycle": "109.00",
+        "cycle": "110.00",
         "remark": null,
         "archive": ""
       },
@@ -33649,7 +34126,7 @@
         "hire_date": "2026/07/08",
         "regular_date": "2026/10/1",
         "enter_date": "2026/09/08",
-        "cycle": "84.00",
+        "cycle": "85.00",
         "remark": null,
         "archive": ""
       },
@@ -33660,7 +34137,7 @@
         "hire_date": "2026/04/27",
         "regular_date": "2026/9/1",
         "enter_date": "2026/08/13",
-        "cycle": "110.00",
+        "cycle": "111.00",
         "remark": null,
         "archive": ""
       },
@@ -33671,7 +34148,7 @@
         "hire_date": "2026/05/29",
         "regular_date": "2026/9/1",
         "enter_date": "2026/08/15",
-        "cycle": "108.00",
+        "cycle": "109.00",
         "remark": null,
         "archive": ""
       },
@@ -33682,7 +34159,7 @@
         "hire_date": "2026/11/25",
         "regular_date": "",
         "enter_date": "2026/09/08",
-        "cycle": "84.00",
+        "cycle": "85.00",
         "remark": null,
         "archive": ""
       },
@@ -33693,7 +34170,7 @@
         "hire_date": "2026/03/02",
         "regular_date": "2026/6/1",
         "enter_date": "2026/09/08",
-        "cycle": "84.00",
+        "cycle": "85.00",
         "remark": null,
         "archive": ""
       },
@@ -33704,7 +34181,7 @@
         "hire_date": "2026/07/30",
         "regular_date": "2026/11/1",
         "enter_date": "",
-        "cycle": "46357.00",
+        "cycle": "46358.00",
         "remark": null,
         "archive": ""
       },
@@ -33715,7 +34192,7 @@
         "hire_date": "2026/07/15",
         "regular_date": "2026/10/1",
         "enter_date": "2026/11/07",
-        "cycle": "24.00",
+        "cycle": "25.00",
         "remark": null,
         "archive": ""
       },
@@ -33726,7 +34203,7 @@
         "hire_date": "2026/08/06",
         "regular_date": "2026/11/1",
         "enter_date": "2026/11/07",
-        "cycle": "24.00",
+        "cycle": "25.00",
         "remark": null,
         "archive": ""
       },
@@ -33737,7 +34214,7 @@
         "hire_date": "2026/09/21",
         "regular_date": "",
         "enter_date": "2026/11/07",
-        "cycle": "24.00",
+        "cycle": "25.00",
         "remark": null,
         "archive": ""
       },
@@ -33748,7 +34225,7 @@
         "hire_date": "2026/07/20",
         "regular_date": "2026/9/1",
         "enter_date": "2026/11/07",
-        "cycle": "24.00",
+        "cycle": "25.00",
         "remark": null,
         "archive": ""
       },
@@ -33759,7 +34236,7 @@
         "hire_date": "2026/08/28",
         "regular_date": "2026/11/1",
         "enter_date": "2026/11/07",
-        "cycle": "24.00",
+        "cycle": "25.00",
         "remark": null,
         "archive": ""
       }
@@ -46724,9 +47201,9 @@
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/11/30",
-        "deadline": "",
-        "done": "",
-        "progress": null,
+        "deadline": "2026/11/30 19:57",
+        "done": "11/30",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -46735,9 +47212,9 @@
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/11/30",
-        "deadline": "",
-        "done": "",
-        "progress": null,
+        "deadline": "2026/11/30 19:57",
+        "done": "11/30",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -46748,7 +47225,7 @@
         "created": "2026/11/30",
         "deadline": "2026/11/30 16:10",
         "done": "11/30",
-        "progress": null,
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -46900,9 +47377,9 @@
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/11/30",
-        "deadline": "",
-        "done": "",
-        "progress": null,
+        "deadline": "2026/12/01 19:56",
+        "done": "12/01",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -46911,7 +47388,7 @@
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/11/30",
-        "deadline": "",
+        "deadline": "2026/12/02 19:55",
         "done": "",
         "progress": null,
         "interviewee": null,
@@ -46924,7 +47401,7 @@
         "created": "2026/12/01",
         "deadline": "2026/12/01 19:00",
         "done": "12/01",
-        "progress": null,
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -46967,8 +47444,8 @@
         "creator": null,
         "created": "2026/12/01",
         "deadline": "2026/12/01 19:00",
-        "done": "",
-        "progress": null,
+        "done": "12/01",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -46979,7 +47456,7 @@
         "created": "2026/12/01",
         "deadline": "2026/12/01 19:00",
         "done": "",
-        "progress": null,
+        "progress": "未完成",
         "interviewee": null,
         "record": null
       },
@@ -46989,19 +47466,19 @@
         "creator": null,
         "created": "2026/12/01",
         "deadline": "2026/12/01 19:00",
-        "done": "",
-        "progress": null,
+        "done": "12/01",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
       {
-        "task": "数据BP跟进事项节点和问卷调查问题及解决方案后同步各负责人",
+        "task": "BP跟进事项节点和问卷调查问题及解决方案后同步各负责人",
         "owner": "罗思会",
         "creator": null,
         "created": "2026/12/01",
         "deadline": "2026/12/01 19:00",
-        "done": "",
-        "progress": null,
+        "done": "12/01",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -47021,14 +47498,14 @@
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/12/01",
-        "deadline": "",
-        "done": "",
-        "progress": null,
+        "deadline": "2026/12/01 19:56",
+        "done": "12/01",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
       {
-        "task": "双启架构及团队名称变更对接员工关系",
+        "task": "双启架构及团队名称变更对接审核",
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/12/01",
@@ -47100,6 +47577,28 @@
         "created": "2026/12/01",
         "deadline": "2026/12/01 18:25",
         "done": "",
+        "progress": "已完成",
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "参与望辰周会",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/01",
+        "deadline": "2026/12/01 19:00",
+        "done": "12/01",
+        "progress": "已完成",
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "星辰一部葛梦晴试岗期面谈",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/01",
+        "deadline": "2026/12/01 19:00",
+        "done": "12/01",
         "progress": "已完成",
         "interviewee": null,
         "record": null
@@ -52967,7 +53466,7 @@
         "dept": "星辰三部",
         "status": "自离",
         "stage": "试岗",
-        "age": "19",
+        "age": "20",
         "level": "P1",
         "type": "离职面谈（自离）",
         "interviewer": "罗思会",
@@ -69586,7 +70085,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "0",
+        "days": "1",
         "time": "2026/12/01"
       },
       {
@@ -69604,7 +70103,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "0",
+        "days": "1",
         "time": "2026/12/01"
       },
       {
@@ -69613,7 +70112,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "-1",
+        "days": "0",
         "time": "2026/12/01"
       },
       {
@@ -69640,15 +70139,15 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "0",
+        "days": "1",
         "time": "2026/12/01"
       },
       {
         "name": "郭晨浩",
         "post": "新媒体编辑",
         "chushi": "是",
-        "fushi": "",
-        "offer": "",
+        "fushi": "是",
+        "offer": "已接",
         "days": "0",
         "time": "2026/12/01"
       },
@@ -69657,8 +70156,8 @@
         "post": "新媒体编辑",
         "chushi": "是",
         "fushi": "是",
-        "offer": "",
-        "days": "0",
+        "offer": "已接",
+        "days": "1",
         "time": "2026/12/01"
       },
       {
@@ -69666,8 +70165,8 @@
         "post": "新媒体编辑",
         "chushi": "是",
         "fushi": "是",
-        "offer": "",
-        "days": "0",
+        "offer": "已接",
+        "days": "1",
         "time": "2026/12/01"
       },
       {
@@ -69702,8 +70201,80 @@
         "post": "新媒体编辑",
         "chushi": "是",
         "fushi": "是",
+        "offer": "已接",
+        "days": "-4",
+        "time": "2026/12/01"
+      },
+      {
+        "name": "倪熠帆",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "已接",
+        "days": "-1",
+        "time": "2026/12/01"
+      },
+      {
+        "name": "王晨曦",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "否",
         "offer": "",
         "days": "0",
+        "time": "2026/12/01"
+      },
+      {
+        "name": "丁佳旭",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "已接",
+        "days": "1",
+        "time": "2026/12/01"
+      },
+      {
+        "name": "龚晓鸽",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "已接",
+        "days": "1",
+        "time": "2026/12/01"
+      },
+      {
+        "name": "李诗恩",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "未接",
+        "days": "0",
+        "time": "2026/12/01"
+      },
+      {
+        "name": "马思雯",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "未接",
+        "days": "0",
+        "time": "2026/12/01"
+      },
+      {
+        "name": "苗梦菁",
+        "post": "招聘专员",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "已接",
+        "days": "0",
+        "time": "2026/12/01"
+      },
+      {
+        "name": "刘雨馨",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "已接",
+        "days": "1",
         "time": "2026/12/01"
       },
       {
@@ -69720,8 +70291,8 @@
         "post": "新媒体编辑",
         "chushi": "是",
         "fushi": "是",
-        "offer": "",
-        "days": "0",
+        "offer": "已接",
+        "days": "1",
         "time": "2026/11/30"
       },
       {
@@ -69730,7 +70301,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "0",
+        "days": "1",
         "time": "2026/11/30"
       },
       {
@@ -69757,7 +70328,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "1",
+        "days": "2",
         "time": "2026/11/30"
       },
       {
@@ -69766,7 +70337,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "0",
+        "days": "1",
         "time": "2026/11/30"
       },
       {
@@ -69775,7 +70346,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "1",
+        "days": "2",
         "time": "2026/11/30"
       },
       {
@@ -69802,7 +70373,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "1",
+        "days": "2",
         "time": "2026/11/30"
       },
       {
@@ -69828,7 +70399,7 @@
         "post": "新媒体推广主管",
         "chushi": "是",
         "fushi": "否",
-        "offer": "待定",
+        "offer": "",
         "days": "0",
         "time": "2026/11/30"
       },
@@ -69847,7 +70418,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "0",
+        "days": "1",
         "time": "2026/11/30"
       },
       {
@@ -69865,7 +70436,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "1",
+        "days": "2",
         "time": "2026/11/30"
       },
       {
@@ -69883,7 +70454,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "0",
+        "days": "1",
         "time": "2026/11/30"
       },
       {
@@ -69901,7 +70472,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/28"
       },
       {
@@ -69910,7 +70481,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/28"
       },
       {
@@ -69919,7 +70490,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/28"
       },
       {
@@ -69946,7 +70517,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "1",
+        "days": "2",
         "time": "2026/11/28"
       },
       {
@@ -69955,7 +70526,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/27"
       },
       {
@@ -69982,7 +70553,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/27"
       },
       {
@@ -69991,7 +70562,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "1",
+        "days": "2",
         "time": "2026/11/27"
       },
       {
@@ -70000,7 +70571,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "-1",
+        "days": "-4",
         "time": "2026/11/27"
       },
       {
@@ -70009,7 +70580,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/27"
       },
       {
@@ -70054,7 +70625,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "1",
+        "days": "2",
         "time": "2026/11/27"
       },
       {
@@ -70063,7 +70634,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "5",
+        "days": "6",
         "time": "2026/11/26"
       },
       {
@@ -70090,7 +70661,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/26"
       },
       {
@@ -70108,7 +70679,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "5",
+        "days": "6",
         "time": "2026/11/26"
       },
       {
@@ -70126,7 +70697,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/26"
       },
       {
@@ -70135,7 +70706,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/26"
       },
       {
@@ -70180,7 +70751,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/26"
       },
       {
@@ -70225,7 +70796,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/26"
       },
       {
@@ -70234,7 +70805,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/26"
       },
       {
@@ -70243,7 +70814,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/26"
       },
       {
@@ -70252,7 +70823,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "6",
+        "days": "7",
         "time": "2026/11/25"
       },
       {
@@ -70279,7 +70850,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "2",
+        "days": "3",
         "time": "2026/11/25"
       },
       {
@@ -70342,7 +70913,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "6",
+        "days": "7",
         "time": "2026/11/25"
       },
       {
@@ -70387,7 +70958,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "6",
+        "days": "7",
         "time": "2026/11/25"
       },
       {
@@ -70396,7 +70967,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "5",
+        "days": "6",
         "time": "2026/11/25"
       },
       {
@@ -70432,7 +71003,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "6",
+        "days": "7",
         "time": "2026/11/24"
       },
       {
@@ -70450,7 +71021,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "5",
+        "days": "6",
         "time": "2026/11/24"
       },
       {
@@ -70486,7 +71057,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "6",
+        "days": "7",
         "time": "2026/11/24"
       },
       {
@@ -70495,7 +71066,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "6",
+        "days": "7",
         "time": "2026/11/24"
       },
       {
@@ -70513,7 +71084,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "6",
+        "days": "7",
         "time": "2026/11/24"
       },
       {
@@ -70549,7 +71120,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "5",
+        "days": "6",
         "time": "2026/11/24"
       },
       {
@@ -70567,7 +71138,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "7",
+        "days": "8",
         "time": "2026/11/23"
       },
       {
@@ -70657,7 +71228,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "7",
+        "days": "8",
         "time": "2026/11/23"
       },
       {
@@ -70666,7 +71237,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "8",
+        "days": "9",
         "time": "2026/11/23"
       },
       {
@@ -70675,7 +71246,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "7",
+        "days": "8",
         "time": "2026/11/23"
       },
       {
@@ -70693,7 +71264,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/21"
       },
       {
@@ -70747,7 +71318,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/21"
       },
       {
@@ -70801,7 +71372,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/20"
       },
       {
@@ -70810,7 +71381,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "8",
+        "days": "9",
         "time": "2026/11/20"
       },
       {
@@ -70909,7 +71480,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/19"
       },
       {
@@ -70927,7 +71498,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/19"
       },
       {
@@ -70936,7 +71507,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/19"
       },
       {
@@ -70963,7 +71534,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "7",
+        "days": "8",
         "time": "2026/11/19"
       },
       {
@@ -70990,7 +71561,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "1",
+        "days": "2",
         "time": "2026/11/19"
       },
       {
@@ -71017,7 +71588,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/19"
       },
       {
@@ -71053,7 +71624,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/19"
       },
       {
@@ -71107,7 +71678,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/18"
       },
       {
@@ -71116,7 +71687,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/18"
       },
       {
@@ -71134,7 +71705,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/18"
       },
       {
@@ -71161,7 +71732,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "7",
+        "days": "8",
         "time": "2026/11/18"
       },
       {
@@ -71179,7 +71750,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "13",
+        "days": "14",
         "time": "2026/11/18"
       },
       {
@@ -71197,7 +71768,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "13",
+        "days": "14",
         "time": "2026/11/18"
       },
       {
@@ -71206,7 +71777,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/18"
       },
       {
@@ -71215,7 +71786,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/18"
       },
       {
@@ -71224,7 +71795,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/18"
       },
       {
@@ -71233,7 +71804,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/18"
       },
       {
@@ -71242,7 +71813,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/18"
       },
       {
@@ -71269,7 +71840,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "13",
+        "days": "14",
         "time": "2026/11/18"
       },
       {
@@ -71287,7 +71858,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/18"
       },
       {
@@ -71296,7 +71867,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/18"
       },
       {
@@ -71305,7 +71876,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/18"
       },
       {
@@ -71323,7 +71894,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "14",
+        "days": "15",
         "time": "2026/11/17"
       },
       {
@@ -71377,7 +71948,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "14",
+        "days": "15",
         "time": "2026/11/17"
       },
       {
@@ -71386,7 +71957,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "13",
+        "days": "14",
         "time": "2026/11/17"
       },
       {
@@ -71404,7 +71975,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/17"
       },
       {
@@ -71413,7 +71984,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/17"
       },
       {
@@ -71431,7 +72002,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "13",
+        "days": "14",
         "time": "2026/11/17"
       },
       {
@@ -71467,7 +72038,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/17"
       },
       {
@@ -71539,7 +72110,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "14",
+        "days": "15",
         "time": "2026/11/16"
       },
       {
@@ -71548,7 +72119,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/16"
       },
       {
@@ -71629,7 +72200,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/16"
       },
       {
@@ -71674,7 +72245,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "未接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/13"
       },
       {
@@ -71692,7 +72263,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/13"
       },
       {
@@ -71701,7 +72272,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/13"
       },
       {
@@ -71710,7 +72281,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/13"
       },
       {
@@ -71737,7 +72308,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "14",
+        "days": "15",
         "time": "2026/11/13"
       },
       {
@@ -71764,7 +72335,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/13"
       },
       {
@@ -71773,7 +72344,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/13"
       },
       {
@@ -71863,7 +72434,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "15",
+        "days": "16",
         "time": "2026/11/13"
       },
       {
@@ -71872,7 +72443,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "9",
+        "days": "10",
         "time": "2026/11/13"
       },
       {
@@ -71971,7 +72542,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/12"
       },
       {
@@ -71980,7 +72551,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/12"
       },
       {
@@ -72016,7 +72587,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/12"
       },
       {
@@ -72079,7 +72650,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/11"
       },
       {
@@ -72088,7 +72659,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "20",
+        "days": "21",
         "time": "2026/11/11"
       },
       {
@@ -72106,7 +72677,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "19",
+        "days": "20",
         "time": "2026/11/11"
       },
       {
@@ -72115,7 +72686,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/11"
       },
       {
@@ -72142,7 +72713,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/11"
       },
       {
@@ -72151,7 +72722,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "20",
+        "days": "21",
         "time": "2026/11/11"
       },
       {
@@ -72205,7 +72776,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "14",
+        "days": "15",
         "time": "2026/11/11"
       },
       {
@@ -72214,7 +72785,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "19",
+        "days": "20",
         "time": "2026/11/11"
       },
       {
@@ -72241,7 +72812,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "12",
+        "days": "13",
         "time": "2026/11/10"
       },
       {
@@ -72268,7 +72839,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "20",
+        "days": "21",
         "time": "2026/11/10"
       },
       {
@@ -72322,7 +72893,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/10"
       },
       {
@@ -72349,7 +72920,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "20",
+        "days": "21",
         "time": "2026/11/10"
       },
       {
@@ -72385,7 +72956,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/10"
       },
       {
@@ -72430,7 +73001,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "19",
+        "days": "20",
         "time": "2026/11/09"
       },
       {
@@ -72439,7 +73010,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "21",
+        "days": "22",
         "time": "2026/11/09"
       },
       {
@@ -72484,7 +73055,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "21",
+        "days": "22",
         "time": "2026/11/09"
       },
       {
@@ -72493,7 +73064,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "21",
+        "days": "22",
         "time": "2026/11/09"
       },
       {
@@ -72538,7 +73109,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/09"
       },
       {
@@ -72547,7 +73118,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "21",
+        "days": "22",
         "time": "2026/11/09"
       },
       {
@@ -72583,7 +73154,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/09"
       },
       {
@@ -72601,7 +73172,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "21",
+        "days": "22",
         "time": "2026/11/09"
       },
       {
@@ -72646,7 +73217,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "21",
+        "days": "22",
         "time": "2026/11/09"
       },
       {
@@ -72664,7 +73235,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "21",
+        "days": "22",
         "time": "2026/11/09"
       },
       {
@@ -72817,7 +73388,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/07"
       },
       {
@@ -72862,7 +73433,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "21",
+        "days": "22",
         "time": "2026/11/06"
       },
       {
@@ -72871,7 +73442,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/06"
       },
       {
@@ -72889,7 +73460,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "25",
+        "days": "26",
         "time": "2026/11/06"
       },
       {
@@ -72916,7 +73487,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/06"
       },
       {
@@ -72952,7 +73523,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/06"
       },
       {
@@ -72961,7 +73532,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/06"
       },
       {
@@ -72970,7 +73541,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/06"
       },
       {
@@ -72997,7 +73568,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/06"
       },
       {
@@ -73033,7 +73604,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "16",
+        "days": "17",
         "time": "2026/11/05"
       },
       {
@@ -73060,7 +73631,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "22",
+        "days": "23",
         "time": "2026/11/05"
       },
       {
@@ -73096,7 +73667,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "26",
+        "days": "27",
         "time": "2026/11/05"
       },
       {
@@ -73123,7 +73694,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/05"
       },
       {
@@ -73159,7 +73730,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/05"
       },
       {
@@ -73177,7 +73748,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/05"
       },
       {
@@ -73195,7 +73766,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "26",
+        "days": "27",
         "time": "2026/11/05"
       },
       {
@@ -73357,7 +73928,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "27",
+        "days": "28",
         "time": "2026/11/04"
       },
       {
@@ -73384,7 +73955,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "27",
+        "days": "28",
         "time": "2026/11/04"
       },
       {
@@ -73483,7 +74054,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "26",
+        "days": "27",
         "time": "2026/11/03"
       },
       {
@@ -73573,7 +74144,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "27",
+        "days": "28",
         "time": "2026/11/03"
       },
       {
@@ -73645,7 +74216,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "30",
+        "days": "31",
         "time": "2026/11/02"
       },
       {
@@ -73717,7 +74288,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "28",
+        "days": "29",
         "time": "2026/11/02"
       },
       {
@@ -73726,7 +74297,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/11/02"
       },
       {
@@ -73771,7 +74342,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "29",
+        "days": "30",
         "time": "2026/11/02"
       },
       {
@@ -73816,7 +74387,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "28",
+        "days": "29",
         "time": "2026/11/02"
       },
       {
@@ -73825,7 +74396,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "28",
+        "days": "29",
         "time": "2026/11/02"
       },
       {
@@ -73843,7 +74414,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "29",
+        "days": "30",
         "time": "2026/11/02"
       },
       {
@@ -73888,7 +74459,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "29",
+        "days": "30",
         "time": "2026/11/02"
       },
       {
@@ -73906,7 +74477,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "27",
+        "days": "28",
         "time": "2026/11/02"
       },
       {
@@ -73942,7 +74513,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "30",
+        "days": "31",
         "time": "2026/10/30"
       },
       {
@@ -73951,7 +74522,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "30",
+        "days": "31",
         "time": "2026/10/30"
       },
       {
@@ -74077,7 +74648,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "30",
+        "days": "31",
         "time": "2026/10/30"
       },
       {
@@ -74086,7 +74657,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "23",
+        "days": "24",
         "time": "2026/10/30"
       },
       {
@@ -74113,7 +74684,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "30",
+        "days": "31",
         "time": "2026/10/29"
       },
       {
@@ -74122,7 +74693,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "33",
+        "days": "34",
         "time": "2026/10/29"
       },
       {
@@ -74140,7 +74711,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "32",
+        "days": "33",
         "time": "2026/10/29"
       },
       {
@@ -74149,7 +74720,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "30",
+        "days": "31",
         "time": "2026/10/29"
       },
       {
@@ -74167,7 +74738,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "33",
+        "days": "34",
         "time": "2026/10/29"
       },
       {
@@ -74266,7 +74837,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "33",
+        "days": "34",
         "time": "2026/10/29"
       },
       {
@@ -74284,7 +74855,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "30",
+        "days": "31",
         "time": "2026/10/29"
       },
       {
@@ -74320,7 +74891,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "32",
+        "days": "33",
         "time": "2026/10/29"
       },
       {
@@ -74374,7 +74945,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "30",
+        "days": "31",
         "time": "2026/10/28"
       },
       {
@@ -74401,7 +74972,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "33",
+        "days": "34",
         "time": "2026/10/28"
       },
       {
@@ -74410,7 +74981,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "34",
+        "days": "35",
         "time": "2026/10/28"
       },
       {
@@ -74437,7 +75008,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "34",
+        "days": "35",
         "time": "2026/10/28"
       },
       {
@@ -74473,7 +75044,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "26",
+        "days": "27",
         "time": "2026/10/28"
       },
       {
@@ -74563,7 +75134,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "35",
+        "days": "36",
         "time": "2026/10/27"
       },
       {
@@ -74608,7 +75179,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "33",
+        "days": "34",
         "time": "2026/10/27"
       },
       {
@@ -74716,7 +75287,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "35",
+        "days": "36",
         "time": "2026/10/26"
       },
       {
@@ -74752,7 +75323,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "33",
+        "days": "34",
         "time": "2026/10/26"
       },
       {
@@ -74761,7 +75332,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "35",
+        "days": "36",
         "time": "2026/10/26"
       },
       {
@@ -74770,7 +75341,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "35",
+        "days": "36",
         "time": "2026/10/26"
       },
       {
@@ -74779,7 +75350,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "35",
+        "days": "36",
         "time": "2026/10/26"
       },
       {
@@ -74824,7 +75395,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "35",
+        "days": "36",
         "time": "2026/10/26"
       },
       {
@@ -74878,7 +75449,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/24"
       },
       {
@@ -74977,7 +75548,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/24"
       },
       {
@@ -75022,7 +75593,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/24"
       },
       {
@@ -75067,7 +75638,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "33",
+        "days": "34",
         "time": "2026/10/24"
       },
       {
@@ -75085,7 +75656,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/23"
       },
       {
@@ -75112,7 +75683,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "36",
+        "days": "37",
         "time": "2026/10/23"
       },
       {
@@ -75166,7 +75737,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "39",
+        "days": "40",
         "time": "2026/10/23"
       },
       {
@@ -75175,7 +75746,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/23"
       },
       {
@@ -75184,7 +75755,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "35",
+        "days": "36",
         "time": "2026/10/23"
       },
       {
@@ -75220,7 +75791,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/23"
       },
       {
@@ -75229,7 +75800,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/23"
       },
       {
@@ -75274,7 +75845,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "35",
+        "days": "36",
         "time": "2026/10/23"
       },
       {
@@ -75283,7 +75854,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/23"
       },
       {
@@ -75319,7 +75890,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "39",
+        "days": "40",
         "time": "2026/10/22"
       },
       {
@@ -75328,7 +75899,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/22"
       },
       {
@@ -75382,7 +75953,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "39",
+        "days": "40",
         "time": "2026/10/22"
       },
       {
@@ -75508,7 +76079,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "40",
+        "days": "41",
         "time": "2026/10/21"
       },
       {
@@ -75553,7 +76124,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "41",
+        "days": "42",
         "time": "2026/10/21"
       },
       {
@@ -75580,7 +76151,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "40",
+        "days": "41",
         "time": "2026/10/21"
       },
       {
@@ -75589,7 +76160,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/21"
       },
       {
@@ -75652,7 +76223,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "41",
+        "days": "42",
         "time": "2026/10/21"
       },
       {
@@ -75661,7 +76232,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "41",
+        "days": "42",
         "time": "2026/10/21"
       },
       {
@@ -75688,7 +76259,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "42",
+        "days": "43",
         "time": "2026/10/20"
       },
       {
@@ -75715,7 +76286,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "40",
+        "days": "41",
         "time": "2026/10/20"
       },
       {
@@ -75724,7 +76295,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "41",
+        "days": "42",
         "time": "2026/10/20"
       },
       {
@@ -75742,7 +76313,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "42",
+        "days": "43",
         "time": "2026/10/20"
       },
       {
@@ -75751,7 +76322,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/20"
       },
       {
@@ -75778,7 +76349,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/20"
       },
       {
@@ -75805,7 +76376,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "41",
+        "days": "42",
         "time": "2026/10/20"
       },
       {
@@ -75814,7 +76385,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "40",
+        "days": "41",
         "time": "2026/10/20"
       },
       {
@@ -75823,7 +76394,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "40",
+        "days": "41",
         "time": "2026/10/20"
       },
       {
@@ -75841,7 +76412,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "41",
+        "days": "42",
         "time": "2026/10/20"
       },
       {
@@ -75877,7 +76448,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "44",
+        "days": "45",
         "time": "2026/10/19"
       },
       {
@@ -75958,7 +76529,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "37",
+        "days": "38",
         "time": "2026/10/19"
       },
       {
@@ -75994,7 +76565,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "40",
+        "days": "41",
         "time": "2026/10/19"
       },
       {
@@ -76111,7 +76682,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "44",
+        "days": "45",
         "time": "2026/10/17"
       },
       {
@@ -76165,7 +76736,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "44",
+        "days": "45",
         "time": "2026/10/16"
       },
       {
@@ -76183,7 +76754,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "44",
+        "days": "45",
         "time": "2026/10/16"
       },
       {
@@ -76210,7 +76781,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "30",
+        "days": "31",
         "time": "2026/10/16"
       },
       {
@@ -76219,7 +76790,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "43",
+        "days": "44",
         "time": "2026/10/16"
       },
       {
@@ -76237,7 +76808,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "41",
+        "days": "42",
         "time": "2026/10/16"
       },
       {
@@ -76255,7 +76826,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "44",
+        "days": "45",
         "time": "2026/10/16"
       },
       {
@@ -76309,7 +76880,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "44",
+        "days": "45",
         "time": "2026/10/15"
       },
       {
@@ -76318,7 +76889,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "46",
+        "days": "47",
         "time": "2026/10/15"
       },
       {
@@ -76345,7 +76916,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "46",
+        "days": "47",
         "time": "2026/10/15"
       },
       {
@@ -76354,7 +76925,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "44",
+        "days": "45",
         "time": "2026/10/15"
       },
       {
@@ -76372,7 +76943,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "44",
+        "days": "45",
         "time": "2026/10/15"
       },
       {
@@ -76417,7 +76988,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "35",
+        "days": "36",
         "time": "2026/10/15"
       },
       {
@@ -76462,7 +77033,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "47",
+        "days": "48",
         "time": "2026/10/14"
       },
       {
@@ -76507,7 +77078,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "44",
+        "days": "45",
         "time": "2026/10/14"
       },
       {
@@ -76561,7 +77132,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "48",
+        "days": "49",
         "time": "2026/10/14"
       },
       {
@@ -76624,7 +77195,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "47",
+        "days": "48",
         "time": "2026/10/13"
       },
       {
@@ -76651,7 +77222,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "49",
+        "days": "50",
         "time": "2026/10/13"
       },
       {
@@ -76687,80 +77258,8 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "47",
+        "days": "48",
         "time": "2026/10/13"
-      },
-      {
-        "name": "赵文慧",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "否",
-        "offer": "",
-        "days": "0",
-        "time": "2026/10/13"
-      },
-      {
-        "name": "任晓莉",
-        "post": "新媒体编辑组长",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "46",
-        "time": "2026/10/13"
-      },
-      {
-        "name": "王御玺",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "否",
-        "offer": "",
-        "days": "0",
-        "time": "2026/10/13"
-      },
-      {
-        "name": "段丽委",
-        "post": "电商运营",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "47",
-        "time": "2026/10/13"
-      },
-      {
-        "name": "张胜利",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "27",
-        "time": "2026/10/13"
-      },
-      {
-        "name": "王鹏杨",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "",
-        "offer": "",
-        "days": "0",
-        "time": "2026/10/13"
-      },
-      {
-        "name": "温若雨",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "2",
-        "time": "2026/10/12"
-      },
-      {
-        "name": "于晴",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "",
-        "offer": "",
-        "days": "0",
-        "time": "2026/10/12"
       }
     ],
     "shigang_note": "来源：sheet153 招聘数据表派生（sheet3「面试+试岗」已从文档移除）",
@@ -84366,7 +84865,16 @@
         }
       }
     },
-    "二部": {},
+    "二部": {
+      "冬马漱口水": {
+        "许晓宁": {
+          "net": 0.0,
+          "jf": 0.0,
+          "group": "三组",
+          "n": 1
+        }
+      }
+    },
     "三部": {},
     "六部": {},
     "七部": {},
@@ -84391,7 +84899,14 @@
         "group": "百货一组"
       }
     },
-    "二部": {},
+    "二部": {
+      "许晓宁": {
+        "n": 1,
+        "ks": 0.0,
+        "jf": 0.0,
+        "group": "三组"
+      }
+    },
     "三部": {},
     "六部": {},
     "七部": {},
@@ -84418,7 +84933,16 @@
           }
         }
       },
-      "二部": {},
+      "二部": {
+        "冬马漱口水": {
+          "许晓宁": {
+            "net": 0.0,
+            "jf": 0.0,
+            "group": "三组",
+            "n": 1
+          }
+        }
+      },
       "三部": {},
       "六部": {},
       "七部": {},
@@ -87908,6 +88432,18 @@
             }
           ]
         },
+        "优小可猫粮": {
+          "basis": "none",
+          "bzy": false,
+          "own": null,
+          "people": []
+        },
+        "优小可猫粮试吃": {
+          "basis": "none",
+          "bzy": false,
+          "own": null,
+          "people": []
+        },
         "冬马漱口水": {
           "basis": "tc",
           "bzy": false,
@@ -87931,11 +88467,11 @@
             },
             {
               "n": "许晓宁",
-              "g": "",
+              "g": "三组",
               "s": 20.3363,
               "jf": 0.0,
               "net": 0.0,
-              "c": 0
+              "c": 1
             }
           ]
         },
@@ -88223,6 +88759,12 @@
             }
           ]
         },
+        "虎太郎排毛晶球三角酥": {
+          "basis": "none",
+          "bzy": false,
+          "own": null,
+          "people": []
+        },
         "虎太郎排毛罐头": {
           "basis": "single",
           "bzy": false,
@@ -88319,6 +88861,12 @@
               "c": 0
             }
           ]
+        },
+        "虎太郎猫条": {
+          "basis": "none",
+          "bzy": false,
+          "own": null,
+          "people": []
         },
         "虎太郎生骨肉猫粮": {
           "basis": "tc",
@@ -88493,6 +89041,12 @@
               "c": 0
             }
           ]
+        },
+        "虎太郎磷虾油": {
+          "basis": "none",
+          "bzy": false,
+          "own": null,
+          "people": []
         },
         "虎太郎维生素": {
           "basis": "tc",
@@ -88746,6 +89300,12 @@
             }
           ]
         },
+        "映鹿犬粮": {
+          "basis": "none",
+          "bzy": false,
+          "own": null,
+          "people": []
+        },
         "映鹿猫粮": {
           "basis": "tc",
           "bzy": false,
@@ -88894,6 +89454,18 @@
               "c": 0
             }
           ]
+        },
+        "益生熊试吃": {
+          "basis": "none",
+          "bzy": false,
+          "own": null,
+          "people": []
+        },
+        "益生熊钙片": {
+          "basis": "none",
+          "bzy": false,
+          "own": null,
+          "people": []
         }
       },
       "七部": {
@@ -89436,6 +90008,12 @@
             }
           ]
         },
+        "益生熊漱口水": {
+          "basis": "none",
+          "bzy": false,
+          "own": null,
+          "people": []
+        },
         "益生熊猫粮": {
           "basis": "single",
           "bzy": false,
@@ -89671,6 +90249,37 @@
       },
       "八部": {
         "优小可猫粮": {
+          "basis": "eq",
+          "bzy": false,
+          "own": {
+            "names": [
+              "孙雅莉",
+              "王静"
+            ],
+            "depts": [
+              "八部"
+            ]
+          },
+          "people": [
+            {
+              "n": "孙雅莉",
+              "g": "",
+              "s": 50.0,
+              "jf": 0.0,
+              "net": 0.0,
+              "c": 0
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 50.0,
+              "jf": 0.0,
+              "net": 0.0,
+              "c": 0
+            }
+          ]
+        },
+        "优小可猫粮试吃": {
           "basis": "eq",
           "bzy": false,
           "own": {
@@ -98450,7 +99059,7 @@
     "一部": {
       "file": "_xc_jfdet_yibu.json",
       "kind": "detail",
-      "records": 1761,
+      "records": 1773,
       "kept": 3,
       "det_person": {
         "张甜静": 0.0
@@ -98459,9 +99068,11 @@
     "二部": {
       "file": "_xc_jfdet_erbu.json",
       "kind": "detail",
-      "records": 791,
-      "kept": 0,
-      "det_person": {}
+      "records": 792,
+      "kept": 1,
+      "det_person": {
+        "许晓宁": 0.0
+      }
     },
     "三部": {
       "file": "_xc_jfdet_sanbu.json",
@@ -98505,7 +99116,9 @@
     "一部": {
       "张甜静": 0.0
     },
-    "二部": {},
+    "二部": {
+      "许晓宁": 0.0
+    },
     "三部": {},
     "七部": {},
     "宠元气友组": {
@@ -99630,22 +100243,22 @@
       {
         "sid": 215,
         "name": "试岗每日跟进",
-        "count": 245,
+        "count": 246,
         "note": "试岗期新人每日卡片提交与异常跟踪（含主/子记录）"
       },
       {
         "sid": 218,
         "name": "百货每日总业绩",
-        "count": 245,
+        "count": 246,
         "note": "百货中心每日「总业绩」· 旧命名/覆盖较窄（30 列 vs 219 的 40 列，缺 YRKL途风300/德伦姆系列等）→ 仅作对照",
-        "range": "2026-04-01 ~ 2026-12-01"
+        "range": "2026-04-01 ~ 2026-12-02"
       },
       {
         "sid": 219,
         "name": "百货每日净业绩",
-        "count": 244,
+        "count": 245,
         "note": "百货中心每日「净业绩」★百货权威口径，可被产品列完全分解",
-        "range": "2026-04-01 ~ 2026-12-01"
+        "range": "2026-04-01 ~ 2026-12-02"
       },
       {
         "sid": 220,
@@ -106682,10 +107295,44 @@
           }
         },
         "2026-12-01": {
-          "net": -535.0,
+          "net": 119990.58,
           "p": {
-            "北欧曼腰凳": -535.0
+            "YRKL人体工学椅": 23912.14,
+            "YRKL儿童学习椅": 3942.55,
+            "YRKL婴儿床围栏": 1673.24,
+            "YRKL宝宝餐椅": 2450.32,
+            "YRKL途风300": 14993.96,
+            "yrkl学习桌": 4703.35,
+            "北欧曼睡袋": 839.2,
+            "安娜王妃柚子酒": 1288.4,
+            "安娜王妃草莓": 599.1,
+            "山林颂五红粉": 658.0,
+            "山林颂酸枣仁": 129.85,
+            "希贝兔儿童自行车": 7930.16,
+            "希贝兔口袋车": 4190.64,
+            "希贝兔山地自行车": 2278.32,
+            "希贝兔平衡车": 6871.05,
+            "希贝兔自行车": 1983.9,
+            "德仑姆净水器": 2649.37,
+            "德仑姆大路灯": 628.32,
+            "柚子草莓酒组合装": 923.8,
+            "索奈尔CF260": 821.3,
+            "索奈尔GT-55": 3215.04,
+            "索奈尔K520": 1909.69,
+            "索奈尔升级款CF260": 16558.38,
+            "索奈尔升级款K520": 5057.78,
+            "索奈尔碳素琴弦": 30.0,
+            "蓝理果啤": 339.56,
+            "蓝理组合苹果+青提": 383.28,
+            "蓝理苹果味气泡酒": 1382.91,
+            "蓝理青提味气泡酒": 319.5,
+            "音次元吉他": 782.32,
+            "音次元电子琴": 6545.15
           }
+        },
+        "2026-12-02": {
+          "net": 0.0,
+          "p": {}
         }
       },
       "gross_daily": {
@@ -106933,7 +107580,8 @@
         "2026-11-28": 77293.42,
         "2026-11-29": 61137.23,
         "2026-11-30": 52933.87,
-        "2026-12-01": 0.0
+        "2026-12-01": 70329.71,
+        "2026-12-02": 0.0
       },
       "months": {
         "2026-04": {
@@ -106977,9 +107625,9 @@
           "days": 30
         },
         "2026-12": {
-          "net": -535.0,
-          "gross": 0.0,
-          "days": 1
+          "net": 119990.58,
+          "gross": 70329.71,
+          "days": 2
         }
       },
       "cols": [
@@ -110077,14 +110725,25 @@
           "abn": "异常",
           "note": "2026-11-30 D1：新人自评 20（低于80）；带教评分 60（低于80）；新人问题：找素人代发不太能找到",
           "doc": ""
+        },
+        {
+          "name": "李嘉梦",
+          "dept": "望辰-Crown事业部",
+          "hire": "2026-11-27",
+          "lead": "刘倩",
+          "day": "5.00",
+          "date": "2026-12-01",
+          "abn": "正常",
+          "note": "",
+          "doc": ""
         }
       ],
       "stat": {
-        "total": 245,
+        "total": 246,
         "main": 77,
-        "sub": 168,
+        "sub": 169,
         "abn": 203,
-        "ok": 42,
+        "ok": 43,
         "people": 76
       }
     },
@@ -111919,9 +112578,9 @@
     ],
     "src_counts": {
       "179": 34,
-      "215": 245,
-      "218": 245,
-      "219": 244,
+      "215": 246,
+      "218": 246,
+      "219": 245,
       "220": 36,
       "221": 36,
       "222": 72,
@@ -111963,8 +112622,8 @@
       {
         "id": 134,
         "name": "BP工作进度表",
-        "expected": 1170,
-        "local": 1170,
+        "expected": 1172,
+        "local": 1172,
         "state": "正常",
         "file": "_hr_bp.json",
         "cat": "HR流程",
@@ -111993,8 +112652,8 @@
       {
         "id": 149,
         "name": "招聘需求进度表",
-        "expected": 908,
-        "local": 908,
+        "expected": 912,
+        "local": 912,
         "state": "正常",
         "file": "_hr_149.json",
         "cat": "招聘",
@@ -112003,8 +112662,8 @@
       {
         "id": 153,
         "name": "招聘数据表",
-        "expected": 5719,
-        "local": 5719,
+        "expected": 5732,
+        "local": 5732,
         "state": "正常",
         "file": "_hr_ziliao153.json",
         "cat": "招聘",
@@ -112033,8 +112692,8 @@
       {
         "id": 187,
         "name": "一部积分表",
-        "expected": 1761,
-        "local": 1761,
+        "expected": 1773,
+        "local": 1773,
         "state": "正常",
         "file": "_xc_jfdet_yibu.json",
         "cat": "积分明细",
@@ -112123,8 +112782,8 @@
       {
         "id": 204,
         "name": "二部每日净业绩",
-        "expected": 304,
-        "local": 304,
+        "expected": 305,
+        "local": 305,
         "state": "正常",
         "file": "_daily_sheet204.json",
         "cat": "每日净业绩",
@@ -112133,8 +112792,8 @@
       {
         "id": 205,
         "name": "三部每日净业绩",
-        "expected": 300,
-        "local": 300,
+        "expected": 301,
+        "local": 301,
         "state": "正常",
         "file": "_daily_sheet205.json",
         "cat": "每日净业绩",
@@ -112143,8 +112802,8 @@
       {
         "id": 206,
         "name": "六部每日净业绩",
-        "expected": 304,
-        "local": 304,
+        "expected": 305,
+        "local": 305,
         "state": "正常",
         "file": "_daily_sheet206.json",
         "cat": "每日净业绩",
@@ -112163,8 +112822,8 @@
       {
         "id": 208,
         "name": "宠物净业绩汇总",
-        "expected": 298,
-        "local": 298,
+        "expected": 299,
+        "local": 299,
         "state": "正常",
         "file": "_daily_sheet208.json",
         "cat": "净业绩汇总",
@@ -112183,8 +112842,8 @@
       {
         "id": 215,
         "name": "试岗每日跟进",
-        "expected": 245,
-        "local": 245,
+        "expected": 246,
+        "local": 246,
         "state": "正常",
         "file": "_ex_215.json",
         "cat": "试岗跟进",
@@ -112213,8 +112872,8 @@
       {
         "id": 218,
         "name": "百货每日总业绩",
-        "expected": 245,
-        "local": 245,
+        "expected": 246,
+        "local": 246,
         "state": "正常",
         "file": "_ex_218.json",
         "cat": "百货业绩",
@@ -112223,8 +112882,8 @@
       {
         "id": 219,
         "name": "百货每日净业绩",
-        "expected": 244,
-        "local": 244,
+        "expected": 245,
+        "local": 245,
         "state": "正常",
         "file": "_ex_219.json",
         "cat": "百货业绩",
@@ -112293,8 +112952,8 @@
       {
         "id": 226,
         "name": "二部积分表",
-        "expected": 791,
-        "local": 791,
+        "expected": 792,
+        "local": 792,
         "state": "正常",
         "file": "_xc_jfdet_erbu.json",
         "cat": "积分明细",
@@ -112303,8 +112962,8 @@
       {
         "id": 227,
         "name": "二部月度积分统计表",
-        "expected": 104,
-        "local": 104,
+        "expected": 105,
+        "local": 105,
         "state": "正常",
         "file": "_xc_jf_erbu.json",
         "cat": "积分月度",
@@ -112313,8 +112972,8 @@
       {
         "id": 228,
         "name": "招聘数据表(2)",
-        "expected": 5719,
-        "local": 5719,
+        "expected": 5732,
+        "local": 5732,
         "state": "正常",
         "file": "_ex_228.json",
         "cat": "招聘",
@@ -112331,12 +112990,12 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-01 18:01:14",
+    "time": "2026-12-02 10:14:58",
     "total": 40,
     "ok": 40,
     "bad": [],
     "bad_names": [],
-    "records_total": 23459,
+    "records_total": 23512,
     "by_cat": {
       "HR流程": 2,
       "产品人员": 2,
@@ -112356,22 +113015,22 @@
     },
     "full_pull": {
       "ok": true,
-      "last_at": "2026-12-01 18:02",
+      "last_at": "2026-12-02 10:15",
       "age_h": 0.0,
-      "today_count": 2,
+      "today_count": 1,
       "daily": {
-        "2026-11-24": 12,
         "2026-11-25": 8,
         "2026-11-26": 6,
         "2026-11-27": 4,
         "2026-11-28": 2,
         "2026-11-30": 5,
-        "2026-12-01": 2
+        "2026-12-01": 2,
+        "2026-12-02": 1
       },
-      "runs": 116,
+      "runs": 117,
       "fail_streak": 0,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-01 18:02（0.0 小时前）· 今日已完成 2 轮"
+      "note": "最近一次全量 2026-12-02 10:15（0.0 小时前）· 今日已完成 1 轮"
     }
   },
   "dingtalk_org": {
@@ -112379,17 +113038,17 @@
       {
         "name": "王乐乐",
         "userId": "282431573129066955",
-        "top": "创新项目部",
+        "top": "绒光_Elite事业部",
         "tops": [
-          "创新项目部",
+          "绒光_Elite事业部",
           "渠道运营部",
-          "绒光_Elite事业部"
+          "创新项目部"
         ],
         "depts": [
-          "盈光_Elite事业部",
-          "星灿_Luck部",
+          "绒光_Elite事业部",
           "曦跃_Win部",
-          "绒光_Elite事业部"
+          "盈光_Elite事业部",
+          "星灿_Luck部"
         ],
         "master": "马欢",
         "labels": [
@@ -112405,28 +113064,14 @@
           "电商运营部"
         ],
         "depts": [
-          "电商运营部",
+          "电商一组",
           "素材组",
-          "电商一组"
+          "电商运营部"
         ],
         "master": "马欢",
         "labels": [
           "主管"
         ],
-        "admin": false
-      },
-      {
-        "name": "乔晴",
-        "userId": "1796090125644412",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "高营",
-        "labels": [],
         "admin": false
       },
       {
@@ -112444,8 +113089,8 @@
         "admin": false
       },
       {
-        "name": "付树山",
-        "userId": "1796003827176385",
+        "name": "仝钰泽",
+        "userId": "17961763562896248",
         "top": "新星训练营",
         "tops": [
           "新星训练营"
@@ -112453,7 +113098,7 @@
         "depts": [
           "新星训练营"
         ],
-        "master": "李秀琦",
+        "master": "刘安定",
         "labels": [],
         "admin": false
       },
@@ -112465,8 +113110,8 @@
           "组织效能中心"
         ],
         "depts": [
-          "人资部",
-          "组织效能中心"
+          "组织效能中心",
+          "人资部"
         ],
         "master": "马欢",
         "labels": [
@@ -112474,48 +113119,6 @@
           "主管"
         ],
         "admin": true
-      },
-      {
-        "name": "李嘉梦",
-        "userId": "17957445743633876",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "王雨馨",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "候飞语",
-        "userId": "17960902122465754",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "王雪娅",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "杨煜博",
-        "userId": "17948804317909035",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "陈华锋",
-        "labels": [],
-        "admin": false
       },
       {
         "name": "马欢",
@@ -112581,6 +113184,20 @@
         "admin": false
       },
       {
+        "name": "龚晓鸽",
+        "userId": "17961764920587620",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "刘安定",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "高营",
         "userId": "29661017231262669",
         "top": "绒光_Elite事业部",
@@ -112589,9 +113206,9 @@
           "创新项目部"
         ],
         "depts": [
+          "慧晟三部",
           "昭荣二部",
-          "盛视",
-          "慧晟三部"
+          "盛视"
         ],
         "master": "王乐乐",
         "labels": [
@@ -112644,14 +113261,14 @@
       {
         "name": "朱思雨",
         "userId": "17931527918527982",
-        "top": "组织效能中心",
+        "top": "新星训练营",
         "tops": [
-          "组织效能中心",
-          "新星训练营"
+          "新星训练营",
+          "组织效能中心"
         ],
         "depts": [
-          "HRBP组",
-          "新星训练营"
+          "新星训练营",
+          "HRBP组"
         ],
         "master": "许志远",
         "labels": [],
@@ -112674,16 +113291,16 @@
       {
         "name": "王雨馨",
         "userId": "324124526729662347",
-        "top": "望辰_Crown事业部",
+        "top": "渠道运营部",
         "tops": [
-          "望辰_Crown事业部",
-          "渠道运营部"
+          "渠道运营部",
+          "望辰_Crown事业部"
         ],
         "depts": [
-          "星辰四部",
-          "星辰一部",
           "商务部",
-          "望辰_Crown事业部"
+          "星辰一部",
+          "望辰_Crown事业部",
+          "星辰四部"
         ],
         "master": "马欢",
         "labels": [
@@ -112706,8 +113323,22 @@
         "admin": false
       },
       {
-        "name": "左右逢源",
-        "userId": "17960045278565541",
+        "name": "梁益琼",
+        "userId": "17961764548331362",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "崔彤",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "赵涵瑞",
+        "userId": "17961765271635678",
         "top": "新星训练营",
         "tops": [
           "新星训练营"
@@ -112741,8 +113372,8 @@
           "创新项目部"
         ],
         "depts": [
-          "元启",
-          "销售部"
+          "销售部",
+          "元启"
         ],
         "master": "马欢",
         "labels": [
@@ -112772,8 +113403,8 @@
           "双启"
         ],
         "depts": [
-          "双启",
-          "跨境电商二组"
+          "跨境电商二组",
+          "双启"
         ],
         "master": "马欢",
         "labels": [
@@ -112838,6 +113469,34 @@
         "admin": false
       },
       {
+        "name": "刘雨馨",
+        "userId": "17961770138468938",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "王雨馨",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "郭舒洁",
+        "userId": "17961762418447759",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "王乐乐",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "杨蓓蕾",
         "userId": "02206949614026527859",
         "top": "组织效能中心",
@@ -112870,8 +113529,8 @@
         "admin": false
       },
       {
-        "name": "邹夏瑜",
-        "userId": "17957448222863869",
+        "name": "付树山",
+        "userId": "1796003827176385",
         "top": "新星训练营",
         "tops": [
           "新星训练营"
@@ -112879,7 +113538,35 @@
         "depts": [
           "新星训练营"
         ],
-        "master": "崔彤",
+        "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "李嘉梦",
+        "userId": "17957445743633876",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "王雨馨",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "马梦龙",
+        "userId": "17961766726371298",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "刘安定",
         "labels": [],
         "admin": false
       },
@@ -112900,22 +113587,8 @@
         "admin": false
       },
       {
-        "name": "梁佳东",
-        "userId": "013043566526360138",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部"
-        ],
-        "depts": [
-          "红禧"
-        ],
-        "master": "梁静",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "刘诗雨01",
-        "userId": "17960036239266859",
+        "name": "薛研",
+        "userId": "17961765507104960",
         "top": "新星训练营",
         "tops": [
           "新星训练营"
@@ -112942,6 +113615,20 @@
         "admin": false
       },
       {
+        "name": "孙纪元",
+        "userId": "17961763308518096",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "王乐乐",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "王迁茹",
         "userId": "17960040369313002",
         "top": "新星训练营",
@@ -112953,22 +113640,6 @@
         ],
         "master": "崔彤",
         "labels": [],
-        "admin": false
-      },
-      {
-        "name": "崔彤",
-        "userId": "012207004219763088",
-        "top": "望辰_Crown事业部",
-        "tops": [
-          "望辰_Crown事业部"
-        ],
-        "depts": [
-          "星辰二部"
-        ],
-        "master": "王雨馨",
-        "labels": [
-          "主管"
-        ],
         "admin": false
       },
       {
@@ -113042,30 +113713,30 @@
         "admin": false
       },
       {
-        "name": "胡梦妍",
-        "userId": "17943621380779436",
-        "top": "望辰_Crown事业部",
+        "name": "黄一萍",
+        "userId": "17961763506711427",
+        "top": "新星训练营",
         "tops": [
-          "望辰_Crown事业部"
+          "新星训练营"
         ],
         "depts": [
-          "星辰四部"
+          "新星训练营"
         ],
-        "master": "王雨馨",
+        "master": "胡帅",
         "labels": [],
         "admin": false
       },
       {
-        "name": "侯双双",
-        "userId": "17937570913153554",
-        "top": "望辰_Crown事业部",
+        "name": "左右逢源",
+        "userId": "17960045278565541",
+        "top": "新星训练营",
         "tops": [
-          "望辰_Crown事业部"
+          "新星训练营"
         ],
         "depts": [
-          "星辰四部"
+          "新星训练营"
         ],
-        "master": "王雨馨",
+        "master": "韩晴",
         "labels": [],
         "admin": false
       },
@@ -113080,20 +113751,6 @@
           "新星训练营"
         ],
         "master": "王乐乐",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "侯云飞",
-        "userId": "17953987874647285",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "高营",
         "labels": [],
         "admin": false
       },
@@ -113140,8 +113797,8 @@
         "admin": false
       },
       {
-        "name": "薛灵芝",
-        "userId": "17954861738089862",
+        "name": "丁佳旭",
+        "userId": "17961765580892078",
         "top": "新星训练营",
         "tops": [
           "新星训练营"
@@ -113156,14 +113813,14 @@
       {
         "name": "罗思会",
         "userId": "01111427385632110644",
-        "top": "组织效能中心",
+        "top": "新星训练营",
         "tops": [
-          "组织效能中心",
-          "新星训练营"
+          "新星训练营",
+          "组织效能中心"
         ],
         "depts": [
-          "HRBP组",
-          "新星训练营"
+          "新星训练营",
+          "HRBP组"
         ],
         "master": "许志远",
         "labels": [
@@ -113237,8 +113894,8 @@
         ],
         "depts": [
           "一组",
-          "业绩第一组",
-          "晗盛六部"
+          "晗盛六部",
+          "业绩第一组"
         ],
         "master": "吴自齐",
         "labels": [
@@ -113305,14 +113962,14 @@
       {
         "name": "罗祥磊",
         "userId": "055554332332321948",
-        "top": "渠道运营部",
+        "top": "创新项目部",
         "tops": [
-          "渠道运营部",
-          "创新项目部"
+          "创新项目部",
+          "渠道运营部"
         ],
         "depts": [
-          "渠道组",
-          "推广引流组"
+          "推广引流组",
+          "渠道组"
         ],
         "master": "",
         "labels": [
@@ -113349,16 +114006,16 @@
         "admin": false
       },
       {
-        "name": "郭宵宵",
-        "userId": "031220683536405325",
-        "top": "组织效能中心",
+        "name": "梁佳东",
+        "userId": "013043566526360138",
+        "top": "创新项目部",
         "tops": [
-          "组织效能中心"
+          "创新项目部"
         ],
         "depts": [
-          "财务组"
+          "红禧"
         ],
-        "master": "郭家杞",
+        "master": "梁静",
         "labels": [],
         "admin": false
       },
@@ -113477,22 +114134,24 @@
         "admin": false
       },
       {
-        "name": "王德晓",
-        "userId": "17935847339816028",
-        "top": "创新项目部",
+        "name": "崔彤",
+        "userId": "012207004219763088",
+        "top": "望辰_Crown事业部",
         "tops": [
-          "创新项目部"
+          "望辰_Crown事业部"
         ],
         "depts": [
-          "推广引流组"
+          "星辰二部"
         ],
-        "master": "罗祥磊",
-        "labels": [],
+        "master": "王雨馨",
+        "labels": [
+          "主管"
+        ],
         "admin": false
       },
       {
-        "name": "袁梦",
-        "userId": "17924607062942890",
+        "name": "肖怡帆",
+        "userId": "17950536209386252",
         "top": "望辰_Crown事业部",
         "tops": [
           "望辰_Crown事业部"
@@ -113505,8 +114164,8 @@
         "admin": false
       },
       {
-        "name": "肖怡帆",
-        "userId": "17950536209386252",
+        "name": "胡梦妍",
+        "userId": "17943621380779436",
         "top": "望辰_Crown事业部",
         "tops": [
           "望辰_Crown事业部"
@@ -113533,16 +114192,16 @@
         "admin": false
       },
       {
-        "name": "苏振燊",
-        "userId": "17950552920737110",
-        "top": "创新项目部",
+        "name": "侯双双",
+        "userId": "17937570913153554",
+        "top": "望辰_Crown事业部",
         "tops": [
-          "创新项目部"
+          "望辰_Crown事业部"
         ],
         "depts": [
-          "推广引流组"
+          "星辰四部"
         ],
-        "master": "罗祥磊",
+        "master": "王雨馨",
         "labels": [],
         "admin": false
       },
@@ -113571,6 +114230,20 @@
           "推广引流组"
         ],
         "master": "罗祥磊",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "侯云飞",
+        "userId": "17953987874647285",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "盛视"
+        ],
+        "master": "高营",
         "labels": [],
         "admin": false
       },
@@ -113615,20 +114288,6 @@
           "盛视"
         ],
         "master": "高营",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "王萌",
-        "userId": "17925475993321206",
-        "top": "电商运营部",
-        "tops": [
-          "电商运营部"
-        ],
-        "depts": [
-          "素材组"
-        ],
-        "master": "钱林阳",
         "labels": [],
         "admin": false
       },
@@ -113775,6 +114434,20 @@
         "admin": false
       },
       {
+        "name": "郭宵宵",
+        "userId": "031220683536405325",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "财务组"
+        ],
+        "master": "郭家杞",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "李雪",
         "userId": "2224315017858460",
         "top": "组织效能中心",
@@ -113811,22 +114484,6 @@
         ],
         "depts": [
           "萌宠组"
-        ],
-        "master": "马欢",
-        "labels": [
-          "主管"
-        ],
-        "admin": false
-      },
-      {
-        "name": "王建飞",
-        "userId": "015662065129218287",
-        "top": "组织效能中心",
-        "tops": [
-          "组织效能中心"
-        ],
-        "depts": [
-          "技术组"
         ],
         "master": "马欢",
         "labels": [
@@ -113891,6 +114548,20 @@
         "admin": false
       },
       {
+        "name": "王德晓",
+        "userId": "17935847339816028",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "推广引流组"
+        ],
+        "master": "罗祥磊",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "姚晓蓉",
         "userId": "17912517668625188",
         "top": "组织效能中心",
@@ -113933,20 +114604,6 @@
         "admin": false
       },
       {
-        "name": "赵梦瑶01",
-        "userId": "251230636435660997",
-        "top": "组织效能中心",
-        "tops": [
-          "组织效能中心"
-        ],
-        "depts": [
-          "财务组"
-        ],
-        "master": "郭家杞",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "张晟煊",
         "userId": "03284765460724243691",
         "top": "供应链管理中心",
@@ -113985,20 +114642,6 @@
           "技术组"
         ],
         "master": "王建飞",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "小达",
-        "userId": "035311006436767375",
-        "top": "组织效能中心",
-        "tops": [
-          "组织效能中心"
-        ],
-        "depts": [
-          "萌宠组"
-        ],
-        "master": "六六",
         "labels": [],
         "admin": false
       },
@@ -114076,16 +114719,30 @@
         "admin": true
       },
       {
-        "name": "张志岩",
-        "userId": "17947943178586614",
-        "top": "供应链管理中心",
+        "name": "王萌",
+        "userId": "17925475993321206",
+        "top": "电商运营部",
         "tops": [
-          "供应链管理中心"
+          "电商运营部"
         ],
         "depts": [
-          "品牌部"
+          "素材组"
         ],
-        "master": "何佳倚",
+        "master": "钱林阳",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "薛灵芝",
+        "userId": "17954861738089862",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "盛视"
+        ],
+        "master": "高营",
         "labels": [],
         "admin": false
       },
@@ -114190,20 +114847,6 @@
         "admin": false
       },
       {
-        "name": "王硕硕",
-        "userId": "03214367256329411179",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "百货一组"
-        ],
-        "master": "王雪娅",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "包子",
         "userId": "0353111827401546666641",
         "top": "组织效能中心",
@@ -114243,6 +114886,22 @@
         ],
         "master": "王雪娅",
         "labels": [],
+        "admin": false
+      },
+      {
+        "name": "王建飞",
+        "userId": "015662065129218287",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "技术组"
+        ],
+        "master": "马欢",
+        "labels": [
+          "主管"
+        ],
         "admin": false
       },
       {
@@ -114358,30 +115017,16 @@
         "admin": false
       },
       {
-        "name": "庄盼盼",
-        "userId": "610415362624227076",
-        "top": "绒光_Elite事业部",
+        "name": "赵梦瑶01",
+        "userId": "251230636435660997",
+        "top": "组织效能中心",
         "tops": [
-          "绒光_Elite事业部"
+          "组织效能中心"
         ],
         "depts": [
-          "宠物一组"
+          "财务组"
         ],
-        "master": "高营",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "杨洁",
-        "userId": "3036564201848537",
-        "top": "供应链管理中心",
-        "tops": [
-          "供应链管理中心"
-        ],
-        "depts": [
-          "产品部"
-        ],
-        "master": "葛华阳",
+        "master": "郭家杞",
         "labels": [],
         "admin": false
       },
@@ -114442,6 +115087,20 @@
         "admin": false
       },
       {
+        "name": "小达",
+        "userId": "035311006436767375",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "萌宠组"
+        ],
+        "master": "六六",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "李然",
         "userId": "013339175250848808",
         "top": "双启",
@@ -114452,7 +115111,9 @@
           "扶摇直上组"
         ],
         "master": "吴自齐",
-        "labels": [],
+        "labels": [
+          "主管"
+        ],
         "admin": false
       },
       {
@@ -114474,16 +115135,16 @@
         "admin": false
       },
       {
-        "name": "张吉祥",
-        "userId": "426804521024100252",
-        "top": "绒光_Elite事业部",
+        "name": "张志岩",
+        "userId": "17947943178586614",
+        "top": "供应链管理中心",
         "tops": [
-          "绒光_Elite事业部"
+          "供应链管理中心"
         ],
         "depts": [
-          "百货一组"
+          "品牌部"
         ],
-        "master": "王雪娅",
+        "master": "何佳倚",
         "labels": [],
         "admin": false
       },
@@ -114588,6 +115249,20 @@
         "admin": false
       },
       {
+        "name": "王硕硕",
+        "userId": "03214367256329411179",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "百货一组"
+        ],
+        "master": "王雪娅",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "张颖柯",
         "userId": "362266522024639801",
         "top": "绒光_Elite事业部",
@@ -114658,20 +115333,6 @@
         "admin": false
       },
       {
-        "name": "许晓宁",
-        "userId": "03286533591235208518",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物三组"
-        ],
-        "master": "高营",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "庾云龙",
         "userId": "02333458051523972454",
         "top": "绒光_Elite事业部",
@@ -114682,6 +115343,20 @@
           "宠物二组"
         ],
         "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "庄盼盼",
+        "userId": "610415362624227076",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "宠物一组"
+        ],
+        "master": "高营",
         "labels": [],
         "admin": false
       },
@@ -114784,34 +115459,6 @@
         "admin": false
       },
       {
-        "name": "段云洁",
-        "userId": "256303243127149061",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物一组"
-        ],
-        "master": "韩晴",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "王羽茜",
-        "userId": "17950539127271898",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物一组"
-        ],
-        "master": "韩晴",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "吴璐阳",
         "userId": "334156573721678807",
         "top": "绒光_Elite事业部",
@@ -114876,6 +115523,20 @@
         ],
         "depts": [
           "宠物一组"
+        ],
+        "master": "王雪娅",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "张吉祥",
+        "userId": "426804521024100252",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "百货一组"
         ],
         "master": "王雪娅",
         "labels": [],
@@ -115106,16 +115767,16 @@
         "admin": false
       },
       {
-        "name": "万靖怡",
-        "userId": "01163617574620421586",
-        "top": "望辰_Crown事业部",
+        "name": "许晓宁",
+        "userId": "03286533591235208518",
+        "top": "绒光_Elite事业部",
         "tops": [
-          "望辰_Crown事业部"
+          "绒光_Elite事业部"
         ],
         "depts": [
-          "二组"
+          "宠物三组"
         ],
-        "master": "王雨馨",
+        "master": "高营",
         "labels": [],
         "admin": false
       },
@@ -115260,16 +115921,16 @@
         "admin": false
       },
       {
-        "name": "王小雨",
-        "userId": "01673467660529194628",
+        "name": "段云洁",
+        "userId": "256303243127149061",
         "top": "绒光_Elite事业部",
         "tops": [
           "绒光_Elite事业部"
         ],
         "depts": [
-          "宠物四组"
+          "宠物一组"
         ],
-        "master": "高营",
+        "master": "韩晴",
         "labels": [],
         "admin": false
       },
@@ -115316,6 +115977,20 @@
         "admin": false
       },
       {
+        "name": "王羽茜",
+        "userId": "17950539127271898",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "宠物一组"
+        ],
+        "master": "韩晴",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "李垚",
         "userId": "3719673060842252",
         "top": "望辰_Crown事业部",
@@ -115340,20 +116015,6 @@
           "宠物三组"
         ],
         "master": "韩晴",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "王静01",
-        "userId": "025909530602955694",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物一组"
-        ],
-        "master": "孙雅莉",
         "labels": [],
         "admin": false
       },
@@ -115512,6 +116173,20 @@
         "admin": false
       },
       {
+        "name": "万靖怡",
+        "userId": "01163617574620421586",
+        "top": "望辰_Crown事业部",
+        "tops": [
+          "望辰_Crown事业部"
+        ],
+        "depts": [
+          "二组"
+        ],
+        "master": "王雨馨",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "杨梦洁",
         "userId": "362264232626297987",
         "top": "望辰_Crown事业部",
@@ -115564,20 +116239,6 @@
           "一组"
         ],
         "master": "毛静萱",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "魏思涵",
-        "userId": "17941891967672767",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部"
-        ],
-        "depts": [
-          "宠物一组"
-        ],
-        "master": "陈华锋",
         "labels": [],
         "admin": false
       },
@@ -115652,20 +116313,6 @@
         "admin": false
       },
       {
-        "name": "闫雅诺",
-        "userId": "17939300064022801",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部"
-        ],
-        "depts": [
-          "康元二部"
-        ],
-        "master": "王乐乐",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "陈书莹",
         "userId": "04001702693437627483",
         "top": "望辰_Crown事业部",
@@ -115732,6 +116379,20 @@
           "二组"
         ],
         "master": "崔彤",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "王静01",
+        "userId": "025909530602955694",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "宠物一组"
+        ],
+        "master": "孙雅莉",
         "labels": [],
         "admin": false
       },
@@ -115816,20 +116477,6 @@
           "二组"
         ],
         "master": "刘安定",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "王舒慧",
-        "userId": "17926340326224494",
-        "top": "双启",
-        "tops": [
-          "双启"
-        ],
-        "depts": [
-          "一组"
-        ],
-        "master": "李秀琦",
         "labels": [],
         "admin": false
       },
@@ -116117,6 +116764,20 @@
         "admin": false
       },
       {
+        "name": "闫雅诺",
+        "userId": "17939300064022801",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "康元二部"
+        ],
+        "master": "王乐乐",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "盛广孝",
         "userId": "390262004230013657",
         "top": "双启",
@@ -116265,6 +116926,20 @@
         ],
         "depts": [
           "二组"
+        ],
+        "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "王舒慧",
+        "userId": "17926340326224494",
+        "top": "双启",
+        "tops": [
+          "双启"
+        ],
+        "depts": [
+          "一组"
         ],
         "master": "李秀琦",
         "labels": [],
@@ -117282,12 +117957,12 @@
       }
     ],
     "stat": {
-      "user_count": 286,
+      "user_count": 287,
       "dept_count": 100,
       "level1_count": 10,
       "role_count": 26,
       "admin_count": 9,
-      "with_master": 278,
+      "with_master": 279,
       "no_master_count": 8,
       "no_master": [
         "马欢",
@@ -117301,23 +117976,23 @@
       ],
       "by_top": {
         "绒光_Elite事业部": 57,
-        "望辰_Crown事业部": 47,
-        "新星训练营": 40,
+        "新星训练营": 46,
+        "望辰_Crown事业部": 45,
         "创新项目部": 36,
-        "组织效能中心": 35,
         "双启": 35,
+        "组织效能中心": 33,
         "渠道运营部": 14,
-        "供应链管理中心": 14,
+        "供应链管理中心": 13,
         "电商运营部": 7,
         "(未挂靠)": 1
       },
       "by_label": {
-        "主管": 24,
+        "主管": 25,
         "子管理员": 6,
         "主管理员": 3
       }
     },
-    "src": "钉钉通讯录（全公司在职 286 人 / 100 部门 / 26 角色）"
+    "src": "钉钉通讯录（全公司在职 287 人 / 100 部门 / 26 角色）"
   },
   "recruit_demand": {
     "rows": [
@@ -130249,7 +130924,7 @@
         "level": "P1",
         "need": 1.0,
         "interview": 4.0,
-        "offer": 1.0,
+        "offer": 2.0,
         "arrive": 1.0,
         "status": "已完成",
         "urgency": "a",
@@ -133088,8 +133763,8 @@
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
-        "interview": 2.0,
-        "offer": 2.0,
+        "interview": 1.0,
+        "offer": 1.0,
         "arrive": 1.0,
         "status": "已完成",
         "urgency": "a",
@@ -133099,7 +133774,7 @@
         "deadline": "2026/12/31",
         "salary": "4000-4500",
         "progress": 0.0,
-        "pass": 2.0
+        "pass": 1.0
       },
       {
         "no": "ZH2611254",
@@ -133128,7 +133803,7 @@
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
-        "interview": 3.0,
+        "interview": 2.0,
         "offer": 2.0,
         "arrive": 0.0,
         "status": "",
@@ -133139,7 +133814,7 @@
         "deadline": "2026/12/31",
         "salary": "4000-4500",
         "progress": 0.0,
-        "pass": 3.0
+        "pass": 2.0
       },
       {
         "no": "ZH2612003",
@@ -133148,10 +133823,10 @@
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
-        "interview": 0.0,
-        "offer": 0.0,
-        "arrive": 0.0,
-        "status": "",
+        "interview": 1.0,
+        "offer": 1.0,
+        "arrive": 1.0,
+        "status": "已完成",
         "urgency": "b",
         "import": "一类",
         "owner": "张珂",
@@ -133159,7 +133834,7 @@
         "deadline": "2026/12/31",
         "salary": "4000-4500",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612004",
@@ -133168,10 +133843,10 @@
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
-        "interview": 0.0,
-        "offer": 0.0,
-        "arrive": 0.0,
-        "status": "",
+        "interview": 1.0,
+        "offer": 1.0,
+        "arrive": 1.0,
+        "status": "已完成",
         "urgency": "b",
         "import": "一类",
         "owner": "张珂",
@@ -133179,7 +133854,7 @@
         "deadline": "2026/12/31",
         "salary": "4000-4500",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612005",
@@ -133468,8 +134143,8 @@
         "post": "新媒体编辑",
         "level": "P1-P2",
         "need": 1.0,
-        "interview": 1.0,
-        "offer": 0.0,
+        "interview": 2.0,
+        "offer": 1.0,
         "arrive": 0.0,
         "status": "",
         "urgency": "b",
@@ -133479,7 +134154,7 @@
         "deadline": "2026/12/31",
         "salary": "4000-5000",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612016",
@@ -133688,7 +134363,7 @@
         "post": "新媒体编辑",
         "level": "P1",
         "need": 1.0,
-        "interview": 1.0,
+        "interview": 2.0,
         "offer": 0.0,
         "arrive": 0.0,
         "status": "",
@@ -133699,7 +134374,7 @@
         "deadline": "2026/12/06",
         "salary": "4000-5000",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612031",
@@ -133814,7 +134489,7 @@
         "status": "",
         "urgency": "a",
         "import": "二类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "5000-6000",
@@ -133834,7 +134509,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -133854,7 +134529,7 @@
         "status": "已完成",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -133874,7 +134549,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -133894,7 +134569,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -133903,9 +134578,9 @@
       },
       {
         "no": "ZH2612087",
-        "top": "绒光-Elite事业部",
-        "dept": "晗盛六部",
-        "post": "新媒体编辑",
+        "top": "渠道运营部",
+        "dept": "星灿-Luck部",
+        "post": "PR专员",
         "level": "p1-p3",
         "need": 1.0,
         "interview": 0.0,
@@ -133929,12 +134604,12 @@
         "level": "P1-P3",
         "need": 1.0,
         "interview": 2.0,
-        "offer": 0.0,
+        "offer": 1.0,
         "arrive": 0.0,
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -133954,7 +134629,7 @@
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -133974,7 +134649,7 @@
         "status": "已完成",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -133994,7 +134669,7 @@
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134023,9 +134698,9 @@
       },
       {
         "no": "ZH2612088",
-        "top": "绒光-Elite事业部",
-        "dept": "晗盛六部",
-        "post": "新媒体编辑",
+        "top": "渠道运营部",
+        "dept": "星灿-Luck部",
+        "post": "PR专员",
         "level": "p1-p3",
         "need": 1.0,
         "interview": 0.0,
@@ -134054,7 +134729,7 @@
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134074,7 +134749,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -134164,7 +134839,7 @@
       {
         "no": "ZH2612084",
         "top": "绒光-Elite事业部",
-        "dept": "慧晟三部",
+        "dept": "昭荣二部",
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
@@ -134188,18 +134863,18 @@
         "post": "新媒体编辑",
         "level": "P1",
         "need": 1.0,
-        "interview": 0.0,
+        "interview": 1.0,
         "offer": 0.0,
         "arrive": 0.0,
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612060",
@@ -134214,7 +134889,7 @@
         "status": "",
         "urgency": "a",
         "import": "二类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "5000-6000",
@@ -134234,7 +134909,7 @@
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134254,7 +134929,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134314,7 +134989,7 @@
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134334,7 +135009,7 @@
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134354,7 +135029,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -134374,7 +135049,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -134394,7 +135069,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134448,7 +135123,7 @@
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
-        "interview": 0.0,
+        "interview": 1.0,
         "offer": 0.0,
         "arrive": 0.0,
         "status": "",
@@ -134474,7 +135149,7 @@
         "status": "",
         "urgency": "a",
         "import": "二类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "5000-6000",
@@ -134494,7 +135169,7 @@
         "status": "",
         "urgency": "b",
         "import": "二类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "5000-6000",
@@ -134514,7 +135189,7 @@
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -134534,7 +135209,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -134554,7 +135229,7 @@
         "status": "已完成",
         "urgency": "s",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134614,7 +135289,7 @@
         "status": "",
         "urgency": "b",
         "import": "二类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "5000-6000",
@@ -134634,7 +135309,7 @@
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -134654,7 +135329,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -134674,7 +135349,7 @@
         "status": "",
         "urgency": "s",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134744,14 +135419,14 @@
       {
         "no": "ZH2612085",
         "top": "绒光-Elite事业部",
-        "dept": "慧晟三部",
+        "dept": "昭荣二部",
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
-        "interview": 0.0,
-        "offer": 0.0,
-        "arrive": 0.0,
-        "status": "",
+        "interview": 1.0,
+        "offer": 1.0,
+        "arrive": 1.0,
+        "status": "已完成",
         "urgency": "b",
         "import": "一类",
         "owner": "张珂",
@@ -134759,7 +135434,7 @@
         "deadline": "2026/12/31",
         "salary": "4000",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612042",
@@ -134774,7 +135449,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134788,18 +135463,18 @@
         "post": "新媒体编辑",
         "level": "P1",
         "need": 1.0,
-        "interview": 1.0,
-        "offer": 0.0,
+        "interview": 2.0,
+        "offer": 2.0,
         "arrive": 0.0,
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
         "progress": 0.0,
-        "pass": 1.0
+        "pass": 2.0
       },
       {
         "no": "ZH2612052",
@@ -134814,7 +135489,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -134834,7 +135509,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000+500",
@@ -134848,18 +135523,18 @@
         "post": "新媒体编辑",
         "level": "P1",
         "need": 1.0,
-        "interview": 1.0,
-        "offer": 0.0,
+        "interview": 2.0,
+        "offer": 2.0,
         "arrive": 0.0,
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 2.0
       },
       {
         "no": "ZH2612066",
@@ -134874,7 +135549,7 @@
         "status": "",
         "urgency": "a",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134908,8 +135583,8 @@
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
-        "interview": 2.0,
-        "offer": 2.0,
+        "interview": 1.0,
+        "offer": 1.0,
         "arrive": 1.0,
         "status": "已完成",
         "urgency": "a",
@@ -134919,7 +135594,7 @@
         "deadline": "2026/12/31",
         "salary": "4000",
         "progress": 0.0,
-        "pass": 2.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612041",
@@ -134934,7 +135609,7 @@
         "status": "",
         "urgency": "b",
         "import": "一类",
-        "owner": "",
+        "owner": "王佑",
         "apply": "2026/11/27",
         "deadline": "2026/12/31",
         "salary": "4000-5000",
@@ -134948,10 +135623,10 @@
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
-        "interview": 0.0,
-        "offer": 0.0,
-        "arrive": 0.0,
-        "status": "",
+        "interview": 1.0,
+        "offer": 1.0,
+        "arrive": 1.0,
+        "status": "已完成",
         "urgency": "b",
         "import": "一类",
         "owner": "张珂",
@@ -134959,7 +135634,7 @@
         "deadline": "2026/12/31",
         "salary": "4000",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612110",
@@ -135248,8 +135923,8 @@
         "post": "招聘专员",
         "level": "P1-P2",
         "need": 1.0,
-        "interview": 0.0,
-        "offer": 0.0,
+        "interview": 3.0,
+        "offer": 1.0,
         "arrive": 0.0,
         "status": "",
         "urgency": "b",
@@ -135259,7 +135934,7 @@
         "deadline": "2026/12/31",
         "salary": "4500-4800",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612092",
@@ -135388,10 +136063,10 @@
         "post": "新媒体编辑组长",
         "level": "M1",
         "need": 1.0,
-        "interview": 0.0,
-        "offer": 0.0,
-        "arrive": 0.0,
-        "status": "",
+        "interview": 1.0,
+        "offer": 1.0,
+        "arrive": 1.0,
+        "status": "已完成",
         "urgency": "a",
         "import": "二类",
         "owner": "李彦鹏",
@@ -135399,7 +136074,7 @@
         "deadline": "2026/12/31",
         "salary": "5000-7000",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612113",
@@ -135408,7 +136083,7 @@
         "post": "新媒体推广主管",
         "level": "M2",
         "need": 1.0,
-        "interview": 0.0,
+        "interview": 1.0,
         "offer": 0.0,
         "arrive": 0.0,
         "status": "",
@@ -135428,7 +136103,7 @@
         "post": "新媒体推广主管",
         "level": "M2",
         "need": 1.0,
-        "interview": 0.0,
+        "interview": 1.0,
         "offer": 0.0,
         "arrive": 0.0,
         "status": "",
@@ -135480,18 +136155,98 @@
         "salary": "",
         "progress": 0.0,
         "pass": 0.0
+      },
+      {
+        "no": "",
+        "top": "",
+        "dept": "",
+        "post": "",
+        "level": "",
+        "need": 0.0,
+        "interview": 0.0,
+        "offer": 0.0,
+        "arrive": 0.0,
+        "status": "",
+        "urgency": "",
+        "import": "",
+        "owner": "王潇萱",
+        "apply": "",
+        "deadline": "",
+        "salary": "",
+        "progress": 0.0,
+        "pass": 0.0
+      },
+      {
+        "no": "",
+        "top": "",
+        "dept": "",
+        "post": "",
+        "level": "",
+        "need": 0.0,
+        "interview": 0.0,
+        "offer": 0.0,
+        "arrive": 0.0,
+        "status": "",
+        "urgency": "",
+        "import": "",
+        "owner": "王潇萱",
+        "apply": "",
+        "deadline": "",
+        "salary": "",
+        "progress": 0.0,
+        "pass": 0.0
+      },
+      {
+        "no": "",
+        "top": "",
+        "dept": "",
+        "post": "",
+        "level": "",
+        "need": 0.0,
+        "interview": 0.0,
+        "offer": 0.0,
+        "arrive": 0.0,
+        "status": "",
+        "urgency": "",
+        "import": "",
+        "owner": "王潇萱",
+        "apply": "",
+        "deadline": "",
+        "salary": "",
+        "progress": 0.0,
+        "pass": 0.0
+      },
+      {
+        "no": "",
+        "top": "",
+        "dept": "",
+        "post": "",
+        "level": "",
+        "need": 0.0,
+        "interview": 0.0,
+        "offer": 0.0,
+        "arrive": 0.0,
+        "status": "",
+        "urgency": "",
+        "import": "",
+        "owner": "张珂",
+        "apply": "",
+        "deadline": "",
+        "salary": "",
+        "progress": 0.0,
+        "pass": 0.0
       }
     ],
     "stat": {
-      "total": 908,
+      "total": 912,
       "need_total": 907.0,
-      "interview_total": 1993.0,
-      "offer_total": 810.0,
-      "arrive_total": 600.0,
-      "gap": 307.0,
-      "fill_rate": 66.15,
+      "interview_total": 2006.0,
+      "offer_total": 821.0,
+      "arrive_total": 605.0,
+      "gap": 302.0,
+      "fill_rate": 66.7,
       "by_status": {
-        "已完成": 600,
+        "已完成": 605,
         "终止": 104,
         "未完成": 48
       },
@@ -135502,9 +136257,9 @@
           "arrive": 123.0
         },
         "绒光-Elite事业部": {
-          "cnt": 184,
-          "need": 184.0,
-          "arrive": 130.0
+          "cnt": 182,
+          "need": 182.0,
+          "arrive": 132.0
         },
         "望辰-Crown事业部": {
           "cnt": 159,
@@ -135514,7 +136269,7 @@
         "创新项目部": {
           "cnt": 116,
           "need": 116.0,
-          "arrive": 87.0
+          "arrive": 90.0
         },
         "组织效能中心": {
           "cnt": 52,
@@ -135531,15 +136286,15 @@
           "need": 44.0,
           "arrive": 24.0
         },
+        "渠道运营部": {
+          "cnt": 29,
+          "need": 29.0,
+          "arrive": 14.0
+        },
         "合作团队": {
           "cnt": 28,
           "need": 28.0,
           "arrive": 18.0
-        },
-        "渠道运营部": {
-          "cnt": 27,
-          "need": 27.0,
-          "arrive": 14.0
         },
         "供应链管理中心": {
           "cnt": 15,
@@ -135552,21 +136307,21 @@
           "arrive": 3.0
         },
         "(未填)": {
-          "cnt": 3,
+          "cnt": 7,
           "need": 2.0,
           "arrive": 2.0
         }
       }
     },
-    "src": "招聘需求进度表（sheet149）共 908 条需求"
+    "src": "招聘需求进度表（sheet149）共 912 条需求"
   },
   "recruit_funnel": {
     "stat": {
-      "total": 5719,
+      "total": 5732,
       "by_source": {
-        "BOSS": 5027,
-        "(未填)": 437,
-        "内推": 112,
+        "BOSS": 5035,
+        "(未填)": 441,
+        "内推": 113,
         "转介绍": 60,
         "海鸥": 60,
         "其他": 14,
@@ -135575,14 +136330,14 @@
         "猎聘": 1
       },
       "by_stage": {
-        "其他/未推进": 2015,
-        "到岗": 1356,
-        "过初试": 1162,
-        "已发offer未到岗": 714,
-        "过复试": 472
+        "其他/未推进": 2020,
+        "到岗": 1360,
+        "过初试": 1163,
+        "已发offer未到岗": 719,
+        "过复试": 470
       },
       "interview_months": {
-        "1900年01月": 428,
+        "1900年01月": 432,
         "2025年04月": 242,
         "2025年05月": 249,
         "2025年06月": 199,
@@ -135603,7 +136358,7 @@
         "2026年09月": 334,
         "2026年10月": 555,
         "2026年11月": 631,
-        "2026年12月": 16
+        "2026年12月": 25
       },
       "arrive_months": {
         "2025年04月": 39,
@@ -135626,7 +136381,7 @@
         "2026年09月": 144,
         "2026年10月": 208,
         "2026年11月": 247,
-        "2026年12月": 18
+        "2026年12月": 28
       },
       "leave_months": {
         "2025年10月": 20,
@@ -135652,21 +136407,21 @@
         "2026年9月": 96
       },
       "top_inviter": {
-        "王佑": 1695,
+        "王佑": 1699,
         "李雪芹": 1348,
         "盛琦雅": 1223,
         "张帅涛": 985,
         "柴鑫雅": 587,
-        "刘晓颖": 476,
+        "刘晓颖": 478,
         "杨蓓蕾": 459,
         "霍怡彤": 450,
         "原桠栋": 381,
         "李盼盼": 295,
-        "李彦鹏": 268,
-        "张珂": 188,
-        "高秋慧": 182,
+        "李彦鹏": 273,
+        "张珂": 192,
+        "高秋慧": 184,
         "严美淇": 167,
-        "康豫盈": 159
+        "晋素敏": 160
       }
     },
     "offer_not_arrived": [
@@ -136311,7 +137066,7 @@
         "month": "0"
       }
     ],
-    "src": "招聘数据表（sheet228）共 5719 条候选人记录"
+    "src": "招聘数据表（sheet228）共 5732 条候选人记录"
   },
   "recruit_ledger": {
     "rows": [
@@ -151995,9 +152750,9 @@
       },
       {
         "code": "ZH2612084",
-        "arch": "ZHB003",
+        "arch": "ZHB002",
         "top": "绒光-Elite事业部",
-        "dept": "慧晟三部",
+        "dept": "昭荣二部",
         "post": "新媒体编辑",
         "level": "p1-p2",
         "num": 1.0,
@@ -152013,9 +152768,9 @@
       },
       {
         "code": "ZH2612085",
-        "arch": "ZHB003",
+        "arch": "ZHB002",
         "top": "绒光-Elite事业部",
-        "dept": "慧晟三部",
+        "dept": "昭荣二部",
         "post": "新媒体编辑",
         "level": "p1-p2",
         "num": 1.0,
@@ -152049,10 +152804,10 @@
       },
       {
         "code": "ZH2612087",
-        "arch": "ZHB004",
-        "top": "绒光-Elite事业部",
-        "dept": "晗盛六部",
-        "post": "新媒体编辑",
+        "arch": "ZHB007",
+        "top": "渠道运营部",
+        "dept": "星灿-Luck部",
+        "post": "PR专员",
         "level": "p1-p3",
         "num": 1.0,
         "month": "2026年12月",
@@ -152067,10 +152822,10 @@
       },
       {
         "code": "ZH2612088",
-        "arch": "ZHB004",
-        "top": "绒光-Elite事业部",
-        "dept": "晗盛六部",
-        "post": "新媒体编辑",
+        "arch": "ZHB007",
+        "top": "渠道运营部",
+        "dept": "星灿-Luck部",
+        "post": "PR专员",
         "level": "p1-p3",
         "num": 1.0,
         "month": "2026年12月",
@@ -152712,6 +153467,10 @@
           "cnt": 36,
           "num": 36.0
         },
+        "昭荣二部": {
+          "cnt": 32,
+          "num": 32.0
+        },
         "星辰三部": {
           "cnt": 32,
           "num": 32.0
@@ -152721,10 +153480,6 @@
           "num": 32.0
         },
         "元启": {
-          "cnt": 30,
-          "num": 30.0
-        },
-        "昭荣二部": {
           "cnt": 30,
           "num": 30.0
         },
@@ -152740,11 +153495,11 @@
           "cnt": 19,
           "num": 19.0
         },
-        "慧晟三部": {
+        "星灿-Luck部": {
           "cnt": 18,
           "num": 18.0
         },
-        "星灿-Luck部": {
+        "慧晟三部": {
           "cnt": 16,
           "num": 16.0
         },
@@ -152756,10 +153511,6 @@
           "cnt": 12,
           "num": 12.0
         },
-        "晗盛六部": {
-          "cnt": 11,
-          "num": 11.0
-        },
         "产品部": {
           "cnt": 11,
           "num": 11.0
@@ -152767,6 +153518,10 @@
         "盛视": {
           "cnt": 10,
           "num": 10.0
+        },
+        "晗盛六部": {
+          "cnt": 9,
+          "num": 9.0
         },
         "(未填)": {
           "cnt": 10,
@@ -152847,38 +153602,42 @@
     "src": "需求总表（sheet229）共 907 条需求台账"
   },
   "org_xcheck": {
-    "dingtalk_count": 286,
+    "dingtalk_count": 287,
     "humingce_active_count": 365,
-    "both_count": 263,
-    "dingtalk_only_count": 23,
-    "humingce_only_count": 102,
+    "both_count": 261,
+    "dingtalk_only_count": 26,
+    "humingce_only_count": 104,
     "dingtalk_only": [
+      "丁佳旭",
+      "仝钰泽",
       "任晓莉",
-      "候飞语",
       "六六",
-      "刘诗雨01",
+      "刘雨馨",
       "包子",
       "吴琼",
       "夏志强",
+      "孙纪元",
       "小达",
       "尧婕",
       "张旭辉",
       "李军锋",
       "李垚",
-      "杨洁",
+      "梁益琼",
       "樊红玉",
-      "王小雨",
       "王运森",
       "秦雄",
       "罗祥磊",
       "肉肉",
-      "苏振燊",
-      "袁梦",
-      "邹夏瑜",
-      "魏思涵"
+      "薛研",
+      "赵涵瑞",
+      "郭舒洁",
+      "马梦龙",
+      "黄一萍",
+      "龚晓鸽"
     ],
     "humingce_only": [
       "丁梦璐",
+      "乔晴",
       "于文华",
       "刁晗",
       "刘一晨",
@@ -152929,6 +153688,7 @@
       "李雪灵",
       "杨仰佳",
       "杨晨佳",
+      "杨煜博",
       "杨菲菲",
       "柴鑫雅",
       "楚孟奇",
@@ -152988,11 +153748,6 @@
         "humingce_top": "望辰-Crown事业部"
       },
       {
-        "name": "乔晴",
-        "dingtalk_top": "新星训练营",
-        "humingce_top": "创新项目部"
-      },
-      {
         "name": "于鹏展",
         "dingtalk_top": "绒光_Elite事业部",
         "humingce_top": "绒光-Elite事业部"
@@ -153009,11 +153764,6 @@
       },
       {
         "name": "余智心",
-        "dingtalk_top": "新星训练营",
-        "humingce_top": "创新项目部"
-      },
-      {
-        "name": "侯云飞",
         "dingtalk_top": "新星训练营",
         "humingce_top": "创新项目部"
       },
@@ -153233,6 +153983,11 @@
         "humingce_top": "绒光-Elite事业部"
       },
       {
+        "name": "朱思雨",
+        "dingtalk_top": "新星训练营",
+        "humingce_top": "组织效能中心"
+      },
+      {
         "name": "朱雅琪",
         "dingtalk_top": "新星训练营",
         "humingce_top": "双启"
@@ -153281,6 +154036,11 @@
         "name": "李翼萱",
         "dingtalk_top": "望辰_Crown事业部",
         "humingce_top": "创新项目部"
+      },
+      {
+        "name": "杨兰兰",
+        "dingtalk_top": "绒光_Elite事业部",
+        "humingce_top": "绒光-Elite事业部"
       }
     ],
     "dept_mismatch_count": 60,
@@ -153290,7 +154050,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」（陈总列=宠元气友组）",
-      "generated_at": "2026-12-01 18:01:51",
+      "generated_at": "2026-12-02 10:15:40",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -153343,7 +154103,7 @@
         "2026-08": 2593456.76,
         "2026-09": 1796091.65,
         "2026-10": 2195773.27,
-        "2026-11": -9.0
+        "2026-11": 61416.2
       },
       "regular": {
         "2026-08": 36.0,
@@ -153385,7 +154145,7 @@
         "2026-08": 36786.62,
         "2026-09": 27421.25,
         "2026-10": 33269.29,
-        "2026-11": -0.14
+        "2026-11": 959.63
       },
       "reg_eff": {
         "2026-08": 47590.93,
@@ -153403,7 +154163,7 @@
     "note": "八部无人效表数据、元启不并入合计，人效合计仅含 5 个部门"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-01 18:02:04",
+    "generated_at": "2026-12-02 10:15:55",
     "months": [
       "2026-02",
       "2026-03",
@@ -154272,7 +155032,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-01 18:01:51",
+      "generated_at": "2026-12-02 10:15:40",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -154940,7 +155700,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-01 18:02:04"
+      "generated_at": "2026-12-02 10:15:55"
     },
     "by_dept": {
       "一部": {
@@ -155273,7 +156033,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-01 18:02:04"
+      "generated_at": "2026-12-02 10:15:56"
     },
     "monthly": [
       {
@@ -155568,12 +156328,12 @@
         "pass2": 343,
         "trial": 184,
         "onboard": 91,
-        "offer": 245,
+        "offer": 246,
         "r1": 74.01,
         "r2": 73.45,
         "r3": 53.64,
         "r4": 49.46,
-        "r_offer": 38.83,
+        "r_offer": 38.99,
         "r_all": 14.42
       }
     ],
@@ -155680,11 +156440,11 @@
       {
         "week": "2026-W49",
         "date": "2026-11-30",
-        "interview": 46,
-        "pass": 24,
-        "trial": 22,
-        "offer": 12,
-        "keep": 20
+        "interview": 55,
+        "pass": 31,
+        "trial": 26,
+        "offer": 22,
+        "keep": 24
       }
     ],
     "interviewers": [
@@ -155725,8 +156485,8 @@
         "pass": 131,
         "offer": 109,
         "onboard": 26,
-        "pass_rate": 71.2,
-        "interview": 184
+        "pass_rate": 70.81,
+        "interview": 185
       },
       {
         "name": "王雨馨",
@@ -155746,11 +156506,11 @@
       },
       {
         "name": "刘安定",
-        "pass": 59,
-        "offer": 44,
+        "pass": 61,
+        "offer": 46,
         "onboard": 9,
-        "pass_rate": 72.84,
-        "interview": 81
+        "pass_rate": 73.49,
+        "interview": 83
       },
       {
         "name": "毛静萱",
@@ -155762,11 +156522,11 @@
       },
       {
         "name": "张彩霞",
-        "pass": 26,
+        "pass": 27,
         "offer": 16,
         "onboard": 4,
-        "pass_rate": 81.25,
-        "interview": 32
+        "pass_rate": 81.82,
+        "interview": 33
       }
     ],
     "positions": [
@@ -156393,12 +157153,12 @@
       "pass2": 343,
       "trial": 184,
       "onboard": 91,
-      "offer": 245,
+      "offer": 246,
       "r1": 74.01,
       "r2": 73.45,
       "r3": 53.64,
       "r4": 49.46,
-      "r_offer": 38.83,
+      "r_offer": 38.99,
       "r_all": 14.42
     }
   },
@@ -158292,13 +159052,13 @@
     }
   ],
   "warn_pack": {
-    "asof": "2026-12-01",
+    "asof": "2026-12-02",
     "month": "2026-12",
     "progress": {
-      "dom": 1,
+      "dom": 2,
       "dim": 31,
-      "ratio": 3.2,
-      "left": 30
+      "ratio": 6.5,
+      "left": 29
     },
     "thresholds": {
       "r1_rel_pp": -10.0,
@@ -158315,9 +159075,9 @@
     },
     "summary": {
       "cards": 6,
-      "bp_objects": 4,
+      "bp_objects": 5,
       "mgr_objects": 4,
-      "objects": 8,
+      "objects": 9,
       "bp_rules": [
         "R4",
         "R6"
@@ -158325,25 +159085,36 @@
     },
     "r1": {
       "center": {
-        "tgt": 150000.0,
-        "act": 0.0,
-        "rate": 0.0,
-        "prog": 3.23,
-        "dev_pp": -3.23,
-        "gap": 150000.0,
-        "need_day": 5000.0
+        "tgt": 290000.0,
+        "act": 1556.4,
+        "rate": 0.54,
+        "prog": 6.45,
+        "dev_pp": -5.91,
+        "gap": 288443.6,
+        "need_day": 9946.33
       },
       "depts": [
         {
+          "dept": "宠元气友组",
+          "tgt": 140000.0,
+          "act": 514.0,
+          "rate": 0.37,
+          "prog": 6.45,
+          "dev_pp": -6.08,
+          "gap": 139486.0,
+          "need_day": 4809.86,
+          "rel_pp": -0.17
+        },
+        {
           "dept": "八部",
           "tgt": 150000.0,
-          "act": 0.0,
-          "rate": 0.0,
-          "prog": 3.23,
-          "dev_pp": -3.23,
-          "gap": 150000.0,
-          "need_day": 5000.0,
-          "rel_pp": -0.0
+          "act": 1042.4,
+          "rate": 0.69,
+          "prog": 6.45,
+          "dev_pp": -5.76,
+          "gap": 148957.6,
+          "need_day": 5136.47,
+          "rel_pp": 0.15
         }
       ],
       "hit": []
@@ -158434,7 +159205,7 @@
     "r3": {
       "items": [],
       "cur_a": "2026-12-01",
-      "cur_b": "2026-12-01",
+      "cur_b": "2026-12-02",
       "prev_a": "2026-11-01",
       "prev_b": "2026-11-01",
       "gtgt_miss": 0
@@ -158447,7 +159218,7 @@
           "name": "孙雅莉",
           "stage": "试用期",
           "last": "2026-10-19",
-          "days": 43,
+          "days": 44,
           "onboard": "2026-09-14",
           "high": true,
           "owner": "BP",
@@ -158458,7 +159229,7 @@
           "name": "董戈",
           "stage": "试用期",
           "last": "2026-10-25",
-          "days": 37,
+          "days": 38,
           "onboard": "2026-10-06",
           "high": true,
           "owner": "BP",
@@ -158469,7 +159240,7 @@
           "name": "王静",
           "stage": "试用期",
           "last": "2026-11-09",
-          "days": 22,
+          "days": 23,
           "onboard": "2026-09-21",
           "high": true,
           "matched_as": "王静",
@@ -158482,7 +159253,7 @@
           "name": "常明珠",
           "stage": "试用期",
           "last": "2026-11-14",
-          "days": 17,
+          "days": 18,
           "onboard": "2026-10-28",
           "high": false,
           "owner": "MGR",
@@ -158493,7 +159264,7 @@
           "name": "李泽",
           "stage": "试用期",
           "last": "2026-11-15",
-          "days": 16,
+          "days": 17,
           "onboard": "2026-11-05",
           "high": false,
           "owner": "MGR",
@@ -158504,7 +159275,7 @@
           "name": "田荣娴",
           "stage": "试用期",
           "last": "2026-11-18",
-          "days": 13,
+          "days": 14,
           "onboard": "2026-10-22",
           "high": false,
           "owner": "MGR",
@@ -158515,7 +159286,7 @@
           "name": "陈书慧",
           "stage": "试用期",
           "last": "2026-11-20",
-          "days": 11,
+          "days": 12,
           "onboard": "2026-06-05",
           "high": false,
           "owner": "MGR",
@@ -158528,28 +159299,28 @@
           "name": "张千姿",
           "stage": "试用期",
           "onboard": "2026-11-06",
-          "days": 25
+          "days": 26
         },
         {
           "dept": "一部",
           "name": "焦斗",
           "stage": "试用期",
           "onboard": "2026-10-26",
-          "days": 36
+          "days": 37
         },
         {
           "dept": "七部",
           "name": "韦向前",
           "stage": "试用期",
           "onboard": "2026-11-05",
-          "days": 26
+          "days": 27
         },
         {
           "dept": "二部",
           "name": "翁欣茹",
           "stage": "试用期",
           "onboard": "2026-11-16",
-          "days": 15
+          "days": 16
         }
       ],
       "fresh": [
@@ -158558,35 +159329,35 @@
           "name": "左右逢源",
           "stage": "试岗",
           "onboard": "2026-11-30",
-          "days": 1
+          "days": 2
         },
         {
           "dept": "七部",
           "name": "蒋婧怡",
           "stage": "试岗",
           "onboard": "2026-12-01",
-          "days": 0
+          "days": 1
         },
         {
           "dept": "二部",
           "name": "王继超",
           "stage": "试岗",
           "onboard": "2026-11-30",
-          "days": 1
+          "days": 2
         },
         {
           "dept": "二部",
           "name": "许俊俊",
           "stage": "试岗",
           "onboard": "2026-11-25",
-          "days": 6
+          "days": 7
         },
         {
           "dept": "二部",
           "name": "郭孝亮",
           "stage": "试岗",
           "onboard": "2026-11-23",
-          "days": 8
+          "days": 9
         }
       ],
       "n_fresh": 5,
@@ -158597,7 +159368,7 @@
           "raw_name": "王静01",
           "matched": "王静",
           "last": "2026-11-09",
-          "days": 22
+          "days": 23
         }
       ],
       "n_high": 3
@@ -158607,7 +159378,13 @@
       "total_hit": 0,
       "dup_in_r4": 0,
       "skipped": [
-        "二部（当月无业绩划分记录）"
+        "一部（当月无业绩划分记录）",
+        "二部（当月无业绩划分记录）",
+        "三部（当月无业绩划分记录）",
+        "六部（当月无业绩划分记录）",
+        "七部（当月无业绩划分记录）",
+        "宠元气友组（当月无业绩划分记录）",
+        "八部（当月无业绩划分记录）"
       ]
     },
     "r6": {
@@ -158627,8 +159404,8 @@
           ],
           "nonreg_n": 8,
           "nonreg_avg": 0.0,
-          "dept_avg": 0.0,
-          "eff_ratio": null,
+          "dept_avg": 789.47,
+          "eff_ratio": 0.0,
           "flag": "big_in_out",
           "owner": "BP",
           "action": "大进大出 → BP 介入招聘质量与留存（试用期带教/转正标准/离职面谈）"
@@ -158641,8 +159418,8 @@
           "left_names": [],
           "nonreg_n": 5,
           "nonreg_avg": 0.0,
-          "dept_avg": 0.0,
-          "eff_ratio": null
+          "dept_avg": 57.11,
+          "eff_ratio": 0.0
         },
         {
           "dept": "一部",
@@ -158652,8 +159429,8 @@
           "left_names": [],
           "nonreg_n": 6,
           "nonreg_avg": 0.0,
-          "dept_avg": 0.0,
-          "eff_ratio": null
+          "dept_avg": 1112.28,
+          "eff_ratio": 0.0
         },
         {
           "dept": "三部",
@@ -158665,8 +159442,11 @@
           ],
           "nonreg_n": 1,
           "nonreg_avg": 0.0,
-          "dept_avg": 0.0,
-          "eff_ratio": null
+          "dept_avg": 671.12,
+          "eff_ratio": 0.0,
+          "flag": "eff_low",
+          "owner": "BP",
+          "action": "新人产出偏差 → BP 核查带教与产品分配，同步校准招聘画像"
         },
         {
           "dept": "六部",
@@ -158676,8 +159456,8 @@
           "left_names": [],
           "nonreg_n": 3,
           "nonreg_avg": 0.0,
-          "dept_avg": 0.0,
-          "eff_ratio": null
+          "dept_avg": 753.84,
+          "eff_ratio": 0.0
         }
       ],
       "hit": [
@@ -158696,11 +159476,27 @@
           ],
           "nonreg_n": 8,
           "nonreg_avg": 0.0,
-          "dept_avg": 0.0,
-          "eff_ratio": null,
+          "dept_avg": 789.47,
+          "eff_ratio": 0.0,
           "flag": "big_in_out",
           "owner": "BP",
           "action": "大进大出 → BP 介入招聘质量与留存（试用期带教/转正标准/离职面谈）"
+        },
+        {
+          "dept": "三部",
+          "hired": 2,
+          "left": 1,
+          "left_rate": 50.0,
+          "left_names": [
+            "于潇晴"
+          ],
+          "nonreg_n": 1,
+          "nonreg_avg": 0.0,
+          "dept_avg": 671.12,
+          "eff_ratio": 0.0,
+          "flag": "eff_low",
+          "owner": "BP",
+          "action": "新人产出偏差 → BP 核查带教与产品分配，同步校准招聘画像"
         }
       ],
       "big_in_out": [
@@ -158719,14 +159515,52 @@
           ],
           "nonreg_n": 8,
           "nonreg_avg": 0.0,
-          "dept_avg": 0.0,
-          "eff_ratio": null,
+          "dept_avg": 789.47,
+          "eff_ratio": 0.0,
           "flag": "big_in_out",
           "owner": "BP",
           "action": "大进大出 → BP 介入招聘质量与留存（试用期带教/转正标准/离职面谈）"
         }
       ],
-      "eff_low": [],
+      "eff_low": [
+        {
+          "dept": "七部",
+          "hired": 11,
+          "left": 6,
+          "left_rate": 54.5,
+          "left_names": [
+            "邓费荻娜",
+            "屈莉佳",
+            "薛静娅",
+            "胡磊",
+            "常雪晴",
+            "张琳琳"
+          ],
+          "nonreg_n": 8,
+          "nonreg_avg": 0.0,
+          "dept_avg": 789.47,
+          "eff_ratio": 0.0,
+          "flag": "big_in_out",
+          "owner": "BP",
+          "action": "大进大出 → BP 介入招聘质量与留存（试用期带教/转正标准/离职面谈）"
+        },
+        {
+          "dept": "三部",
+          "hired": 2,
+          "left": 1,
+          "left_rate": 50.0,
+          "left_names": [
+            "于潇晴"
+          ],
+          "nonreg_n": 1,
+          "nonreg_avg": 0.0,
+          "dept_avg": 671.12,
+          "eff_ratio": 0.0,
+          "flag": "eff_low",
+          "owner": "BP",
+          "action": "新人产出偏差 → BP 核查带教与产品分配，同步校准招聘画像"
+        }
+      ],
       "win_start": "2026-09-30"
     },
     "notes": [
@@ -158735,7 +159569,6 @@
       "R1：三部 当月基础目标缺失，未判定",
       "R1：六部 当月基础目标缺失，未判定",
       "R1：七部 当月基础目标缺失，未判定",
-      "R1：宠元气友组 当月基础目标缺失，未判定",
       "R2：当月 MTD 人效按进度折算后与近 3 月均值比，无部门跌破 -25%（折算值属估算，月未收口会有偏差）",
       "R3：8 个主推品名与日业绩表在售产品名对不上（如品牌改名/新上架），未判定，不臆造归属",
       "R4：4 名非转正人员在《X部积分表》里**从未有过**爆文登记记录，因花名册入职日期为空、无法区分「11 月刚入职」与「长期不产出」，本版只列出名单供人工核对，不计入「≥7 天无新增」的判定",
