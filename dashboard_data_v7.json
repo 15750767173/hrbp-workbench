@@ -21,7 +21,7 @@
         "mom_change": -27.6,
         "target_ready": true,
         "group_count": 4,
-        "person_count": 19,
+        "person_count": 18,
         "staff_count": 19,
         "formal_count": 14,
         "trial_count": 5,
@@ -44,8 +44,8 @@
         "completion": 7.9,
         "mom_change": -1.0,
         "target_ready": true,
-        "group_count": 5,
-        "person_count": 21,
+        "group_count": 3,
+        "person_count": 17,
         "staff_count": 15,
         "formal_count": 9,
         "trial_count": 3,
@@ -84,7 +84,7 @@
         "completion": null,
         "mom_change": 39.4,
         "target_ready": false,
-        "group_count": 2,
+        "group_count": 0,
         "person_count": 7,
         "staff_count": 4,
         "formal_count": 3,
@@ -108,8 +108,8 @@
         "completion": 5.7,
         "mom_change": -35.6,
         "target_ready": true,
-        "group_count": 3,
-        "person_count": 12,
+        "group_count": 2,
+        "person_count": 7,
         "staff_count": 6,
         "formal_count": 4,
         "trial_count": 2,
@@ -132,8 +132,8 @@
         "completion": 7.3,
         "mom_change": 14.7,
         "target_ready": true,
-        "group_count": 4,
-        "person_count": 9,
+        "group_count": 3,
+        "person_count": 10,
         "staff_count": 13,
         "formal_count": 4,
         "trial_count": 6,
@@ -162,16 +162,16 @@
       {
         "name": "八部",
         "leader": "孙雅莉",
-        "base_target": 0.0,
-        "stretch_target": 0.0,
+        "base_target": 150000.0,
+        "stretch_target": 200000.0,
         "headcount": 2,
-        "eff_target": 0,
+        "eff_target": 75000.0,
         "actual": 2369.75,
         "actual_jul": 4242.27,
         "actual_prev": 4242.27,
-        "completion": null,
+        "completion": 1.6,
         "mom_change": -44.1,
-        "target_ready": false,
+        "target_ready": true,
         "group_count": 1,
         "person_count": 2,
         "staff_count": 3,
@@ -189,7 +189,7 @@
         "daily_eff": 0.0,
         "monthly_eff": 1184.88,
         "no_daily": false,
-        "target_source": "_target_ba8.json 为 2026-11 快照，当前月 2026-12 上游未录八部目标 → 目标待录入",
+        "target_source": "目标表 cfRTm5cdjmbL「12月目标」八部区块（宠物1组/优小可猫粮 150000 元）",
         "person_targets": [
           {
             "name": "孙雅莉",
@@ -216,7 +216,7 @@
       }
     ],
     "data_through_day": 4,
-    "generated_at": "2026-12-05 09:57",
+    "generated_at": "2026-12-05 10:06",
     "expect_day": 4,
     "dept_last_day": {
       "一部": 4,
@@ -7731,57 +7731,7 @@
       "base_target_total": 0,
       "stretch_target_total": 0,
       "actual_total": 0,
-      "groups": [
-        {
-          "name": "一组",
-          "lead_clean_name": "陈文广",
-          "members": [
-            "陈文广",
-            "李振宇",
-            "新人"
-          ],
-          "products": [
-            {
-              "name": "幽兔维生素+幽兔化毛卵磷脂",
-              "base_target": 150000,
-              "stretch_target": 200000,
-              "actual": 171806.48,
-              "daily_keys": [
-                "幽兔维生素",
-                "幽兔卵磷脂"
-              ],
-              "actual_jul": 83928.51
-            }
-          ],
-          "base_target": 150000,
-          "stretch_target": 200000,
-          "actual": 171806.48
-        },
-        {
-          "name": "二组",
-          "lead_clean_name": "张楠楠",
-          "members": [
-            "张楠楠",
-            "新人"
-          ],
-          "products": [
-            {
-              "name": "幽兔猫粮、排毛益生菌",
-              "base_target": 120000,
-              "stretch_target": 160000,
-              "actual": 56655.15,
-              "daily_keys": [
-                "幽兔猫粮",
-                "幽兔排毛粉"
-              ],
-              "actual_jul": 54849.98
-            }
-          ],
-          "base_target": 120000,
-          "stretch_target": 160000,
-          "actual": 56655.15
-        }
-      ],
+      "groups": [],
       "persons": [],
       "dept_end_row": null,
       "unmatched_products": [
@@ -7801,6 +7751,7 @@
       "m6_net_total": 0,
       "m7_net_total": 0,
       "target_ready": false,
+      "headcount": 0,
       "aug_net_total": 0,
       "aug_comm_person_total": 0,
       "sep_net_total": 0,
@@ -8916,13 +8867,34 @@
       "name": "八部",
       "leader": "孙雅莉",
       "month": "12月",
-      "base_target_total": 0,
-      "stretch_target_total": 0,
+      "base_target_total": 150000.0,
+      "stretch_target_total": 200000.0,
       "headcount": 2,
       "actual_total": 0,
       "actual_jul": 0,
-      "target_ready": false,
-      "groups": [],
+      "target_ready": true,
+      "groups": [
+        {
+          "name": "宠物1组",
+          "lead_clean_name": "孙雅莉",
+          "members": [
+            "优小可猫粮"
+          ],
+          "products": [
+            {
+              "name": "优小可猫粮",
+              "base_target": 150000,
+              "stretch_target": 200000,
+              "actual": 0,
+              "daily_keys": [],
+              "actual_jul": 0
+            }
+          ],
+          "base_target": 150000,
+          "stretch_target": 200000,
+          "actual": 0
+        }
+      ],
       "persons": [
         {
           "name": "孙雅莉",
@@ -15503,24 +15475,24 @@
     },
     "2026-09": {
       "一部": {
-        "base": 840000.0,
-        "stretch": 1020000.0
+        "base": 880000.0,
+        "stretch": 1080000.0
       },
       "二部": {
-        "base": 920000.0,
-        "stretch": 1100000.0
+        "base": 930000.0,
+        "stretch": 1130000.0
+      },
+      "三部": {
+        "base": 255000.0,
+        "stretch": 370000.0
       },
       "六部": {
-        "base": 280000.0,
-        "stretch": 350000.0
+        "base": 430000.0,
+        "stretch": 540000.0
       },
       "七部": {
-        "base": 530000.0,
-        "stretch": 660000.0
-      },
-      "八部": {
-        "base": 180000.0,
-        "stretch": 240000.0
+        "base": 400000.0,
+        "stretch": 500000.0
       }
     },
     "2026-10": {
@@ -112890,8 +112862,8 @@
     },
     "full_pull": {
       "ok": true,
-      "last_at": "2026-12-05 09:57",
-      "age_h": 0.0,
+      "last_at": "2026-12-05 09:58:40",
+      "age_h": 0.1,
       "today_count": 1,
       "daily": {
         "2026-11-28": 2,
@@ -112905,7 +112877,7 @@
       "runs": 125,
       "fail_streak": 0,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-05 09:57（0.0 小时前）· 今日已完成 1 轮"
+      "note": "最近一次全量 2026-12-05 09:58:40（0.1 小时前）· 今日已完成 1 轮"
     }
   },
   "dingtalk_org": {
@@ -157794,13 +157766,13 @@
     },
     "r1": {
       "center": {
-        "tgt": 2570000.0,
-        "act": 211020.5,
-        "rate": 8.21,
+        "tgt": 2720000.0,
+        "act": 213390.25,
+        "rate": 7.85,
         "prog": 16.13,
-        "dev_pp": -7.92,
-        "gap": 2358979.5,
-        "need_day": 90729.98
+        "dev_pp": -8.28,
+        "gap": 2506609.75,
+        "need_day": 96408.07
       },
       "depts": [
         {
@@ -157812,7 +157784,7 @@
           "dev_pp": -6.21,
           "gap": 756711.52,
           "need_day": 29104.29,
-          "rel_pp": 2.09
+          "rel_pp": 2.42
         },
         {
           "dept": "二部",
@@ -157823,7 +157795,7 @@
           "dev_pp": -8.23,
           "gap": 847311.57,
           "need_day": 32588.91,
-          "rel_pp": 0.07
+          "rel_pp": 0.4
         },
         {
           "dept": "六部",
@@ -157834,7 +157806,7 @@
           "dev_pp": -10.38,
           "gap": 263906.11,
           "need_day": 10150.23,
-          "rel_pp": -2.08
+          "rel_pp": -1.75
         },
         {
           "dept": "七部",
@@ -157845,7 +157817,18 @@
           "dev_pp": -8.78,
           "gap": 491050.3,
           "need_day": 18886.55,
-          "rel_pp": -0.48
+          "rel_pp": -0.15
+        },
+        {
+          "dept": "八部",
+          "tgt": 150000.0,
+          "act": 2369.75,
+          "rate": 1.58,
+          "prog": 16.13,
+          "dev_pp": -14.55,
+          "gap": 147630.25,
+          "need_day": 5678.09,
+          "rel_pp": -5.92
         }
       ],
       "hit": []
@@ -158185,7 +158168,6 @@
     },
     "notes": [
       "R1：三部 当月基础目标缺失，未判定",
-      "R1：八部 当月基础目标缺失，未判定",
       "R2：当月 MTD 人效按进度折算后与近 3 月均值比，无部门跌破 -25%（折算值属估算，月未收口会有偏差）",
       "R3：10 个主推品名与日业绩表在售产品名对不上（如品牌改名/新上架），未判定，不臆造归属",
       "R4：3 名非转正人员在《X部积分表》里**从未有过**爆文登记记录，因花名册入职日期为空、无法区分「11 月刚入职」与「长期不产出」，本版只列出名单供人工核对，不计入「≥7 天无新增」的判定",
