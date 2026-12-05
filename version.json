@@ -1,5 +1,6 @@
 {
+  "v": "d53406b5c51a",
   "version": "d53406b5c51a",
   "generated_at": "2026-12-05 11:46",
-  "note": "v8.00 三部并入二部"
+  "note": "v8.00 三部并入二部（merge_depts.py 去重）"
 }
