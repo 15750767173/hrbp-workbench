@@ -105,21 +105,21 @@
       {
         "name": "六部",
         "leader": "李秀琦",
-        "base_target": 280000,
-        "stretch_target": 350000,
-        "headcount": 9,
-        "eff_target": 31111.11,
-        "actual": 20118.46,
+        "base_target": 210000.0,
+        "stretch_target": 260000.0,
+        "headcount": 7,
+        "eff_target": 30000.0,
+        "actual": 17251.8,
         "actual_jul": 24999.48,
         "actual_prev": 24999.48,
-        "completion": 7.2,
+        "completion": 8.2,
         "mom_change": -19.5,
         "target_ready": true,
-        "group_count": 2,
-        "person_count": 7,
-        "staff_count": 6,
-        "formal_count": 4,
-        "trial_count": 2,
+        "group_count": 1,
+        "person_count": 4,
+        "staff_count": 4,
+        "formal_count": 3,
+        "trial_count": 1,
         "shigang_count": 0,
         "shigang_list": [],
         "yesterday_actual": 5290.67,
@@ -129,21 +129,21 @@
       {
         "name": "七部",
         "leader": "韩晴",
-        "base_target": 530000,
-        "stretch_target": 660000,
-        "headcount": 10,
-        "eff_target": 53000.0,
-        "actual": 47889.5,
+        "base_target": 600000.0,
+        "stretch_target": 750000.0,
+        "headcount": 12,
+        "eff_target": 50000.0,
+        "actual": 50756.16,
         "actual_jul": 33962.81,
         "actual_prev": 33962.81,
-        "completion": 9.0,
+        "completion": 8.5,
         "mom_change": 41.0,
         "target_ready": true,
-        "group_count": 3,
-        "person_count": 10,
-        "staff_count": 13,
-        "formal_count": 4,
-        "trial_count": 6,
+        "group_count": 4,
+        "person_count": 12,
+        "staff_count": 15,
+        "formal_count": 5,
+        "trial_count": 7,
         "shigang_count": 3,
         "shigang_list": [
           {
@@ -200,7 +200,13 @@
         "person_targets": [
           {
             "name": "孙雅莉",
-            "target": 0,
+            "target": 100000,
+            "weekly": [
+              20000,
+              30000,
+              20000,
+              30000
+            ],
             "group": "宠物一组",
             "product": "优小可夹心猫粮",
             "split_products": [
@@ -211,10 +217,19 @@
           },
           {
             "name": "王静",
-            "target": 0,
-            "group": "",
-            "product": "",
-            "split_products": []
+            "target": 50000,
+            "weekly": [
+              10000,
+              20000,
+              10000,
+              10000
+            ],
+            "group": "宠物一组",
+            "product": "优小可夹心猫粮",
+            "split_products": [
+              "优小可夹心猫粮试吃",
+              "优小可夹心猫粮"
+            ]
           }
         ],
         "products": [
@@ -223,7 +238,7 @@
       }
     ],
     "data_through_day": 4,
-    "generated_at": "2026-12-05 14:22",
+    "generated_at": "2026-12-05 15:44",
     "expect_day": 4,
     "dept_last_day": {
       "一部": 4,
@@ -6667,6 +6682,7 @@
       "m6_net_total": 1278739.01,
       "m7_net_total": 1311692.26,
       "headcount": 15,
+      "weekly_persons": [],
       "target_ready": true,
       "aug_net_total": 936786.41,
       "aug_comm_person_total": 43383.7,
@@ -7713,6 +7729,7 @@
       "m6_net_total": 351577.08,
       "m7_net_total": 394940.99,
       "headcount": 15,
+      "weekly_persons": [],
       "target_ready": true,
       "aug_net_total": 336508.31,
       "aug_comm_person_total": 14119.17,
@@ -7773,30 +7790,10 @@
       "name": "六部",
       "leader": "李秀琦",
       "month": "12月",
-      "base_target_total": 280000,
-      "stretch_target_total": 350000,
+      "base_target_total": 210000.0,
+      "stretch_target_total": 260000.0,
       "actual_total": 0,
       "groups": [
-        {
-          "name": "一组：李晓乐：200000",
-          "lead_clean_name": "张梦歌、董戈",
-          "members": [
-            "映鹿乳化鱼油+映鹿维生素"
-          ],
-          "products": [
-            {
-              "name": "映鹿乳化鱼油+映鹿维生素",
-              "base_target": 70000,
-              "stretch_target": 90000,
-              "actual": 0,
-              "daily_keys": [],
-              "actual_jul": 0
-            }
-          ],
-          "base_target": 70000,
-          "stretch_target": 90000,
-          "actual": 0
-        },
         {
           "name": "二组：张楠：210000",
           "lead_clean_name": "张楠（组长）、于鹏展、庾云龙、陈书慧",
@@ -7819,106 +7816,6 @@
         }
       ],
       "persons": [
-        {
-          "name": "张梦歌",
-          "product": "映鹿维生素",
-          "group_base": 70000,
-          "group_stretch": 90000,
-          "person_base": 40000,
-          "person_stretch": 50000,
-          "actual": 0,
-          "daily_keys": [],
-          "actual_jul": 0,
-          "jul_net": 0,
-          "jul_comm": 0,
-          "m6_net": 36567.64,
-          "m6_comm": 1074.0,
-          "m6_mgmt": 537.0,
-          "m7_net": 42374.16,
-          "m7_comm": 1271.22,
-          "m7_mgmt": 0,
-          "aug_net_tc": 71431.75,
-          "aug_comm_tc": 2032.91,
-          "aug_comm_bad": false,
-          "sep_net_tc": 0,
-          "sep_comm_tc": 0,
-          "sep_comm_bad": false,
-          "oct_net_tc": 25993.91,
-          "oct_comm_tc": 779.82,
-          "oct_comm_bad": false,
-          "hist_m": {
-            "2026-04": {
-              "net": 41243.45,
-              "comm": 2143.89,
-              "bad": false
-            },
-            "2026-05": {
-              "net": 181911.23,
-              "comm": 10624.54,
-              "bad": false
-            },
-            "2026-06": {
-              "net": 36567.64,
-              "comm": 1611.0,
-              "bad": false
-            },
-            "2026-07": {
-              "net": 42374.16,
-              "comm": 1271.22,
-              "bad": false
-            },
-            "2026-08": {
-              "net": 71431.75,
-              "comm": 2032.91,
-              "bad": false
-            },
-            "2026-10": {
-              "net": 25993.91,
-              "comm": 779.82,
-              "bad": false
-            },
-            "2026-11": {
-              "net": 15342.31,
-              "comm": 460.27,
-              "bad": false
-            }
-          }
-        },
-        {
-          "name": "董戈",
-          "product": "映鹿维生素",
-          "group_base": 0,
-          "group_stretch": 0,
-          "person_base": 30000,
-          "person_stretch": 40000,
-          "actual": 0,
-          "daily_keys": [],
-          "actual_jul": 0,
-          "jul_net": 0,
-          "jul_comm": 0,
-          "m6_net": 0,
-          "m6_comm": 0,
-          "m6_mgmt": 0,
-          "m7_net": 0,
-          "m7_comm": 0,
-          "m7_mgmt": 0,
-          "aug_net_tc": 0,
-          "aug_comm_tc": 0,
-          "aug_comm_bad": false,
-          "sep_net_tc": 0,
-          "sep_comm_tc": 0,
-          "sep_comm_bad": false,
-          "oct_net_tc": 0,
-          "oct_comm_tc": 0,
-          "oct_comm_bad": false,
-          "hist_m": {
-            "2026-11": {
-              "net": 7666.98,
-              "comm": 0.0,
-              "bad": false
-            }
-          }
-        },
         {
           "name": "于鹏展",
           "product": "映鹿猫粮",
@@ -8223,7 +8120,8 @@
       "m5_net_total": 591436.63,
       "m6_net_total": 294391.88,
       "m7_net_total": 265816.08,
-      "headcount": 9,
+      "headcount": 7,
+      "weekly_persons": [],
       "target_ready": true,
       "aug_net_total": 209398.5,
       "aug_comm_person_total": 7479.64,
@@ -8246,8 +8144,8 @@
       "name": "七部",
       "leader": "韩晴",
       "month": "12月",
-      "base_target_total": 530000,
-      "stretch_target_total": 660000,
+      "base_target_total": 600000.0,
+      "stretch_target_total": 750000.0,
       "actual_total": 0,
       "groups": [
         {
@@ -8309,6 +8207,27 @@
           "base_target": 110000,
           "stretch_target": 140000,
           "actual": 0
+        },
+        {
+          "name": "映鹿维生素组（并入七部）",
+          "lead_clean_name": "张梦歌、董戈",
+          "members": [
+            "映鹿乳化鱼油+映鹿维生素"
+          ],
+          "products": [
+            {
+              "name": "映鹿乳化鱼油+映鹿维生素",
+              "base_target": 70000,
+              "stretch_target": 90000,
+              "actual": 0,
+              "daily_keys": [],
+              "actual_jul": 0
+            }
+          ],
+          "base_target": 70000,
+          "stretch_target": 90000,
+          "actual": 0,
+          "moved_from": "六部"
         }
       ],
       "persons": [
@@ -8814,6 +8733,28 @@
               "bad": false
             }
           }
+        },
+        {
+          "name": "张梦歌",
+          "product": "映鹿维生素",
+          "group": "映鹿维生素组（并入七部）",
+          "person_base": 40000.0,
+          "person_stretch": 50000.0,
+          "weekly": [],
+          "actual": 0,
+          "daily_keys": [],
+          "moved_from": "六部"
+        },
+        {
+          "name": "董戈",
+          "product": "映鹿维生素",
+          "group": "映鹿维生素组（并入七部）",
+          "person_base": 30000.0,
+          "person_stretch": 40000.0,
+          "weekly": [],
+          "actual": 0,
+          "daily_keys": [],
+          "moved_from": "六部"
         }
       ],
       "dept_end_row": null,
@@ -8853,7 +8794,8 @@
       "m5_net_total": 271006.52,
       "m6_net_total": 214470.46,
       "m7_net_total": 163924.07,
-      "headcount": 10,
+      "headcount": 12,
+      "weekly_persons": [],
       "target_ready": true,
       "aug_net_total": 174663.36,
       "aug_comm_person_total": 7522.25,
@@ -8909,8 +8851,14 @@
           "name": "孙雅莉",
           "product": "优小可夹心猫粮",
           "group": "宠物一组",
-          "person_base": 0,
+          "person_base": 100000,
           "person_stretch": 0,
+          "weekly": [
+            20000,
+            30000,
+            20000,
+            30000
+          ],
           "actual": 0,
           "daily_keys": [],
           "m6_net": 0,
@@ -8940,8 +8888,14 @@
           "name": "王静01",
           "product": "优小可夹心猫粮",
           "group": "宠物一组",
-          "person_base": 0,
+          "person_base": 50000,
           "person_stretch": 0,
+          "weekly": [
+            10000,
+            20000,
+            10000,
+            10000
+          ],
           "actual": 0,
           "daily_keys": [],
           "m6_net": 0,
@@ -8966,6 +8920,28 @@
               "bad": false
             }
           }
+        }
+      ],
+      "weekly_persons": [
+        {
+          "name": "孙雅莉",
+          "w": [
+            20000,
+            30000,
+            20000,
+            30000
+          ],
+          "total": 100000
+        },
+        {
+          "name": "王静",
+          "w": [
+            10000,
+            20000,
+            10000,
+            10000
+          ],
+          "total": 50000
         }
       ],
       "m6_net_total": 0,
@@ -31810,45 +31786,41 @@
         }
       },
       "2026-12-01": {
-        "t": 5504.32,
+        "t": 5098.58,
         "p": {
           "映鹿乳化鱼油": 672.72,
           "映鹿犬粮": 114.79,
           "映鹿猫粮": 3965.53,
           "映鹿猫粮试吃": 99.62,
-          "映鹿维生素": 405.74,
           "益生熊试吃": 166.92,
           "益生熊钙片": 79.0
         }
       },
       "2026-12-02": {
-        "t": 5952.23,
+        "t": 4731.69,
         "p": {
           "映鹿乳化鱼油": 320.25,
           "映鹿猫粮": 4191.27,
           "映鹿猫粮试吃": 126.32,
-          "映鹿维生素": 1220.54,
           "映鹿罐头": 48.5,
           "益生熊试吃": 45.35
         }
       },
       "2026-12-03": {
-        "t": 3371.24,
+        "t": 3215.57,
         "p": {
           "映鹿犬粮": 301.11,
           "映鹿猫粮": 2812.46,
-          "映鹿猫粮试吃": 102.0,
-          "映鹿维生素": 155.67
+          "映鹿猫粮试吃": 102.0
         }
       },
       "2026-12-04": {
-        "t": 5290.67,
+        "t": 4205.96,
         "p": {
           "映鹿乳化鱼油": 508.66,
           "映鹿犬粮": 123.9,
           "映鹿猫粮": 3480.83,
           "映鹿猫粮试吃": 90.91,
-          "映鹿维生素": 1084.71,
           "益生熊试吃": 1.66
         }
       },
@@ -32368,7 +32340,7 @@
         }
       },
       "2026-12-01": {
-        "t": 10848.51,
+        "t": 11254.25,
         "p": {
           "映鹿业绩汇总": 1078.46,
           "桂姨乳化鱼油": 81.1,
@@ -32383,11 +32355,12 @@
           "益生熊猫粮": 1327.3,
           "益生熊维生素": 87.03,
           "益生熊试吃": 166.92,
-          "益生熊钙片": 79.0
+          "益生熊钙片": 79.0,
+          "映鹿维生素": 405.74
         }
       },
       "2026-12-02": {
-        "t": 13601.42,
+        "t": 14821.96,
         "p": {
           "映鹿业绩汇总": 1540.79,
           "桂姨烘焙猫粮": 4424.72,
@@ -32398,7 +32371,8 @@
           "益生熊漱口水": 206.94,
           "益生熊猫粮": 246.3,
           "益生熊维生素": 1039.27,
-          "益生熊试吃": 45.35
+          "益生熊试吃": 45.35,
+          "映鹿维生素": 1220.54
         }
       },
       "2026-06-10": {
@@ -32942,7 +32916,7 @@
         }
       },
       "2026-12-03": {
-        "t": 12765.39,
+        "t": 12921.06,
         "p": {
           "映鹿业绩汇总": 155.67,
           "桂姨烘焙猫粮": 4374.36,
@@ -32953,7 +32927,8 @@
           "桂姨膨化猫粮试吃": 406.7,
           "益生熊漱口水": 68.94,
           "益生熊猫粮": 299.2,
-          "益生熊维生素": 1141.98
+          "益生熊维生素": 1141.98,
+          "映鹿维生素": 155.67
         }
       },
       "2026-06-15": {
@@ -33336,7 +33311,7 @@
         }
       },
       "2026-12-04": {
-        "t": 10674.18,
+        "t": 11758.89,
         "p": {
           "映鹿业绩汇总": 1593.37,
           "桂姨化毛片": 137.1,
@@ -33350,7 +33325,8 @@
           "益生熊漱口水": 409.69,
           "益生熊猫粮": 302.32,
           "益生熊维生素": 866.11,
-          "益生熊试吃": 1.66
+          "益生熊试吃": 1.66,
+          "映鹿维生素": 1084.71
         }
       },
       "2026-11-30": {
@@ -79005,13 +78981,6 @@
     "晗盛六部": {
       "persons": [
         {
-          "name": "张梦歌",
-          "nick": "鹿柚",
-          "stage": "正式员工",
-          "hire_date": "",
-          "status": "在职"
-        },
-        {
           "name": "张楠",
           "nick": "鹿盈",
           "stage": "正式员工",
@@ -79038,19 +79007,12 @@
           "stage": "试用期",
           "hire_date": "",
           "status": "在职"
-        },
-        {
-          "name": "董戈",
-          "nick": "鹿知",
-          "stage": "试用期",
-          "hire_date": "",
-          "status": "在职"
         }
       ],
       "counts": {
         "试岗": 0,
-        "试用期": 2,
-        "正式员工": 4,
+        "试用期": 1,
+        "正式员工": 3,
         "其他": 0
       }
     },
@@ -79164,12 +79126,26 @@
           "stage": "试岗",
           "hire_date": "",
           "status": "在职"
+        },
+        {
+          "name": "张梦歌",
+          "nick": "鹿柚",
+          "stage": "正式员工",
+          "hire_date": "",
+          "status": "在职"
+        },
+        {
+          "name": "董戈",
+          "nick": "鹿知",
+          "stage": "试用期",
+          "hire_date": "",
+          "status": "在职"
         }
       ],
       "counts": {
         "试岗": 3,
-        "试用期": 6,
-        "正式员工": 4,
+        "试用期": 7,
+        "正式员工": 5,
         "其他": 0
       }
     },
@@ -106898,7 +106874,7 @@
           }
         },
         "2026-12-04": {
-          "net": 110570.78,
+          "net": 93570.78,
           "p": {
             "YRKL人体工学椅": 17228.92,
             "YRKL儿童学习椅": 2684.0,
@@ -106933,8 +106909,7 @@
             "蓝理青提味气泡酒": 139.04,
             "音次元吉他": 1783.76,
             "音次元小提琴": 1428.02,
-            "音次元电子琴": 13410.4,
-            "音次元电钢琴": 8500.0
+            "音次元电子琴": 4910.4
           }
         },
         "2026-12-05": {
@@ -107190,7 +107165,7 @@
         "2026-12-01": 68171.03,
         "2026-12-02": 74406.08,
         "2026-12-03": 70095.34,
-        "2026-12-04": 74311.73,
+        "2026-12-04": 65811.73,
         "2026-12-05": 0.0
       },
       "months": {
@@ -107235,8 +107210,8 @@
           "days": 30
         },
         "2026-12": {
-          "net": 469308.87,
-          "gross": 286984.18,
+          "net": 452308.87,
+          "gross": 278484.18,
           "days": 5
         }
       },
@@ -112963,7 +112938,7 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-05 12:32:05",
+    "time": "2026-12-05 15:44:19",
     "total": 40,
     "ok": 40,
     "bad": [],
@@ -112989,7 +112964,7 @@
     "full_pull": {
       "ok": true,
       "last_at": "2026-12-05 12:33:55",
-      "age_h": 1.8,
+      "age_h": 3.2,
       "today_count": 3,
       "daily": {
         "2026-11-28": 2,
@@ -113003,7 +112978,7 @@
       "runs": 127,
       "fail_streak": 0,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-05 12:33:55（1.8 小时前）· 今日已完成 3 轮"
+      "note": "最近一次全量 2026-12-05 12:33:55（3.2 小时前）· 今日已完成 3 轮"
     }
   },
   "dingtalk_org": {
@@ -153138,7 +153113,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」（陈总列=宠元气友组）",
-      "generated_at": "2026-12-05 14:19:44",
+      "generated_at": "2026-12-05 15:44:43",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -155998,7 +155973,7 @@
     "note": "八部无人效表数据、元启不并入合计，人效合计仅含 5 个部门"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-05 14:20:24",
+    "generated_at": "2026-12-05 15:44:56",
     "months": [
       "2026-02",
       "2026-03",
@@ -156867,7 +156842,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-05 12:32:44",
+      "generated_at": "2026-12-05 15:44:43",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -157535,7 +157510,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-05 12:32:57"
+      "generated_at": "2026-12-05 15:44:57"
     },
     "by_dept": {
       "一部": {
@@ -157797,7 +157772,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-05 12:32:57"
+      "generated_at": "2026-12-05 15:44:57"
     },
     "monthly": [
       {
@@ -161243,5 +161218,20 @@
       "R4：3 名非转正人员在《X部积分表》里**从未有过**爆文登记记录，因花名册入职日期为空、无法区分「11 月刚入职」与「长期不产出」，本版只列出名单供人工核对，不计入「≥7 天无新增」的判定",
       "R5：逐人产出 = 该产品当月净业绩 × 11 月业绩积分占比，再按部门「可划分覆盖率」归一后与部门人均比；当月无任何积分记录的人无法折算，不判定（那类人由 R4 覆盖）"
     ]
-  }
+  },
+  "_group_move_ym": "2026-12",
+  "_group_move_acts": [
+    {
+      "from": "六部",
+      "to": "七部",
+      "label": "映鹿维生素组（并入七部）",
+      "base": 70000.0,
+      "stretch": 90000.0,
+      "persons": [
+        "张梦歌",
+        "董戈"
+      ],
+      "moved_daily": 2866.66
+    }
+  ]
 }
