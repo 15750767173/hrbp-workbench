@@ -54,16 +54,19 @@
           {
             "name": "郭孝亮",
             "hire_date": "",
+            "onboard_date": "2026-11-23",
             "status": "在职"
           },
           {
             "name": "许俊俊",
             "hire_date": "",
+            "onboard_date": "2026-11-25",
             "status": "在职"
           },
           {
             "name": "丁佳旭",
             "hire_date": "",
+            "onboard_date": "2026-12-02",
             "status": "在职"
           }
         ],
@@ -149,16 +152,19 @@
           {
             "name": "赵涵瑞",
             "hire_date": "",
+            "onboard_date": "2026-12-02",
             "status": "在职"
           },
           {
             "name": "牛佳慧",
             "hire_date": "",
+            "onboard_date": "2026-12-03",
             "status": "在职"
           },
           {
             "name": "王奥冉",
             "hire_date": "",
+            "onboard_date": "2026-12-04",
             "status": "在职"
           }
         ],
@@ -189,6 +195,7 @@
           {
             "name": "吴玉绅",
             "hire_date": "",
+            "onboard_date": "2026-12-03",
             "status": "在职"
           }
         ],
@@ -238,7 +245,7 @@
       }
     ],
     "data_through_day": 6,
-    "generated_at": "2026-12-07 11:44",
+    "generated_at": "2026-12-07 12:19",
     "expect_day": 6,
     "dept_last_day": {
       "一部": 6,
@@ -78673,14 +78680,16 @@
           "name": "马欢",
           "nick": "众耀",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2023-08-23",
+          "onboard_date": "2023-08-15",
           "status": "在职"
         },
         {
           "name": "陈华锋",
           "nick": "无极",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2018-05-09",
+          "onboard_date": "2018-05-02",
           "status": "在职"
         }
       ],
@@ -78697,7 +78706,8 @@
           "name": "王乐乐",
           "nick": "众好",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2023-12-26",
+          "onboard_date": "2023-12-19",
           "status": "在职"
         }
       ],
@@ -78714,128 +78724,145 @@
           "name": "王雪娅",
           "nick": "爆乐",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-06-07",
+          "onboard_date": "2024-05-31",
           "status": "在职"
         },
         {
           "name": "马赛赛",
           "nick": "爆喜",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-03-04",
+          "onboard_date": "2024-02-26",
           "status": "在职"
         },
         {
           "name": "魏谣鑫",
           "nick": "爆单",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-05-17",
+          "onboard_date": "2024-05-10",
           "status": "在职"
         },
         {
           "name": "吴璐阳",
           "nick": "爆芙",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-12-08",
+          "onboard_date": "2025-12-01",
           "status": "在职"
         },
         {
           "name": "蔺姣",
           "nick": "爆铲",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-17",
+          "onboard_date": "2026-03-09",
           "status": "在职"
         },
         {
           "name": "杨兰兰",
           "nick": "爆竹",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-04-07",
+          "onboard_date": "2025-03-31",
           "status": "在职"
         },
         {
           "name": "沈雪妮",
           "nick": "爆恩",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-10-20",
+          "onboard_date": "2025-10-13",
           "status": "在职"
         },
         {
           "name": "贾怡凡",
           "nick": "爆顺",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-12-27",
+          "onboard_date": "2025-12-20",
           "status": "在职"
         },
         {
           "name": "朱叶杰",
           "nick": "爆果",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-04-28",
+          "onboard_date": "2026-04-22",
           "status": "在职"
         },
         {
           "name": "汪燕姿",
           "nick": "爆玥",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-21",
+          "onboard_date": "2026-05-14",
           "status": "在职"
         },
         {
           "name": "张吉祥",
           "nick": "爆宝",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-04",
+          "onboard_date": "2026-05-29",
           "status": "在职"
         },
         {
           "name": "王硕硕",
           "nick": "爆炸",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-23",
+          "onboard_date": "2026-07-15",
           "status": "在职"
         },
         {
           "name": "张甜静",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-27",
+          "onboard_date": "2026-07-20",
           "status": "在职"
         },
         {
           "name": "赖佳",
           "nick": "爆火",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-13",
+          "onboard_date": "2026-08-06",
           "status": "在职"
         },
         {
           "name": "王馨毅",
           "nick": "虎乐",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-12",
+          "onboard_date": "2026-09-07",
           "status": "在职"
         },
         {
           "name": "闫诗佳",
           "nick": "爆盈",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-19",
+          "onboard_date": "2026-10-12",
           "status": "在职"
         },
         {
           "name": "焦斗",
           "nick": "爆燃",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-04",
+          "onboard_date": "2026-10-26",
           "status": "在职"
         },
         {
           "name": "李泽",
           "nick": "珍蚌",
           "stage": "试用期",
-          "hire_date": "",
-          "status": "在职",
+          "hire_date": "2026-11-12",
           "onboard_date": "2026-11-05",
+          "status": "在职",
           "prev": [
             {
               "dept": "一部",
@@ -78849,7 +78876,8 @@
           "name": "张千姿",
           "nick": "爆米兜",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-13",
+          "onboard_date": "2026-11-06",
           "status": "在职"
         }
       ],
@@ -78866,77 +78894,88 @@
           "name": "高营",
           "nick": "虎旺",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-07-29",
+          "onboard_date": "2024-07-22",
           "status": "在职"
         },
         {
           "name": "庄盼盼",
           "nick": "虎宝",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-05-13",
+          "onboard_date": "2024-05-06",
           "status": "在职"
         },
         {
           "name": "冯蔺城",
           "nick": "虎鲸",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-11-16",
+          "onboard_date": "2024-11-09",
           "status": "在职"
         },
         {
           "name": "马怡琪",
           "nick": "虎饱",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-01-07",
+          "onboard_date": "2025-12-29",
           "status": "在职"
         },
         {
           "name": "许晓宁",
           "nick": "虎瑶",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-12-01",
+          "onboard_date": "2025-11-24",
           "status": "在职"
         },
         {
           "name": "胡宵雪",
           "nick": "虎笑",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2023-08-01",
+          "onboard_date": "2023-07-25",
           "status": "在职"
         },
         {
           "name": "张颖柯",
           "nick": "虎萤",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-01-20",
+          "onboard_date": "2025-01-13",
           "status": "在职"
         },
         {
           "name": "甘佳欣",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-25",
+          "onboard_date": "2026-05-18",
           "status": "在职"
         },
         {
           "name": "王常红",
           "nick": "虎荞",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-09-04",
+          "onboard_date": "2026-08-28",
           "status": "在职"
         },
         {
           "name": "黄鹏倩",
           "nick": "倩倩",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-20",
+          "onboard_date": "2026-11-12",
           "status": "在职"
         },
         {
           "name": "翁欣茹",
           "nick": "虎牙",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-23",
+          "onboard_date": "2026-11-16",
           "status": "在职"
         },
         {
@@ -78944,6 +78983,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-11-23",
           "status": "在职"
         },
         {
@@ -78951,15 +78991,16 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-11-25",
           "status": "在职"
         },
         {
           "name": "邵静芳",
           "nick": "大芳",
           "stage": "试用期",
-          "hire_date": "",
-          "status": "在职",
+          "hire_date": "2026-12-03",
           "onboard_date": "2026-11-25",
+          "status": "在职",
           "prev": [
             {
               "dept": "二部",
@@ -78974,13 +79015,15 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-02",
           "status": "在职"
         },
         {
           "name": "张楠楠",
           "nick": "珍希",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-23",
+          "onboard_date": "2025-06-16",
           "status": "在职",
           "merged_from": "慧晟三部"
         },
@@ -78988,7 +79031,8 @@
           "name": "陈文广",
           "nick": "珍白",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-12-12",
+          "onboard_date": "2025-12-05",
           "status": "在职",
           "merged_from": "慧晟三部"
         },
@@ -78996,7 +79040,8 @@
           "name": "翟文裕",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-14",
+          "onboard_date": "2026-07-08",
           "status": "在职",
           "merged_from": "慧晟三部"
         },
@@ -79004,7 +79049,8 @@
           "name": "田荣娴",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-30",
+          "onboard_date": "2026-10-22",
           "status": "在职",
           "merged_from": "慧晟三部"
         }
@@ -79022,28 +79068,32 @@
           "name": "吴俊豪",
           "nick": "虎哈",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-01-16",
+          "onboard_date": "2026-01-09",
           "status": "在职"
         },
         {
           "name": "吴若寒",
           "nick": "虎柠",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-04-14",
+          "onboard_date": "2026-04-07",
           "status": "在职"
         },
         {
           "name": "赵梦瑶",
           "nick": "鹿珧",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-07-17",
+          "onboard_date": "2024-07-10",
           "status": "在职"
         },
         {
           "name": "李晓乐",
           "nick": "鹿熹",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-07-19",
+          "onboard_date": "2024-07-12",
           "status": "在职"
         }
       ],
@@ -79060,7 +79110,8 @@
           "name": "李岩",
           "nick": "凯撒",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-03-17",
+          "onboard_date": "2026-03-10",
           "status": "在职"
         }
       ],
@@ -79084,28 +79135,32 @@
           "name": "张楠楠",
           "nick": "珍希",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-23",
+          "onboard_date": "2025-06-16",
           "status": "在职"
         },
         {
           "name": "陈文广",
           "nick": "珍白",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-12-12",
+          "onboard_date": "2025-12-05",
           "status": "在职"
         },
         {
           "name": "翟文裕",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-14",
+          "onboard_date": "2026-07-08",
           "status": "在职"
         },
         {
           "name": "田荣娴",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-30",
+          "onboard_date": "2026-10-22",
           "status": "在职"
         }
       ],
@@ -79125,42 +79180,48 @@
           "name": "付一鸣",
           "nick": "乐幸",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-04-26",
+          "onboard_date": "2024-04-19",
           "status": "在职"
         },
         {
           "name": "韩艳艳",
           "nick": "乐多",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-05-01",
+          "onboard_date": "2025-04-24",
           "status": "在职"
         },
         {
           "name": "李寰珠",
           "nick": "乐咪",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-05-22",
+          "onboard_date": "2025-05-15",
           "status": "在职"
         },
         {
           "name": "李一童",
           "nick": "乐天",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-04-30",
+          "onboard_date": "2025-04-23",
           "status": "在职"
         },
         {
           "name": "路正阳",
           "nick": "安逸",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-23",
+          "onboard_date": "2025-06-16",
           "status": "在职"
         },
         {
           "name": "田佳柠",
           "nick": "荷亦",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-17",
+          "onboard_date": "2026-11-06",
           "status": "在职"
         }
       ],
@@ -79177,98 +79238,112 @@
           "name": "李秀琦",
           "nick": "鹿万",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-04-16",
+          "onboard_date": "2024-04-09",
           "status": "在职"
         },
         {
           "name": "王鑫",
           "nick": "鹿野",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-24",
+          "onboard_date": "2026-03-16",
           "status": "在职"
         },
         {
           "name": "刘孜",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-23",
+          "onboard_date": "2026-07-16",
           "status": "在职"
         },
         {
           "name": "唐嘉航",
           "nick": "行舟",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-13",
+          "onboard_date": "2026-08-05",
           "status": "在职"
         },
         {
           "name": "张美亚",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-08-17",
+          "onboard_date": "2026-08-10",
           "status": "在职"
         },
         {
           "name": "李莎莎",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-09-16",
+          "onboard_date": "2026-09-07",
           "status": "在职"
         },
         {
           "name": "陈甜",
           "nick": "众沅",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-16",
+          "onboard_date": "2026-09-09",
           "status": "在职"
         },
         {
           "name": "祁俊恒",
           "nick": "清风",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-28",
+          "onboard_date": "2026-09-18",
           "status": "在职"
         },
         {
           "name": "尚嘉敏",
           "nick": "小花",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-22",
+          "onboard_date": "2026-10-16",
           "status": "在职"
         },
         {
           "name": "常学林",
           "nick": "林零",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-27",
+          "onboard_date": "2026-10-19",
           "status": "在职"
         },
         {
           "name": "王舒慧",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-29",
+          "onboard_date": "2026-10-22",
           "status": "在职"
         },
         {
           "name": "李佳怡",
           "nick": "嘉嘉",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-06",
+          "onboard_date": "2026-10-29",
           "status": "在职"
         },
         {
           "name": "刘帅孟",
           "nick": "众梦",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-11",
+          "onboard_date": "2026-11-02",
           "status": "在职"
         },
         {
           "name": "王炎坤",
           "nick": "火火",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-18",
+          "onboard_date": "2026-11-09",
           "status": "在职"
         },
         {
@@ -79276,6 +79351,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-11-27",
           "status": "在职"
         },
         {
@@ -79283,6 +79359,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-11-30",
           "status": "在职"
         },
         {
@@ -79290,6 +79367,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-11-30",
           "status": "在职"
         },
         {
@@ -79297,6 +79375,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-11-30",
           "status": "在职"
         },
         {
@@ -79304,6 +79383,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-11-30",
           "status": "在职"
         }
       ],
@@ -79320,28 +79400,32 @@
           "name": "张楠",
           "nick": "鹿盈",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-05-20",
+          "onboard_date": "2024-05-13",
           "status": "在职"
         },
         {
           "name": "于鹏展",
           "nick": "鹿珩",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-03-27",
+          "onboard_date": "2025-03-20",
           "status": "在职"
         },
         {
           "name": "庾云龙",
           "nick": "鹿昇",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-08-25",
+          "onboard_date": "2025-08-18",
           "status": "在职"
         },
         {
           "name": "陈书慧",
           "nick": "鹿苹",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-06-12",
+          "onboard_date": "2026-06-05",
           "status": "在职"
         }
       ],
@@ -79358,58 +79442,65 @@
           "name": "韩晴",
           "nick": "桂鑫",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-07-24",
+          "onboard_date": "2025-07-17",
           "status": "在职"
         },
         {
           "name": "李春利",
           "nick": "桂焱",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-30",
+          "onboard_date": "2025-06-23",
           "status": "在职"
         },
         {
           "name": "段云洁",
           "nick": "桂森",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-10-20",
+          "onboard_date": "2025-10-13",
           "status": "在职"
         },
         {
           "name": "李依晨",
           "nick": "桂族",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-05",
+          "onboard_date": "2026-07-30",
           "status": "在职"
         },
         {
           "name": "闫柳洋",
           "nick": "桂川",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-08-13",
+          "onboard_date": "2026-08-05",
           "status": "在职"
         },
         {
           "name": "周慧慧",
           "nick": "鹿慧",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-08-13",
+          "onboard_date": "2026-08-05",
           "status": "在职"
         },
         {
           "name": "王岩岩",
           "nick": "桂星",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-07",
+          "onboard_date": "2026-10-28",
           "status": "在职"
         },
         {
           "name": "韦向前",
           "nick": "桂花",
           "stage": "试用期",
-          "hire_date": "",
-          "status": "在职",
+          "hire_date": "2026-11-12",
           "onboard_date": "2026-11-05",
+          "status": "在职",
           "prev": [
             {
               "dept": "七部",
@@ -79423,9 +79514,9 @@
           "name": "王典典",
           "nick": "桂淼",
           "stage": "试用期",
-          "hire_date": "",
-          "status": "在职",
+          "hire_date": "2026-11-17",
           "onboard_date": "2026-11-09",
+          "status": "在职",
           "prev": [
             {
               "dept": "七部",
@@ -79439,7 +79530,8 @@
           "name": "王羽茜",
           "nick": "桂晚",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-26",
+          "onboard_date": "2026-11-19",
           "status": "在职"
         },
         {
@@ -79447,6 +79539,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-02",
           "status": "在职"
         },
         {
@@ -79454,6 +79547,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-03",
           "status": "在职"
         },
         {
@@ -79461,20 +79555,23 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-04",
           "status": "在职"
         },
         {
           "name": "张梦歌",
           "nick": "鹿柚",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-02-20",
+          "onboard_date": "2025-02-13",
           "status": "在职"
         },
         {
           "name": "董戈",
           "nick": "鹿知",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-13",
+          "onboard_date": "2026-10-06",
           "status": "在职"
         }
       ],
@@ -79491,21 +79588,24 @@
           "name": "葛华阳",
           "nick": "卡西",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2023-09-22",
+          "onboard_date": "2023-09-15",
           "status": "在职"
         },
         {
           "name": "郭晓帅",
           "nick": "沐晓",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-14",
+          "onboard_date": "2026-08-05",
           "status": "在职"
         },
         {
           "name": "刘笑笑",
           "nick": "江苏",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-16",
+          "onboard_date": "2026-09-09",
           "status": "在职"
         }
       ],
@@ -79522,49 +79622,56 @@
           "name": "卢若菲",
           "nick": "江砚",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-04-21",
+          "onboard_date": "2026-04-10",
           "status": "在职"
         },
         {
           "name": "陈燕芳",
           "nick": "江莱",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-04-28",
+          "onboard_date": "2026-04-22",
           "status": "在职"
         },
         {
           "name": "马琰",
           "nick": "江言",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-23",
+          "onboard_date": "2026-06-15",
           "status": "在职"
         },
         {
           "name": "张晟煊",
           "nick": "江北",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-14",
+          "onboard_date": "2026-08-04",
           "status": "在职"
         },
         {
           "name": "李想02",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-30",
+          "onboard_date": "2026-09-15",
           "status": "在职"
         },
         {
           "name": "王琳惠",
           "nick": "江南",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-12",
+          "onboard_date": "2026-09-28",
           "status": "在职"
         },
         {
           "name": "徐慧珍",
           "nick": "江绾",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-06",
+          "onboard_date": "2026-10-30",
           "status": "在职"
         }
       ],
@@ -79581,175 +79688,200 @@
           "name": "胡家硕",
           "nick": "众岳",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-04-16",
+          "onboard_date": "2025-04-09",
           "status": "在职"
         },
         {
           "name": "严美淇",
           "nick": "桑榆",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-03-10",
+          "onboard_date": "2025-03-03",
           "status": "在职"
         },
         {
           "name": "杨蓓蕾",
           "nick": "木易",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-04-22",
+          "onboard_date": "2025-04-15",
           "status": "在职"
         },
         {
           "name": "王佑",
           "nick": "柚子",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-05-12",
+          "onboard_date": "2025-05-05",
           "status": "在职"
         },
         {
           "name": "盛琦雅",
           "nick": "木椿",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-12-26",
+          "onboard_date": "2025-12-19",
           "status": "在职"
         },
         {
           "name": "许志远",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-22",
+          "onboard_date": "2026-05-15",
           "status": "在职"
         },
         {
           "name": "李治平",
           "nick": "木柠",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-05",
+          "onboard_date": "2026-06-01",
           "status": "在职"
         },
         {
           "name": "柴鑫雅",
           "nick": "木糖",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-15",
+          "onboard_date": "2026-06-08",
           "status": "在职"
         },
         {
           "name": "霍怡彤",
           "nick": "桐桐",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-03",
+          "onboard_date": "2026-06-26",
           "status": "在职"
         },
         {
           "name": "李盼盼",
           "nick": "杉杉",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-15",
+          "onboard_date": "2026-07-08",
           "status": "在职"
         },
         {
           "name": "原桠栋",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-07-30",
+          "onboard_date": "2026-07-24",
           "status": "在职"
         },
         {
           "name": "刘晓颖",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-06",
+          "onboard_date": "2026-07-30",
           "status": "在职"
         },
         {
           "name": "赵丹丹",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-28",
+          "onboard_date": "2026-08-20",
           "status": "在职"
         },
         {
           "name": "梁梦瑶",
           "nick": "木玥",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-09-03",
+          "onboard_date": "2026-08-27",
           "status": "在职"
         },
         {
           "name": "罗思会",
           "nick": "木辰",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-08",
+          "onboard_date": "2026-09-01",
           "status": "在职"
         },
         {
           "name": "张博涵",
           "nick": "桑葚",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-17",
+          "onboard_date": "2026-09-11",
           "status": "在职"
         },
         {
           "name": "魏子涵",
           "nick": "木荷",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-08",
+          "onboard_date": "2026-09-18",
           "status": "在职"
         },
         {
           "name": "高秋慧",
           "nick": "木栀",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-16",
+          "onboard_date": "2026-10-09",
           "status": "在职"
         },
         {
           "name": "张珂",
           "nick": "木悦",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-23",
+          "onboard_date": "2026-10-14",
           "status": "在职"
         },
         {
           "name": "李彦鹏",
           "nick": "木彦",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-21",
+          "onboard_date": "2026-10-19",
           "status": "在职"
         },
         {
           "name": "晋素敏",
           "nick": "木然",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-29",
+          "onboard_date": "2026-10-22",
           "status": "在职"
         },
         {
           "name": "康豫盈",
           "nick": "栀栀",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-30",
+          "onboard_date": "2026-10-23",
           "status": "在职"
         },
         {
           "name": "王潇萱",
           "nick": "木鑫",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-31",
+          "onboard_date": "2026-10-26",
           "status": "在职"
         },
         {
           "name": "朱思雨",
           "nick": "大鱼",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-09",
+          "onboard_date": "2026-10-28",
           "status": "在职"
         },
         {
           "name": "周欣琪",
           "nick": "豆豆",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-18",
+          "onboard_date": "2026-11-11",
           "status": "在职"
         },
         {
@@ -79757,6 +79889,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-03",
           "status": "在职"
         }
       ],
@@ -79773,63 +79906,72 @@
           "name": "郭家杞",
           "nick": "锦安",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-09-29",
+          "onboard_date": "2025-09-22",
           "status": "在职"
         },
         {
           "name": "郭宵宵",
           "nick": "锦和",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-07-04",
+          "onboard_date": "2024-06-27",
           "status": "在职"
         },
         {
           "name": "赵梦瑶01",
           "nick": "锦汐",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-12-24",
+          "onboard_date": "2025-12-17",
           "status": "在职"
         },
         {
           "name": "李雪",
           "nick": "锦莳",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-04-28",
+          "onboard_date": "2026-04-21",
           "status": "在职"
         },
         {
           "name": "黄杰",
           "nick": "锦禾",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-15",
+          "onboard_date": "2026-06-08",
           "status": "在职"
         },
         {
           "name": "姚晓蓉",
           "nick": "锦棠",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-17",
+          "onboard_date": "2026-10-06",
           "status": "在职"
         },
         {
           "name": "童佩佩",
           "nick": "锦里",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-22",
+          "onboard_date": "2026-10-14",
           "status": "在职"
         },
         {
           "name": "魏雪彦",
           "nick": "锦初",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-06",
+          "onboard_date": "2026-10-30",
           "status": "在职"
         },
         {
           "name": "顾萧丹",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-28",
+          "onboard_date": "2026-11-20",
           "status": "在职"
         }
       ],
@@ -79846,28 +79988,32 @@
           "name": "吴自齐",
           "nick": "众可",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2023-11-20",
+          "onboard_date": "2023-11-13",
           "status": "在职"
         },
         {
           "name": "李辉",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-07-23",
+          "onboard_date": "2026-07-15",
           "status": "在职"
         },
         {
           "name": "赵梦浩",
           "nick": "安晨",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-08-17",
+          "onboard_date": "2026-08-07",
           "status": "在职"
         },
         {
           "name": "张风丹",
           "nick": "众淼",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-08-28",
+          "onboard_date": "2026-08-19",
           "status": "在职"
         }
       ],
@@ -79884,49 +80030,56 @@
           "name": "张艺牧",
           "nick": "众楹",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2023-07-03",
+          "onboard_date": "2023-06-26",
           "status": "在职"
         },
         {
           "name": "张柳",
           "nick": "众禾",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-08-07",
+          "onboard_date": "2025-07-31",
           "status": "在职"
         },
         {
           "name": "孟璐遥",
           "nick": "桂璐",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-23",
+          "onboard_date": "2026-03-16",
           "status": "在职"
         },
         {
           "name": "录康哲",
           "nick": "众启",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-02",
+          "onboard_date": "2026-02-24",
           "status": "在职"
         },
         {
           "name": "宋洋洋",
           "nick": "爆米",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-25",
+          "onboard_date": "2026-05-18",
           "status": "在职"
         },
         {
           "name": "王建飞",
           "nick": "众衡",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-16",
+          "onboard_date": "2026-07-16",
           "status": "在职"
         },
         {
           "name": "王晴晴",
           "nick": "玖玖",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-01",
+          "onboard_date": "2026-11-01",
           "status": "在职"
         }
       ],
@@ -79943,21 +80096,24 @@
           "name": "胡帅",
           "nick": "众力",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-06-08",
+          "onboard_date": "2024-06-01",
           "status": "在职"
         },
         {
           "name": "时露",
           "nick": "珍惜",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-03",
+          "onboard_date": "2026-06-26",
           "status": "在职"
         },
         {
           "name": "刘韬",
           "nick": "望川",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-18",
+          "onboard_date": "2026-11-04",
           "status": "在职"
         }
       ],
@@ -79974,84 +80130,96 @@
           "name": "钱林阳",
           "nick": "众槿",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-07-15",
+          "onboard_date": "2025-07-08",
           "status": "在职"
         },
         {
           "name": "赵帅阳",
           "nick": "众奕",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-05-20",
+          "onboard_date": "2024-05-13",
           "status": "在职"
         },
         {
           "name": "崔瀚",
           "nick": "众川",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-12-16",
+          "onboard_date": "2025-12-09",
           "status": "在职"
         },
         {
           "name": "王雪琪",
           "nick": "众橙",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-04-22",
+          "onboard_date": "2025-04-15",
           "status": "在职"
         },
         {
           "name": "赵雪晴",
           "nick": "众夏",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-19",
+          "onboard_date": "2025-06-12",
           "status": "在职"
         },
         {
           "name": "吴方轩",
           "nick": "众星",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-25",
+          "onboard_date": "2025-06-18",
           "status": "在职"
         },
         {
           "name": "刘志远",
           "nick": "弥彦",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-09",
+          "onboard_date": "2025-06-05",
           "status": "在职"
         },
         {
           "name": "韩杨玫",
           "nick": "止水",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-09",
+          "onboard_date": "2025-06-04",
           "status": "在职"
         },
         {
           "name": "王赛赛",
           "nick": "众柠",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-17",
+          "onboard_date": "2026-06-10",
           "status": "在职"
         },
         {
           "name": "李正阳",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-14",
+          "onboard_date": "2026-07-03",
           "status": "在职"
         },
         {
           "name": "段丽委",
           "nick": "众蕊",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-22",
+          "onboard_date": "2026-10-16",
           "status": "在职"
         },
         {
           "name": "刁晗",
           "nick": "众飞",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-18",
+          "onboard_date": "2026-11-09",
           "status": "在职"
         }
       ],
@@ -80068,112 +80236,128 @@
           "name": "柴冠华",
           "nick": "花花",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-04-22",
+          "onboard_date": "2026-04-13",
           "status": "在职"
         },
         {
           "name": "许桂林",
           "nick": "琳琳",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-25",
+          "onboard_date": "2026-03-17",
           "status": "在职"
         },
         {
           "name": "杨倩倩",
           "nick": "慕杨",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-25",
+          "onboard_date": "2026-03-18",
           "status": "在职"
         },
         {
           "name": "赵蝶",
           "nick": "蝴蝶",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-26",
+          "onboard_date": "2026-05-18",
           "status": "在职"
         },
         {
           "name": "赵妮娜",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-04",
+          "onboard_date": "2026-05-29",
           "status": "在职"
         },
         {
           "name": "王梦娜",
           "nick": "小夏",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-12",
+          "onboard_date": "2026-06-05",
           "status": "在职"
         },
         {
           "name": "耿欣欣",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-15",
+          "onboard_date": "2026-06-08",
           "status": "在职"
         },
         {
           "name": "张烁硕",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-19",
+          "onboard_date": "2026-07-20",
           "status": "在职"
         },
         {
           "name": "周淑怡",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-09-05",
+          "onboard_date": "2026-08-26",
           "status": "在职"
         },
         {
           "name": "姜梦霞",
           "nick": "左左",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-20",
+          "onboard_date": "2026-10-12",
           "status": "在职"
         },
         {
           "name": "于文华",
           "nick": "颗颗",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-27",
+          "onboard_date": "2026-10-22",
           "status": "在职"
         },
         {
           "name": "范书宇",
           "nick": "小岛",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-27",
+          "onboard_date": "2026-10-22",
           "status": "在职"
         },
         {
           "name": "霍梦茹",
           "nick": "霍霍",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-29",
+          "onboard_date": "2026-10-24",
           "status": "在职"
         },
         {
           "name": "董筱筱",
           "nick": "菠萝",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-07",
+          "onboard_date": "2026-10-31",
           "status": "在职"
         },
         {
           "name": "赵浩",
           "nick": "早一",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-09",
+          "onboard_date": "2026-11-02",
           "status": "在职"
         },
         {
           "name": "何奕凡",
           "nick": "毛毛",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-23",
+          "onboard_date": "2026-11-18",
           "status": "在职"
         },
         {
@@ -80181,6 +80365,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-11-30",
           "status": "在职"
         }
       ],
@@ -80197,21 +80382,24 @@
           "name": "何佳倚",
           "nick": "江禾",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2024-07-10",
+          "onboard_date": "2024-07-03",
           "status": "在职"
         },
         {
           "name": "李想",
           "nick": "江澄",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-17",
+          "onboard_date": "2025-06-10",
           "status": "在职"
         },
         {
           "name": "张志岩",
           "nick": "槽牙",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-23",
+          "onboard_date": "2026-11-16",
           "status": "在职"
         }
       ],
@@ -80228,35 +80416,40 @@
           "name": "李梦杰",
           "nick": "安意",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-07-17",
+          "onboard_date": "2025-07-10",
           "status": "在职"
         },
         {
           "name": "陈凤娇",
           "nick": "安宵",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-17",
+          "onboard_date": "2026-03-09",
           "status": "在职"
         },
         {
           "name": "邵伊豪",
           "nick": "安全",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-27",
+          "onboard_date": "2026-07-20",
           "status": "在职"
         },
         {
           "name": "朱文祥",
           "nick": "安好",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-21",
+          "onboard_date": "2026-11-16",
           "status": "在职"
         },
         {
           "name": "朱明天",
           "nick": "明天",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-27",
+          "onboard_date": "2026-11-20",
           "status": "在职"
         }
       ],
@@ -80273,49 +80466,56 @@
           "name": "刘安定",
           "nick": "众安",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-23",
+          "onboard_date": "2026-03-13",
           "status": "在职"
         },
         {
           "name": "熊东洋",
           "nick": "小黑",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-08-21",
+          "onboard_date": "2026-08-14",
           "status": "在职"
         },
         {
           "name": "李浩通",
           "nick": "小瞳",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-08-28",
+          "onboard_date": "2026-08-21",
           "status": "在职"
         },
         {
           "name": "盛广孝",
           "nick": "众众",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-01",
+          "onboard_date": "2026-08-24",
           "status": "在职"
         },
         {
           "name": "谢佳佳",
           "nick": "众荚",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-08",
+          "onboard_date": "2026-08-31",
           "status": "在职"
         },
         {
           "name": "宋慧妍",
           "nick": "众嫣",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-13",
+          "onboard_date": "2026-10-06",
           "status": "在职"
         },
         {
           "name": "王慧敏",
           "nick": "妮妮",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-07",
+          "onboard_date": "2026-10-31",
           "status": "在职"
         },
         {
@@ -80323,6 +80523,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-01",
           "status": "在职"
         },
         {
@@ -80330,6 +80531,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-02",
           "status": "在职"
         },
         {
@@ -80337,6 +80539,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-02",
           "status": "在职"
         },
         {
@@ -80344,6 +80547,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-02",
           "status": "在职"
         },
         {
@@ -80351,6 +80555,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-04",
           "status": "在职"
         }
       ],
@@ -80367,126 +80572,144 @@
           "name": "王雨馨",
           "nick": "索琳",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-02",
+          "onboard_date": "2025-05-26",
           "status": "在职"
         },
         {
           "name": "闫晨曦",
           "nick": "索闲",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-12",
+          "onboard_date": "2026-05-05",
           "status": "在职"
         },
         {
           "name": "刘倩",
           "nick": "索七",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-26",
+          "onboard_date": "2026-05-19",
           "status": "在职"
         },
         {
           "name": "王月清",
           "nick": "索禾",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-09",
+          "onboard_date": "2026-07-01",
           "status": "在职"
         },
         {
           "name": "张莹慧",
           "nick": "索索",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-28",
+          "onboard_date": "2026-07-20",
           "status": "在职"
         },
         {
           "name": "张馨仪",
           "nick": "索隆",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-15",
+          "onboard_date": "2026-08-03",
           "status": "在职"
         },
         {
           "name": "万靖怡",
           "nick": "索霏",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-03",
+          "onboard_date": "2026-08-26",
           "status": "在职"
         },
         {
           "name": "曹师箐",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-03",
+          "onboard_date": "2026-08-26",
           "status": "在职"
         },
         {
           "name": "冯文露",
           "nick": "露露",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-23",
+          "onboard_date": "2026-09-14",
           "status": "在职"
         },
         {
           "name": "曹雯",
           "nick": "雯雯",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-14",
+          "onboard_date": "2026-10-08",
           "status": "在职"
         },
         {
           "name": "王菲",
           "nick": "小江",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-24",
+          "onboard_date": "2026-10-19",
           "status": "在职"
         },
         {
           "name": "单雨欣",
           "nick": "扶蓝",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-30",
+          "onboard_date": "2026-10-23",
           "status": "在职"
         },
         {
           "name": "许雯慧",
           "nick": "小狸",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-09",
+          "onboard_date": "2026-11-02",
           "status": "在职"
         },
         {
           "name": "高梦欣",
           "nick": "小梦",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-19",
+          "onboard_date": "2026-11-09",
           "status": "在职"
         },
         {
           "name": "葛梦晴",
           "nick": "晴晴",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-02",
+          "onboard_date": "2026-11-23",
           "status": "在职"
         },
         {
           "name": "王品",
           "nick": "索品",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-03",
+          "onboard_date": "2026-11-25",
           "status": "在职"
         },
         {
           "name": "李嘉梦",
           "nick": "索夕",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-04",
+          "onboard_date": "2026-11-27",
           "status": "在职"
         },
         {
           "name": "王琪",
           "nick": "麻薯",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-03",
+          "onboard_date": "2026-11-27",
           "status": "在职"
         },
         {
@@ -80494,6 +80717,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-02",
           "status": "在职"
         }
       ],
@@ -80510,84 +80734,96 @@
           "name": "毛静萱",
           "nick": "索以",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-08-29",
+          "onboard_date": "2025-08-22",
           "status": "在职"
         },
         {
           "name": "祁亚南",
           "nick": "索安",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-07-22",
+          "onboard_date": "2025-07-15",
           "status": "在职"
         },
         {
           "name": "张文慧",
           "nick": "索晖",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-04-30",
+          "onboard_date": "2026-04-23",
           "status": "在职"
         },
         {
           "name": "张梦蝶",
           "nick": "索蝶",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-15",
+          "onboard_date": "2026-06-06",
           "status": "在职"
         },
         {
           "name": "杨梦洁",
           "nick": "索槿",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-20",
+          "onboard_date": "2026-07-10",
           "status": "在职"
         },
         {
           "name": "李恩熙",
           "nick": "索恩",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-13",
+          "onboard_date": "2026-10-06",
           "status": "在职"
         },
         {
           "name": "黄雯欣",
           "nick": "索杳",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-13",
+          "onboard_date": "2026-10-07",
           "status": "在职"
         },
         {
           "name": "尤芮芮",
           "nick": "星禾",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-04",
+          "onboard_date": "2026-10-26",
           "status": "在职"
         },
         {
           "name": "郑怡茹",
           "nick": "索哈",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-20",
+          "onboard_date": "2026-11-11",
           "status": "在职"
         },
         {
           "name": "宋梦研",
           "nick": "索一",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-20",
+          "onboard_date": "2026-11-13",
           "status": "在职"
         },
         {
           "name": "毛诗语",
           "nick": "索语",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-21",
+          "onboard_date": "2026-11-16",
           "status": "在职"
         },
         {
           "name": "张冉",
           "nick": "索知",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-27",
+          "onboard_date": "2026-11-19",
           "status": "在职"
         }
       ],
@@ -80604,119 +80840,136 @@
           "name": "崔彤",
           "nick": "索瑜",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-06-02",
+          "onboard_date": "2025-05-26",
           "status": "在职"
         },
         {
           "name": "马心茹",
           "nick": "索米",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-09-12",
+          "onboard_date": "2025-09-05",
           "status": "在职"
         },
         {
           "name": "翟佳琪",
           "nick": "索影",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-01-26",
+          "onboard_date": "2026-01-19",
           "status": "在职"
         },
         {
           "name": "刘彤",
           "nick": "索水",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-04-21",
+          "onboard_date": "2026-04-09",
           "status": "在职"
         },
         {
           "name": "李甜甜",
           "nick": "索风",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-04-28",
+          "onboard_date": "2026-04-21",
           "status": "在职"
         },
         {
           "name": "孔晓钰",
           "nick": "知渔",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-14",
+          "onboard_date": "2026-05-08",
           "status": "在职"
         },
         {
           "name": "陈妍朵",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-23",
+          "onboard_date": "2026-06-15",
           "status": "在职"
         },
         {
           "name": "陈书莹",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-06",
+          "onboard_date": "2026-06-29",
           "status": "在职"
         },
         {
           "name": "王苗苗",
           "nick": "索沐",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-26",
+          "onboard_date": "2026-08-19",
           "status": "在职"
         },
         {
           "name": "杨晨晨",
           "nick": "索寻",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-09-03",
+          "onboard_date": "2026-08-25",
           "status": "在职"
         },
         {
           "name": "张紫怡",
           "nick": "索伊",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-19",
+          "onboard_date": "2026-10-13",
           "status": "在职"
         },
         {
           "name": "王玥",
           "nick": "索纾",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-24",
+          "onboard_date": "2026-10-19",
           "status": "在职"
         },
         {
           "name": "田子纯",
           "nick": "索淇",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-21",
+          "onboard_date": "2026-11-16",
           "status": "在职"
         },
         {
           "name": "武璐婕",
           "nick": "米莱",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-25",
+          "onboard_date": "2026-11-16",
           "status": "在职"
         },
         {
           "name": "闫萌",
           "nick": "索汐",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-21",
+          "onboard_date": "2026-11-16",
           "status": "在职"
         },
         {
           "name": "付可",
           "nick": "小可",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-27",
+          "onboard_date": "2026-11-20",
           "status": "在职"
         },
         {
           "name": "董庆云",
           "nick": "索喔",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-04",
+          "onboard_date": "2026-11-26",
           "status": "在职"
         },
         {
@@ -80724,6 +80977,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-02",
           "status": "在职"
         },
         {
@@ -80731,6 +80985,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-04",
           "status": "在职"
         }
       ],
@@ -80747,70 +81002,80 @@
           "name": "李然",
           "nick": "索茉",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-09-22",
+          "onboard_date": "2025-09-15",
           "status": "在职"
         },
         {
           "name": "张义伟",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-30",
+          "onboard_date": "2026-09-18",
           "status": "在职"
         },
         {
           "name": "田香香",
           "nick": "宁宁",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-13",
+          "onboard_date": "2026-10-06",
           "status": "在职"
         },
         {
           "name": "常卉垚",
           "nick": "臻臻",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-21",
+          "onboard_date": "2026-10-14",
           "status": "在职"
         },
         {
           "name": "王权威",
           "nick": "王权",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-27",
+          "onboard_date": "2026-10-19",
           "status": "在职"
         },
         {
           "name": "董子航",
           "nick": "晨清",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-27",
+          "onboard_date": "2026-10-21",
           "status": "在职"
         },
         {
           "name": "任双双",
           "nick": "木由",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-10",
+          "onboard_date": "2026-11-02",
           "status": "在职"
         },
         {
           "name": "周柯帆",
           "nick": "沐凡",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-18",
+          "onboard_date": "2026-11-12",
           "status": "在职"
         },
         {
           "name": "毛鸿阳",
           "nick": "木言",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-03",
+          "onboard_date": "2026-11-26",
           "status": "在职"
         },
         {
           "name": "王文强",
           "nick": "久久",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-03",
+          "onboard_date": "2026-11-27",
           "status": "在职"
         },
         {
@@ -80818,6 +81083,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-01",
           "status": "在职"
         },
         {
@@ -80825,6 +81091,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-03",
           "status": "在职"
         },
         {
@@ -80832,6 +81099,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-04",
           "status": "在职"
         },
         {
@@ -80839,6 +81107,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-04",
           "status": "在职"
         },
         {
@@ -80846,6 +81115,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-04",
           "status": "在职"
         }
       ],
@@ -80862,35 +81132,40 @@
           "name": "李想01",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-09-15",
+          "onboard_date": "2025-09-08",
           "status": "在职"
         },
         {
           "name": "楚孟奇",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-05",
+          "onboard_date": "2026-03-02",
           "status": "在职"
         },
         {
           "name": "李耀斌",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-03-23",
+          "onboard_date": "2026-03-20",
           "status": "在职"
         },
         {
           "name": "李超奇",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-28",
+          "onboard_date": "2026-09-07",
           "status": "在职"
         },
         {
           "name": "张嘉玥",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-19",
+          "onboard_date": "2026-10-16",
           "status": "在职"
         }
       ],
@@ -80907,168 +81182,192 @@
           "name": "郭恩熙",
           "nick": "索芯",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-12",
+          "onboard_date": "2026-05-05",
           "status": "在职"
         },
         {
           "name": "王柯元",
           "nick": "索笙",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-30",
+          "onboard_date": "2026-05-25",
           "status": "在职"
         },
         {
           "name": "赵娜",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-01-08",
+          "onboard_date": "2026-01-01",
           "status": "在职"
         },
         {
           "name": "程大明",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-01-08",
+          "onboard_date": "2026-01-01",
           "status": "在职"
         },
         {
           "name": "翟可欣",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-18",
+          "onboard_date": "2026-06-12",
           "status": "在职"
         },
         {
           "name": "丁梦璐",
           "nick": "索清",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-06-29",
+          "onboard_date": "2026-06-23",
           "status": "在职"
         },
         {
           "name": "张梦佳",
           "nick": "索栀",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-01",
+          "onboard_date": "2026-06-24",
           "status": "在职"
         },
         {
           "name": "李梦珂",
           "nick": "索屿",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-23",
+          "onboard_date": "2026-07-13",
           "status": "在职"
         },
         {
           "name": "李忠绵",
           "nick": "索涨",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-23",
+          "onboard_date": "2026-07-15",
           "status": "在职"
         },
         {
           "name": "尚晓静",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-05",
+          "onboard_date": "2026-07-20",
           "status": "在职"
         },
         {
           "name": "李雨薇",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-27",
+          "onboard_date": "2026-07-20",
           "status": "在职"
         },
         {
           "name": "郑芷若",
           "nick": "索骨",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-28",
+          "onboard_date": "2026-07-21",
           "status": "在职"
         },
         {
           "name": "满慧",
           "nick": "索雨",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-03",
+          "onboard_date": "2026-07-27",
           "status": "在职"
         },
         {
           "name": "李梅",
           "nick": "索锁",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-03",
+          "onboard_date": "2026-07-27",
           "status": "在职"
         },
         {
           "name": "彭欣月",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-01",
+          "onboard_date": "2026-07-27",
           "status": "在职"
         },
         {
           "name": "陈录丽",
           "nick": "索哈",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-07",
+          "onboard_date": "2026-07-31",
           "status": "在职"
         },
         {
           "name": "杨仰佳",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-13",
+          "onboard_date": "2026-08-03",
           "status": "在职"
         },
         {
           "name": "王耀文",
           "nick": "索文",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-08-31",
+          "onboard_date": "2026-08-19",
           "status": "在职"
         },
         {
           "name": "郭香蕊",
           "nick": "索狄",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-11",
+          "onboard_date": "2026-09-04",
           "status": "在职"
         },
         {
           "name": "袁然然",
           "nick": "索尼",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-12",
+          "onboard_date": "2026-09-07",
           "status": "在职"
         },
         {
           "name": "杨晨佳",
           "nick": "索月",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-17",
+          "onboard_date": "2026-09-09",
           "status": "在职"
         },
         {
           "name": "由冰洁",
           "nick": "UU",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-22",
+          "onboard_date": "2026-10-09",
           "status": "在职"
         },
         {
           "name": "张云飞",
           "nick": "索凌",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-19",
+          "onboard_date": "2026-10-12",
           "status": "在职"
         },
         {
           "name": "赵荣尊",
           "nick": "索凡",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-20",
+          "onboard_date": "2026-10-13",
           "status": "在职"
         }
       ],
@@ -81085,21 +81384,24 @@
           "name": "梁静",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-12",
+          "onboard_date": "2026-05-05",
           "status": "在职"
         },
         {
           "name": "梁佳东",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-05-14",
+          "onboard_date": "2026-05-07",
           "status": "在职"
         },
         {
           "name": "卢鹏丞",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-09",
+          "onboard_date": "2026-06-24",
           "status": "在职"
         }
       ],
@@ -81116,56 +81418,64 @@
           "name": "袁文君",
           "nick": "珍渝",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-07-03",
+          "onboard_date": "2026-06-26",
           "status": "在职"
         },
         {
           "name": "宋阿芳",
           "nick": "珍茉",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-08-29",
+          "onboard_date": "2026-08-24",
           "status": "在职"
         },
         {
           "name": "陈鹏飞",
           "nick": "珍西",
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-09-08",
+          "onboard_date": "2026-08-31",
           "status": "在职"
         },
         {
           "name": "余永强",
           "nick": "祝鱼",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-11",
+          "onboard_date": "2026-10-28",
           "status": "在职"
         },
         {
           "name": "任思伟",
           "nick": "穗穗",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-11",
+          "onboard_date": "2026-11-02",
           "status": "在职"
         },
         {
           "name": "闫雅诺",
           "nick": "瑞蛇",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-19",
+          "onboard_date": "2026-11-06",
           "status": "在职"
         },
         {
           "name": "晋诚钰",
           "nick": "珍瑜",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-28",
+          "onboard_date": "2026-11-18",
           "status": "在职"
         },
         {
           "name": "尤松",
           "nick": "金源",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-03",
+          "onboard_date": "2026-11-26",
           "status": "在职"
         },
         {
@@ -81173,6 +81483,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-02",
           "status": "在职"
         }
       ],
@@ -81189,35 +81500,40 @@
           "name": "高鑫茹",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2026-07-20",
+          "onboard_date": "2026-07-10",
           "status": "在职"
         },
         {
           "name": "黄君兰",
           "nick": "小兰",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-08",
+          "onboard_date": "2026-08-31",
           "status": "在职"
         },
         {
           "name": "刘倩01",
           "nick": "小倩",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-22",
+          "onboard_date": "2026-09-14",
           "status": "在职"
         },
         {
           "name": "刘坤",
           "nick": "幸运",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-27",
+          "onboard_date": "2026-10-19",
           "status": "在职"
         },
         {
           "name": "王德晓",
           "nick": "彦祖",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-09",
+          "onboard_date": "2026-11-02",
           "status": "在职"
         }
       ],
@@ -81234,98 +81550,112 @@
           "name": "袁秋月",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "高博",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "孔昆明",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "赵志强01",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "苏建辉",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "张帅豪",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "邸文铎",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "魏留宾",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "杨菲菲",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "熊鹰",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "祝华祎",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "张圆圆",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "刘一晨",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         },
         {
           "name": "刘媛",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-04-01",
+          "onboard_date": "",
           "status": "在职"
         }
       ],
@@ -81342,21 +81672,24 @@
           "name": "尧太和",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-10-09",
+          "onboard_date": "2025-10-09",
           "status": "在职"
         },
         {
           "name": "李海英",
           "nick": null,
           "stage": "正式员工",
-          "hire_date": "",
+          "hire_date": "2025-10-09",
+          "onboard_date": "2025-10-09",
           "status": "在职"
         },
         {
           "name": "李雪灵",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-08",
+          "onboard_date": "2026-09-08",
           "status": "在职"
         }
       ],
@@ -81373,56 +81706,64 @@
           "name": "钱映烨",
           "nick": "虎乐",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-13",
+          "onboard_date": "2026-09-07",
           "status": "在职"
         },
         {
           "name": "樊金有",
           "nick": "启源",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-22",
+          "onboard_date": "2026-10-06",
           "status": "在职"
         },
         {
           "name": "孔瑞明",
           "nick": "墨鱼",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-17",
+          "onboard_date": "2026-10-17",
           "status": "在职"
         },
         {
           "name": "李亦君",
           "nick": "一一",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-06",
+          "onboard_date": "2026-10-28",
           "status": "在职"
         },
         {
           "name": "王帅",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-28",
+          "onboard_date": "2026-10-28",
           "status": "在职"
         },
         {
           "name": "侯云飞",
           "nick": "盛禾",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-30",
+          "onboard_date": "2026-11-23",
           "status": "在职"
         },
         {
           "name": "邢世博",
           "nick": "盛饭",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-04",
+          "onboard_date": "2026-11-23",
           "status": "在职"
         },
         {
           "name": "薛灵芝",
           "nick": "芝士",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-30",
+          "onboard_date": "2026-11-24",
           "status": "在职"
         },
         {
@@ -81430,6 +81771,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-01",
           "status": "在职"
         }
       ],
@@ -81446,16 +81788,17 @@
           "name": "孙雅莉",
           "nick": "众生",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-23",
+          "onboard_date": "2026-09-14",
           "status": "在职"
         },
         {
           "name": "王静",
           "nick": "众朔",
           "stage": "试用期",
-          "hire_date": "",
-          "status": "在职",
+          "hire_date": "2026-10-06",
           "onboard_date": "2026-09-21",
+          "status": "在职",
           "raw_name": "王静01",
           "prev": [
             {
@@ -81471,6 +81814,7 @@
           "nick": null,
           "stage": "试岗",
           "hire_date": "",
+          "onboard_date": "2026-12-03",
           "status": "在职"
         }
       ],
@@ -81487,28 +81831,32 @@
           "name": "刘浩洋",
           "nick": "云鹿",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-09-23",
+          "onboard_date": "2026-09-16",
           "status": "在职"
         },
         {
           "name": "杨璟",
           "nick": "捞面",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-03",
+          "onboard_date": "2026-10-26",
           "status": "在职"
         },
         {
           "name": "王似玉",
           "nick": "云祈",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-06",
+          "onboard_date": "2026-10-28",
           "status": "在职"
         },
         {
           "name": "潘煦哲",
           "nick": "云安",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-03",
+          "onboard_date": "2026-11-23",
           "status": "在职"
         }
       ],
@@ -81525,14 +81873,16 @@
           "name": "王萌",
           "nick": "众昱",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-10-27",
+          "onboard_date": "2026-10-21",
           "status": "在职"
         },
         {
           "name": "陈晓",
           "nick": "众攸",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-12-03",
+          "onboard_date": "2026-11-26",
           "status": "在职"
         }
       ],
@@ -81549,28 +81899,32 @@
           "name": "张彩霞",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-04",
+          "onboard_date": "2026-10-28",
           "status": "在职"
         },
         {
           "name": "侯双双",
           "nick": "双双",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-12",
+          "onboard_date": "2026-11-04",
           "status": "在职"
         },
         {
           "name": "胡梦妍",
           "nick": "冻梨",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-20",
+          "onboard_date": "2026-11-11",
           "status": "在职"
         },
         {
           "name": "李翼萱",
           "nick": "铲子",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-23",
+          "onboard_date": "2026-11-16",
           "status": "在职"
         }
       ],
@@ -81587,14 +81941,16 @@
           "name": "孟祥晗",
           "nick": "源梦",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-11",
+          "onboard_date": "2026-10-30",
           "status": "在职"
         },
         {
           "name": "李晓兰",
           "nick": "源星",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-19",
+          "onboard_date": "2026-11-11",
           "status": "在职"
         }
       ],
@@ -81611,49 +81967,56 @@
           "name": "姜梦欣",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-01",
+          "onboard_date": "2026-11-01",
           "status": "在职"
         },
         {
           "name": "单志军",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-01",
+          "onboard_date": "2026-11-01",
           "status": "在职"
         },
         {
           "name": "李雨桐",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-01",
+          "onboard_date": "2026-11-01",
           "status": "在职"
         },
         {
           "name": "毕婉婷",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-01",
+          "onboard_date": "2026-11-01",
           "status": "在职"
         },
         {
           "name": "邢耀元",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-01",
+          "onboard_date": "2026-11-01",
           "status": "在职"
         },
         {
           "name": "孟小蒙",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-01",
+          "onboard_date": "2026-11-01",
           "status": "在职"
         },
         {
           "name": "徐子溪",
           "nick": null,
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-01",
+          "onboard_date": "2026-11-01",
           "status": "在职"
         }
       ],
@@ -81670,7 +82033,8 @@
           "name": "刘慧聪",
           "nick": "疏禾",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-19",
+          "onboard_date": "2026-11-09",
           "status": "在职"
         }
       ],
@@ -81687,7 +82051,8 @@
           "name": "杨煜博",
           "nick": "一明",
           "stage": "试用期",
-          "hire_date": "",
+          "hire_date": "2026-11-30",
+          "onboard_date": "2026-11-17",
           "status": "在职"
         }
       ],
@@ -119969,7 +120334,7 @@
     "full_pull": {
       "ok": true,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 0.9,
+      "age_h": 1.5,
       "today_count": 2,
       "daily": {
         "2026-12-01": 2,
@@ -119983,7 +120348,7 @@
       "runs": 132,
       "fail_streak": 0,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（0.9 小时前）· 今日已完成 2 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（1.5 小时前）· 今日已完成 2 轮"
     }
   },
   "dingtalk_org": {
