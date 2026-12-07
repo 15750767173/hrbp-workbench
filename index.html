@@ -227,7 +227,7 @@ th,td{padding:5px 6px;}
 <div class="container" id="mainContent" style="display:none;">
 <div class="header">
 <h1>众辉宠物中心 · 个人经营工作台</h1>
-<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-07 12:20</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
+<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-07 12:29</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
 </div>
 <div class="range-bar">
 <label>统计区间：</label>
@@ -2594,10 +2594,10 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
     }
   }
 
-  // Table 0：产品每日业绩明细（区间每天 × 每产品），按区间净业绩从高到低排序
-  // ⭐ 2026-11-04：原按 OV.current_month 写死当月 → 选 10 月仍显示 11 月，改为跟随 RANGE
-  html+='<div class="section-title">产品每日业绩明细（'+rgSpanTxt()+' · 单位:元）</div>';
-  html+='<div style="font-size:11px;color:#888;margin-bottom:6px;">每个产品每天的实际净业绩，数据源：新媒体中心HRBP资料 · 各部门每日净业绩表（cnvws9N0unml）· 按区间净业绩从高到低排序</div>';
+  // ⭐ 2026-12-07（用户：「这个表意义不大 可以取消」）→ **已取消「产品每日业绩明细」表格渲染**。
+  //   保留下面这段计算（dd_ / augDays_ / prodSet_ / prodSums_ / prodList_），
+  //   因为紧随其后的「产品净业绩与业绩划分」面板要用 prodList_ 与 prodSums_ 排序与取数。
+  //   ⚠ 若日后要复活该表，渲染代码见 git 历史（v8.06 及以前 2616-2633 行）。
   const dd_=DS[d.name]||{};
   const augDays_=Object.keys(dd_).filter(dt=>inRange(dt,r)).sort();
   // 非产品键过滤：保健品(汇总列)/资源消耗/资源花费(成本列) 不进入产品列表
@@ -2627,24 +2627,6 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
     if(diff!==0)return diff;
     return a<b?-1:(a>b?1:0);
   });
-  if(augDays_.length&&prodList_.length){
-    html+='<div class="scroll-x"><table class="prod-daily-table"><thead><tr><th style="position:sticky;left:0;background:#fff;min-width:130px;">产品</th><th class="text-right">合计</th>'+augDays_.map(dt=>`<th class="text-right" style="min-width:64px;${dt===TODAY_STR?'background:var(--bg-info-soft);':''}">${dt.slice(8)}日</th>`).join('')+'</tr></thead><tbody>';
-    prodList_.forEach(pk=>{
-      const rowSum=augDays_.reduce((s,dt)=>s+((dd_[dt].p||{})[pk]||0),0);
-      const cls=rowSum>0?'':'style="color:#ccc"';
-      html+=`<tr><td style="position:sticky;left:0;background:#fff;font-weight:600;">${esc(pk)}</td><td class="text-right" style="font-weight:600;color:var(--c-primary)">${Math.round(rowSum).toLocaleString()}</td>`+augDays_.map(dt=>{
-        const v=(dd_[dt].p||{})[pk]||0;
-        const c=v>0?'style="color:var(--c-up)"':(v<0?'style="color:var(--c-down)"':'style="color:#ddd"');
-        return `<td class="text-right" ${c}>${v!==0?Math.round(v).toLocaleString():'-'}</td>`;
-      }).join('')+'</tr>';
-    });
-    // 部门合计行
-    const totalRow=augDays_.map(dt=>Math.round((dd_[dt].t||0)).toLocaleString());
-    html+=`<tr style="background:var(--bg-primary-soft);font-weight:600;"><td>部门合计</td><td class="text-right">${Math.round(augDays_.reduce((s,dt)=>s+(dd_[dt].t||0),0)).toLocaleString()}</td>`+totalRow.map(v=>`<td class="text-right">${v}</td>`).join('')+'</tr>';
-    html+='</tbody></table></div>';
-  } else {
-    html+='<div style="background:#fff;padding:14px;border-radius:8px;color:#999;font-size:13px;">当前区间无产品业绩数据</div>';
-  }
 
   // 产品净业绩与业绩划分（本月/本周/上月同期 + 划分比例/划分额 + 未划分原因，来自积分统计表+人员产品表）
   {
