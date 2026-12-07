@@ -110,10 +110,10 @@
         "headcount": 7,
         "eff_target": 30000.0,
         "actual": 26962.78,
-        "actual_jul": 38291.06,
-        "actual_prev": 38291.06,
+        "actual_jul": 35287.43,
+        "actual_prev": 35287.43,
         "completion": 12.8,
-        "mom_change": -10.7,
+        "mom_change": -23.6,
         "target_ready": true,
         "group_count": 1,
         "person_count": 4,
@@ -134,10 +134,10 @@
         "headcount": 12,
         "eff_target": 50000.0,
         "actual": 86918.8,
-        "actual_jul": 55878.51,
-        "actual_prev": 55878.51,
+        "actual_jul": 58882.14,
+        "actual_prev": 58882.14,
         "completion": 14.5,
-        "mom_change": 42.6,
+        "mom_change": 47.6,
         "target_ready": true,
         "group_count": 4,
         "person_count": 12,
@@ -238,7 +238,7 @@
       }
     ],
     "data_through_day": 6,
-    "generated_at": "2026-12-07 10:50",
+    "generated_at": "2026-12-07 10:53",
     "expect_day": 6,
     "dept_last_day": {
       "一部": 6,
@@ -114491,7 +114491,7 @@
     },
     "full_pull": {
       "ok": true,
-      "last_at": "2026-12-07 10:50",
+      "last_at": "2026-12-07 10:51:05",
       "age_h": 0.0,
       "today_count": 2,
       "daily": {
@@ -114506,7 +114506,7 @@
       "runs": 132,
       "fail_streak": 0,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:50（0.0 小时前）· 今日已完成 2 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（0.0 小时前）· 今日已完成 2 轮"
     }
   },
   "dingtalk_org": {
