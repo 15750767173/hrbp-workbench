@@ -227,7 +227,7 @@ th,td{padding:5px 6px;}
 <div class="container" id="mainContent" style="display:none;">
 <div class="header">
 <h1>众辉宠物中心 · 个人经营工作台</h1>
-<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-07 10:53</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
+<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-07 11:11</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
 </div>
 <div class="range-bar">
 <label>统计区间：</label>
@@ -2173,7 +2173,7 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
     pi.persons.forEach(function(p){ const s=jfp[p.name]; if(s){ _jfCnt+=s.n||0; _jfKs+=s.ks||0; if((s.n||0)>0) _jfHit++; } });
     let _offCnt=0,_offKs=0,_offN=0;
     Object.keys(jfp).forEach(function(k){ if(jfp[k].not_in_roster){ _offN++; _offCnt+=jfp[k].n||0; _offKs+=jfp[k].ks||0; } });
-    // 有爆文登记但「看后搜业绩」源表为空的人数（显示 — 而非 0，避免误读成零产出）
+    // 有爆文登记但「看后搜业绩」源表未填的人数（仅用于提示上游补录，本列照常显示 ¥0.00）
     let _ksMiss=0;
     pi.persons.forEach(function(p){ const s=jfp[p.name]; if(s && (s.n||0)>0 && !(s.ks||0)) _ksMiss++; });
     html+='<div class="scroll-x"><table><thead><tr><th>姓名</th><th>花名</th><th>在职阶段</th>'
@@ -2189,7 +2189,9 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       const talentCell=tm?`<span class="badge ${tm.type==='核心'?'badge-green':'badge-blue'}">${tm.type==='核心'?'💎核心':'🌟潜力'}</span>`:'<span class="badge badge-gray">-</span>';
       const s=jfp[p.name];
       const cntCell = (s&&s.n) ? ('<b>'+s.n+'</b> 条') : '<span style="color:#c9ced6;">0 条</span>';
-      const ksCell  = (s&&s.ks) ? ('<b style="color:#b45309;">'+_ksFmt(s.ks)+'</b>') : '<span style="color:#c9ced6;">—</span>';
+      // ⭐ 2026-12-07（用户要求）：看后搜业绩为 0 时**直接标 0**，不再显示「—」
+      //   零登记 / 源表未填 一律 ¥0.00，格式与该列有值行（¥83.52）保持一致，便于逐行比对
+      const ksCell  = (s&&s.ks) ? ('<b style="color:#b45309;">'+_ksFmt(s.ks)+'</b>') : '<span style="color:#c9ced6;">¥0.00</span>';
       html+=`<tr><td>${nameCell}</td><td>${esc(p.nick||'-')}</td><td>${stageBadge(p.stage)}</td>`
         +`<td style="text-align:right;">${cntCell}</td><td style="text-align:right;">${ksCell}</td>`
         +`<td>${talentCell}</td></tr>`;
@@ -2202,8 +2204,8 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
     html+='<div style="font-size:11px;color:#999;margin-top:4px;">📌 爆文 / 看后搜两列口径：取《'+deptDisplayName(d.name)+'积分表》<b>明细</b>按人汇总，统计月 = <b>'+rgMLabel()+'</b>；一条登记 = 1 条爆文，'
       +'看后搜业绩为该人当月全部明细之和（不随一条登记挂多个产品而重复计算）。姓名按<b>身份证号归并</b>（花名册为区分同名会加序号、积分表按本名登记），'
       +'如「王静01」与积分表「王静」为同一人、按「王静」显示。'
-      +'当月零登记显示 0 条 / —。'
-      +(_ksMiss?('<br>⚠ 其中 <b>'+_ksMiss+'</b> 人有爆文登记但「看后搜业绩」在源表<b>整列为空</b> → 显示「—」（代表未填，不是 0 产出），需上游补录后本列才会出数。'):'')
+      +'当月零登记显示 0 条 / ¥0.00；看后搜业绩为 0 的同样直接标 ¥0.00（不再用「—」占位）。'
+      +(_ksMiss?('<br>⚠ 其中 <b>'+_ksMiss+'</b> 人有爆文登记但「看后搜业绩」在源表<b>尚未填数</b> → 本列按 0 显示，上游补录后自动更新。'):'')
       +(_offN?('<br>⚠ 另有 <b>'+_offN+'</b> 人已不在本部门花名册（离场或跨部门代发），当月尚有 <b>'+_offCnt+'</b> 条登记 / 看后搜 <b>'+_ksFmt(_offKs)+'</b>，'
               +'<b>未计入上表与合计</b>——需要保留可到「业绩划分」面板按人查看。'):'')
       +'</div>';
