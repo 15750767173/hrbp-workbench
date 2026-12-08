@@ -227,7 +227,7 @@ th,td{padding:5px 6px;}
 <div class="container" id="mainContent" style="display:none;">
 <div class="header">
 <h1>众辉宠物中心 · 个人经营工作台</h1>
-<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-08 12:21</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
+<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-08 12:34</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
 </div>
 <div class="range-bar">
 <label>统计区间：</label>
@@ -2873,10 +2873,10 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       +'<b>目标面板的「本月完成业绩」用的就是本口径</b>，两处数字应完全一致。'
       +_exTxt
       +'<br><span style="color:#888;">细则：单人负责 → 100% 全额（不看积分）；<b>BZY理疗仪</b> 负责人固定分 30%，余 70% 未划分；'
-      +'人员产品表未登记负责人的产品 → 不摊到任何个人。</span>'
+      +'<b>人员产品表未登记负责人的产品 → 不摊到任何个人，且不在本表列出</b>（个数与金额见表格页脚）。</span>'
       +'<br><span style="color:#b45309;">⚠ 跨部门产品：本面板只显示<b>本部门登记</b>的负责人。'
       +'若某产品在别的部门也有同名业绩（如<b>益生熊猫粮</b>、<b>元气友滑板</b>），但对照表登记的负责人属于其他部门，'
-      +'本部门该行会显示「无人负责该产品」——这是<b>正确</b>的，避免把别部门的负责人显示到本部门。</span>'
+      +'本部门<b>不显示该行</b>——这是<b>正确</b>的，避免把别部门的负责人显示到本部门。</span>'
       +'</div>';
     html+='<div class="scroll-x"><table><thead><tr>'
       +'<th style="position:sticky;left:0;background:#fff;min-width:120px;">产品</th>'
@@ -2887,7 +2887,7 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       +'<th style="min-width:120px;">应由谁划分</th>'
       +'<th style="min-width:130px;">业绩归属人<div style="font-size:10px;color:#aaa;font-weight:400;">该产品净业绩整体归属（≠划分额）</div></th>'
       +'</tr></thead><tbody>';
-    let splitCount_=0, noOwner_=0, noJf_=0;
+    let splitCount_=0, noOwner_=0, noJf_=0, hiddenNet_=0;   // hiddenNet_：被隐藏的无负责人产品区间净业绩合计
     let jfCnt_=0, singleCnt_=0, bzyCnt_=0, tcCnt_=0, nCnt_=0, eqCnt_=0;   // 2026-11-04：划分依据分档计数
     // 负责人查找：先精确，再最短包含匹配（daily产品名 vs 人员产品表产品名可能有括号差异）
     // 【2026-09-22 修复】原实现只做精确/最短包含匹配，**不校验部门** →
@@ -2957,6 +2957,15 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       const W=prodWOf_(pk);
       const owInfo=W?(W.own||null):findOwners_(pk);
       const owners=(owInfo&&owInfo.names)||[];
+      /* ⭐ 2026-12-08 第 6 轮（用户：「无人负责的产品在这里 不需要展示」）：
+         《人员产品对照表》未登记负责人的产品**整行不显示** —— 它既不参与划分，
+         留在表里只会让人以为「有业绩却分不下去」。
+         ⚠ 金额不能凭空消失：页脚汇总「隐藏个数 + 区间净业绩合计」，随时可对账。 */
+      if(!owners.length){
+        noOwner_++;
+        hiddenNet_+=netMonth;
+        return;
+      }
       // BZY理疗仪特殊规则：负责人固定分得该产品30%业绩
       const isBzy_=/BZY|理疗|光疗/.test(pk);
       const _mLbl_=Number(_rgm_.slice(5,7))+'月';
@@ -3013,16 +3022,6 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
           noJf_++;
           cellHtml='<span style="color:var(--c-info)">⚠ 该月无划分权重数据（需重跑生成器）</span>';
         }
-      } else {
-        // 人员产品表无负责人
-        noOwner_++;
-        cellHtml='<span style="color:#999">人员产品表未登记负责人，该产品业绩不摊到个人</span>'
-          +`<div style="color:#888;font-size:10px;">`
-          +(netMonth>0
-            ? `⚠ 该产品本月有业绩 ¥${Math.round(netMonth).toLocaleString()}，因无负责人 → 不计入任何个人（需在对照表补登记）`
-            : `12 月日表未出现该产品名 → 本月无销售记录`)
-          +`</div>`;
-        whoHtml='<span style="color:#bbb">-</span>';
       }
       // 2026-09-22 新增：「业绩归属人」= 该产品当月净业绩整体算给谁（≠ 划分额）。与目标面板口径一致。
       // 注意：多人共同负责时，净业绩是**整体计入该产品**，不表示每人各得一整份，
@@ -3056,7 +3055,9 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
     html+='<div style="font-size:11px;color:#999;margin-top:6px;">💡 划分规则：单人负责→100%归该员工；BZY理疗仪→负责人固定分得30%；多人负责→<b>优先该月真实业绩积分占比</b>，'
       +'<b style="color:#b45309;">该月积分未填时，依次按「8+9月提成净业绩占比 → 该月积分记录条数 → 人均」兜底，不再出现「无法划分」</b>；'
       +'上月同期 = '+(lmEnd?Number(lmStart.slice(5,7))+'/'+lmStart.slice(8)+' ~ '+Number(lmEnd.slice(5,7))+'/'+lmEnd.slice(8)+'(错开一天，不含今天对应日)':'暂无(月初无上月可比窗口)')
-      +'；<br>已划分 '+splitCount_+' 个（'+_bsSum_.join(' · ')+'）· 无权重数据 '+noJf_+' 个 · 未登记负责人 '+noOwner_+' 个（共 '+allProds_.length+' 个产品）</div>';
+      +'；<br>已划分 '+splitCount_+' 个（'+_bsSum_.join(' · ')+'）· 无权重数据 '+noJf_+' 个'
+      +' · <b>未登记负责人 '+noOwner_+' 个已隐藏</b>（区间净业绩合计 <b>¥'+Math.round(hiddenNet_).toLocaleString()+'</b>，共 '+allProds_.length+' 个产品）'
+      +'<br><span style="color:#b45309;">未登记负责人的产品不列出、也不摊到个人；若要纳入划分，请在《人员产品对照表》为其补登记负责人。</span></div>';
     // 2026-09-22 新增：共享负责人组小结，明确解释「数值雷同」的成因
     const _sharedProds_=allProds_.filter(_isShared_);
     if(_sharedProds_.length>0){
