@@ -227,7 +227,7 @@ th,td{padding:5px 6px;}
 <div class="container" id="mainContent" style="display:none;">
 <div class="header">
 <h1>众辉宠物中心 · 个人经营工作台</h1>
-<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-08 10:53</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
+<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-08 11:07</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
 </div>
 <div class="range-bar">
 <label>统计区间：</label>
@@ -2603,19 +2603,56 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
     html+='</tbody></table></div>';
     html+='<div style="font-size:11px;color:#999;margin-top:6px;">💡 成本占产出=该组人工成本÷该组产出（转正组对转正产出、非转正组对非转正产出）；人工成本=固定成本+浮动成本（含社保公积金分摊），取自薪资分析表部门级汇总，按「转正日期≤当月月末」拆分，未发薪月份显示「-」</div>';
 
-    const _nb=(EFF_FULL.newbies||[]);
+    /* 2026-12-08（用户：「这个位置把已离职人员自动去除就好，只展示在职人员的」）：
+       源表 newbies 没有独立状态字段，离场是写在各月单元格里（「—（自离）」「…（优化）」）→
+       按标记词识别；命中任一月份即视为已离职，整行不展示。
+       ⚠ 「（已出窗口）」不是离场（入职满三个月不再追踪），不在过滤词内。
+       ⚠ 数据层计数（nb_nov.live / exit）不变，仅表格展示收敛，脚注同步说明「已隐藏」。 */
+    const _nbAll=(EFF_FULL.newbies||[]);
+    const _NB_KEY_LBL={aug:'8月',sep:'9月',oct:'10月',nov:'11月',dec:'12月'};
+    const _nbKeys=['aug','sep','oct','nov','dec'].filter(k=>_nbAll.some(p=>p[k]!==undefined));
+    const _NB_GONE=/自离|优化|离职|辞退|解聘/;
+    /* 花名册兜底：11 月单元格已回填金额的离职人员，单元格里没有离场标记（如 黄丽雯 11/30 自离），
+       只靠标记词会漏判 → 再查花名册：无「在职」档案但存在「自离/优化」档案 → 判离场。
+       查无此人（新到岗未建档）一律按在职处理，绝不多隐藏。 */
+    const _nbHR={};
+    (HR.zaizhi||[]).forEach(p=>{
+      const k=_hireKey(p.name); if(!k) return;
+      const st=_nbHR[k]||(_nbHR[k]={act:false,gone:false});
+      const _s=String(p.status||'');
+      if(!p.superseded){
+        if(_s.indexOf('在职')>=0) st.act=true;
+        else if(p.leave_date||_s) st.gone=true;
+      }
+    });
+    const _nbGone=p=>{
+      if(_nbKeys.some(k=>_NB_GONE.test(String(p[k]==null?'':p[k])))) return true;
+      const st=_nbHR[_hireKey(p.name)];
+      return !!(st&&!st.act&&st.gone);
+    };
+    const _nb=_nbAll.filter(p=>!_nbGone(p));
+    const _nbHidden=_nbAll.length-_nb.length;
     if(_nb.length){
-      // 新进员工明细的月份键（aug/sep/oct/nov/...），动态读取员工实际存在的键
-      const _NB_KEY_LBL={aug:'8月',sep:'9月',oct:'10月',nov:'11月',dec:'12月'};
-      const _nbKeys=['aug','sep','oct','nov','dec'].filter(k=>_nb.some(p=>p[k]!==undefined));
       // ⭐ 2026-11-27：源表尚未录入的月份由工作台核算 → 列头加 * 标明「非源表值」
       const _ns=EFF_FULL.nb_nov||null;
       const _nbAuto=k=>!!(_ns&&k==='nov');
       const _nbLbls=_nbKeys.map(k=>_NB_KEY_LBL[k]||k);
-      html+='<div class="section-title" style="margin-top:18px;">🌱 新进员工前三个月业绩（'+_nb.length+'人）</div>';
+      html+='<div class="section-title" style="margin-top:18px;">🌱 新进员工前三个月业绩（在职 '+_nb.length+' 人'
+        +(_nbHidden?'<span style="font-size:12px;color:#98a2b3;font-weight:400;"> · 已离职 '+_nbHidden+' 人已自动隐藏</span>':'')+'）</div>';
+      /* 到岗日期：源表有的写「7月15日」字符串，有的给 Excel 日期序列号（六部 46178 这类纯数字）
+         → 纯 5 位数字按 1899-12-30 起算还原成「M月D日」，跨年补年份，避免页面直接暴露序列号。 */
+      const _nbHire=h=>{
+        const sv=String(h==null?'':h).trim();
+        if(/^[0-9]{5}$/.test(sv)){
+          const d=new Date(Date.UTC(1899,11,30)+Number(sv)*86400000);
+          const y=d.getUTCFullYear(),m=d.getUTCMonth()+1,dd=d.getUTCDate();
+          return (y===new Date().getFullYear()?'':y+'年')+m+'月'+dd+'日';
+        }
+        return sv||'-';
+      };
       html+='<div class="scroll-x"><table><thead><tr><th>姓名</th><th>到岗</th>'+_nbKeys.map((k,i)=>'<th>'+esc(_nbLbls[i])+(_nbAuto(k)?'<span style="color:#b45309;font-weight:700;">*</span>':'')+'</th>').join('')+'</tr></thead><tbody>';
       _nb.forEach(p=>{
-        html+='<tr><td>'+esc(p.name||'-')+'</td><td>'+esc(p.hire||'-')+'</td>'+_nbKeys.map(k=>{
+        html+='<tr><td>'+esc(p.name||'-')+'</td><td>'+esc(_nbHire(p.hire))+'</td>'+_nbKeys.map(k=>{
           const v=p[k]||'-';
           const col=(_nbAuto(k)&&/未登记|—（/.test(v))?' style="color:#98a2b3;"':'';
           return '<td'+col+'>'+esc(v)+'</td>';
@@ -2624,15 +2661,27 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       html+='</tbody></table></div>';
       if(_ns){
         const _fm=v=>Number(v||0).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
+        /* 2026-12-08：数字一律由**过滤后的行**重算 —— 数据层 nb_nov.live 只统计「有金额」的人，
+           与表格行数（在职全量）不一致；重算后「在职 N 人」恒等于上表行数，口径自洽。 */
+        const _num=v=>{const m=String(v==null?'':v).match(/-?[0-9,]+(?:[.][0-9]+)?/); if(!m)return null; const n=parseFloat(m[0].replace(/,/g,'')); return isNaN(n)?null:n;};
+        let _live=0,_amt=0,_nreg=0,_zero=0,_exit=0,_exitAmt=0;
+        _nbAll.forEach(p=>{
+          const v=String(p.nov==null?'':p.nov), n=_num(v);
+          if(_nbGone(p)){ _exit++; if(n&&n>0) _exitAmt+=n; return; }
+          _live++;
+          if(/未登记产品/.test(v)){ _nreg++; return; }
+          if(n==null||n===0) _zero++; else _amt+=n;
+        });
         html+='<div style="font-size:11.5px;color:#475467;background:#f8fafc;border:1px solid #e4e7ec;border-radius:6px;padding:7px 10px;margin-top:6px;line-height:1.75;">'
-          +'📊 <b>11月已自动核算</b>：在职 <b>'+(_ns.live||0)+'</b> 人，业绩划分额合计 <b style="color:#b45309;">'+_fm(_ns.live_amt)+' 元</b>'
-          +((_ns.zero||0)?'（其中 '+_ns.zero+' 人当月暂无业绩，记 0.00）':'')
-          +((_ns.exit_amt||0)>0?' · 已离场 '+(_ns.exit||0)+' 人，其中离场前仍有业绩 <b>'+_fm(_ns.exit_amt)+' 元</b>（已保留数值并标注原因）':((_ns.exit||0)?' · 已离场 '+_ns.exit+' 人，11 月无业绩':''))
-          +((_ns.noreg||0)?' · <span style="color:#b42318;">'+_ns.noreg+' 人在职但业绩划分表未登记产品，记「0.00（未登记产品）」，需补登记</span>':'')
+          +'📊 <b>11月已自动核算</b>：在职 <b>'+_live+'</b> 人（=上表行数），业绩划分额合计 <b style="color:#b45309;">'+_fm(_amt)+' 元</b>'
+          +(_zero?'（其中 '+_zero+' 人当月暂无业绩，记 0.00）':'')
+          +(_exitAmt>0?' · 已离场 '+_exit+' 人（表格已隐藏）· 其中离场前仍有业绩 <b>'+_fm(_exitAmt)+' 元</b>，该业绩仍计入部门业绩，不计入上表合计':(_exit?' · 已离场 '+_exit+' 人（表格已隐藏），11 月无业绩':''))
+          +(_nreg?' · <span style="color:#b42318;">'+_nreg+' 人在职但业绩划分表未登记产品，记「0.00（未登记产品）」，需补登记</span>':'')
           +'</div>';
       }
       html+='<div style="font-size:11px;color:#999;margin-top:6px;">💡 ✘/✗=未达标 · ✔/✓=达标 · 「已出窗口」=入职满三个月不再追踪 · 「不判」=当月在职天数不足'
-        +(_ns?' · <b>*</b>=源表未录，由工作台按「产品净业绩×业绩划分占比」实时核算（源表录入后自动回切）':'')+'</div>';
+        +(_ns?' · <b>*</b>=源表未录，由工作台按「产品净业绩×业绩划分占比」实时核算（源表录入后自动回切）':'')
+        +' · <b>本表只列在职人员</b>，离职（自离/优化）者已自动隐藏'+((' · 已隐藏 '+_nbHidden+' 人')||'')+'</div>';
     }
 
     // ══ 2026-11-17：小组（分组）人效 —— 每个小组 13 项指标 × 月份，动态识别 ──
