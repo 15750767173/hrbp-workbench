@@ -252,7 +252,7 @@
       }
     ],
     "data_through_day": 7,
-    "generated_at": "2026-12-08 14:22",
+    "generated_at": "2026-12-08 15:36",
     "expect_day": 7,
     "dept_last_day": {
       "一部": 7,
@@ -122701,7 +122701,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 27.5,
+      "age_h": 28.8,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -122715,7 +122715,7 @@
       "runs": 135,
       "fail_streak": 3,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（27.5 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（28.8 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -163341,7 +163341,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」（陈总列=宠元气友组）",
-      "generated_at": "2026-12-08 14:21:57",
+      "generated_at": "2026-12-08 15:36:31",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -163349,7 +163349,8 @@
         "avg_cost": "部门当月总成本 / 部门当月发薪人数",
         "cost_ratio": "部门当月总成本 / 部门当月净业绩 × 100（无净业绩则为 null）",
         "wage_ratio": "部门当月应发工资 / 部门当月净业绩 × 100",
-        "reg_split": "转正/非转正按薪资总表「转正日期 ≤ 当月月末」判定（同姓名跨月回填）"
+        "reg_split": "转正/非转正按薪资总表「转正日期 ≤ 当月月末」判定（同姓名跨月回填）",
+        "pending_note": "pending=true 的月份＝薪资尚未月结，仅有净业绩（sheet13），成本字段为 null，前端显示「待补」"
       },
       "months": [
         "2026-02",
@@ -163360,7 +163361,11 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
+      ],
+      "pending_months": [
+        "2026-11"
       ],
       "raw_records": 1403
     },
@@ -165982,6 +165987,134 @@
           "cost_ratio": null,
           "wage_ratio": null
         }
+      ],
+      "2026-11": [
+        {
+          "dept_raw": "创晖一部",
+          "lvl1": "",
+          "pending": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 719990.33,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "昭荣二部",
+          "lvl1": "",
+          "pending": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 584252.58,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "慧晟三部",
+          "lvl1": "",
+          "pending": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 61653.16,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "晗盛六部",
+          "lvl1": "",
+          "pending": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 172966.88,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "昱升七部",
+          "lvl1": "",
+          "pending": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 287669.42,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "和煦八部",
+          "lvl1": "",
+          "pending": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 22169.7,
+          "cost_ratio": null,
+          "wage_ratio": null
+        }
       ]
     }
   },
@@ -166102,6 +166235,20 @@
       "reg_cost": 299011.54,
       "nonreg_headcount": 54,
       "nonreg_cost": 129569.4
+    },
+    "2026-11": {
+      "depts": 6,
+      "pending": true,
+      "headcount": null,
+      "total_cost": null,
+      "wage": null,
+      "avg_cost": null,
+      "net_output": 1848702.07,
+      "cost_ratio": null,
+      "reg_headcount": null,
+      "reg_cost": null,
+      "nonreg_headcount": null,
+      "nonreg_cost": null
     }
   },
   "eff_total": {
