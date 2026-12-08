@@ -2,10 +2,10 @@
   "overview": {
     "current_month": "2026-12",
     "last_month": "2026-11",
-    "cutoff_day": 7,
-    "period_label": "7日",
-    "last_month_period": "11月1-6日",
-    "yesterday": "2026-12-06",
+    "cutoff_day": 8,
+    "period_label": "8日",
+    "last_month_period": "11月1-7日",
+    "yesterday": "2026-12-07",
     "departments": [
       {
         "name": "一部",
@@ -15,10 +15,10 @@
         "headcount": 15,
         "eff_target": 56000.0,
         "actual": 162254.83,
-        "actual_jul": 160472.48,
-        "actual_prev": 160472.48,
+        "actual_jul": 182383.92,
+        "actual_prev": 182383.92,
         "completion": 19.3,
-        "mom_change": 1.1,
+        "mom_change": -11.0,
         "target_ready": true,
         "group_count": 4,
         "person_count": 18,
@@ -34,8 +34,8 @@
             "status": "在职"
           }
         ],
-        "yesterday_actual": 32663.53,
-        "daily_eff": 1719.13,
+        "yesterday_actual": -10.5,
+        "daily_eff": -0.55,
         "monthly_eff": 8539.73
       },
       {
@@ -46,10 +46,10 @@
         "headcount": 15,
         "eff_target": 61333.33,
         "actual": 118201.86,
-        "actual_jul": 140059.13,
-        "actual_prev": 140059.13,
+        "actual_jul": 174160.08,
+        "actual_prev": 174160.08,
         "completion": 12.8,
-        "mom_change": -15.6,
+        "mom_change": -32.1,
         "target_ready": true,
         "group_count": 3,
         "person_count": 17,
@@ -77,8 +77,8 @@
             "status": "在职"
           }
         ],
-        "yesterday_actual": 13083.48,
-        "daily_eff": 1090.29,
+        "yesterday_actual": 0.0,
+        "daily_eff": 0.0,
         "monthly_eff": 9850.16,
         "absorbed_from": [
           "三部"
@@ -120,10 +120,10 @@
         "headcount": 7,
         "eff_target": 30000.0,
         "actual": 24909.26,
-        "actual_jul": 33175.97,
-        "actual_prev": 33175.97,
+        "actual_jul": 37854.25,
+        "actual_prev": 37854.25,
         "completion": 11.9,
-        "mom_change": -24.9,
+        "mom_change": -34.2,
         "target_ready": true,
         "group_count": 1,
         "person_count": 4,
@@ -132,8 +132,8 @@
         "trial_count": 1,
         "shigang_count": 0,
         "shigang_list": [],
-        "yesterday_actual": 3732.48,
-        "daily_eff": 746.5,
+        "yesterday_actual": 0.0,
+        "daily_eff": 0.0,
         "monthly_eff": 4981.85
       },
       {
@@ -144,10 +144,10 @@
         "headcount": 12,
         "eff_target": 50000.0,
         "actual": 80199.42,
-        "actual_jul": 60993.6,
-        "actual_prev": 60993.6,
+        "actual_jul": 72709.56,
+        "actual_prev": 72709.56,
         "completion": 13.4,
-        "mom_change": 31.5,
+        "mom_change": 10.3,
         "target_ready": true,
         "group_count": 4,
         "person_count": 12,
@@ -175,8 +175,8 @@
             "status": "在职"
           }
         ],
-        "yesterday_actual": 20313.13,
-        "daily_eff": 1846.65,
+        "yesterday_actual": 0.0,
+        "daily_eff": 0.0,
         "monthly_eff": 7290.86
       },
       {
@@ -187,10 +187,10 @@
         "headcount": 2,
         "eff_target": 75000.0,
         "actual": 3195.66,
-        "actual_jul": 6066.87,
-        "actual_prev": 6066.87,
+        "actual_jul": 6856.13,
+        "actual_prev": 6856.13,
         "completion": 2.1,
-        "mom_change": -47.3,
+        "mom_change": -53.4,
         "target_ready": true,
         "group_count": 1,
         "person_count": 2,
@@ -258,8 +258,8 @@
       }
     ],
     "data_through_day": 6,
-    "generated_at": "2026-12-07 18:13",
-    "expect_day": 6,
+    "generated_at": "2026-12-08 10:41",
+    "expect_day": 7,
     "dept_last_day": {
       "一部": 7,
       "二部": 6,
@@ -267,7 +267,12 @@
       "六部": 6,
       "七部": 6
     },
-    "pending_depts": []
+    "pending_depts": [
+      "二部",
+      "三部",
+      "六部",
+      "七部"
+    ]
   },
   "targets_8_hist": [
     {
@@ -23471,6 +23476,9 @@
         "p": {
           "元气友缝纫机": -10.5
         }
+      },
+      "2026-12-08": {
+        "t": 0.0
       }
     },
     "二部": {
@@ -34991,6 +34999,9 @@
           "益生熊维生素": 1841.74,
           "益生熊试吃": 154.86
         }
+      },
+      "2026-12-08": {
+        "t": 0.0
       },
       "2026-07-11": {
         "t": 7594.0,
@@ -122290,8 +122301,8 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 7.4,
-      "today_count": 2,
+      "age_h": 23.8,
+      "today_count": 0,
       "daily": {
         "2026-12-01": 2,
         "2026-12-02": 2,
@@ -122304,7 +122315,7 @@
       "runs": 133,
       "fail_streak": 1,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（7.4 小时前）· 今日已完成 2 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（23.8 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -122312,17 +122323,17 @@
       {
         "name": "王乐乐",
         "userId": "282431573129066955",
-        "top": "创新项目部",
+        "top": "渠道运营部",
         "tops": [
-          "创新项目部",
           "渠道运营部",
-          "绒光_Elite事业部"
+          "绒光_Elite事业部",
+          "创新项目部"
         ],
         "depts": [
-          "盈光_Elite事业部",
+          "曦跃_Win部",
           "星灿_Luck部",
           "绒光_Elite事业部",
-          "曦跃_Win部"
+          "盈光_Elite事业部"
         ],
         "master": "马欢",
         "labels": [
@@ -122338,9 +122349,9 @@
           "电商运营部"
         ],
         "depts": [
-          "电商一组",
+          "素材组",
           "电商运营部",
-          "素材组"
+          "电商一组"
         ],
         "master": "马欢",
         "labels": [
@@ -122363,20 +122374,6 @@
         "admin": false
       },
       {
-        "name": "仝钰泽",
-        "userId": "17961763562896248",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "刘安定",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "胡家硕",
         "userId": "666316113532464896",
         "top": "组织效能中心",
@@ -122393,6 +122390,20 @@
           "主管"
         ],
         "admin": true
+      },
+      {
+        "name": "王培又",
+        "userId": "17966092104455944",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "王雨馨",
+        "labels": [],
+        "admin": false
       },
       {
         "name": "马欢",
@@ -122444,20 +122455,6 @@
         "admin": false
       },
       {
-        "name": "白梦怡",
-        "userId": "1796608772496185",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "李然",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "郭孝亮",
         "userId": "17953988369288109",
         "top": "新星训练营",
@@ -122483,25 +122480,6 @@
         ],
         "master": "刘安定",
         "labels": [],
-        "admin": false
-      },
-      {
-        "name": "高营",
-        "userId": "29661017231262669",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部",
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "盛视",
-          "昭荣二部",
-          "慧晟三部"
-        ],
-        "master": "王乐乐",
-        "labels": [
-          "主管"
-        ],
         "admin": false
       },
       {
@@ -122533,16 +122511,30 @@
         "admin": false
       },
       {
-        "name": "朱思雨",
-        "userId": "17931527918527982",
+        "name": "孙家强",
+        "userId": "17966089727873676",
         "top": "新星训练营",
         "tops": [
-          "新星训练营",
-          "组织效能中心"
+          "新星训练营"
         ],
         "depts": [
-          "新星训练营",
-          "HRBP组"
+          "新星训练营"
+        ],
+        "master": "孙雅莉",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "朱思雨",
+        "userId": "17931527918527982",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心",
+          "新星训练营"
+        ],
+        "depts": [
+          "HRBP组",
+          "新星训练营"
         ],
         "master": "许志远",
         "labels": [],
@@ -122557,29 +122549,15 @@
           "渠道运营部"
         ],
         "depts": [
-          "星辰一部",
-          "商务部",
           "望辰_Crown事业部",
+          "商务部",
+          "星辰一部",
           "星辰四部"
         ],
         "master": "马欢",
         "labels": [
           "主管"
         ],
-        "admin": false
-      },
-      {
-        "name": "许俊俊",
-        "userId": "1795571719504278",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "高营",
-        "labels": [],
         "admin": false
       },
       {
@@ -122639,6 +122617,20 @@
         "admin": false
       },
       {
+        "name": "李静雯",
+        "userId": "17966089447099797",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "梁静",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "陈华锋",
         "userId": "0360322029-1735287099",
         "top": "创新项目部",
@@ -122646,8 +122638,8 @@
           "创新项目部"
         ],
         "depts": [
-          "销售部",
-          "元启"
+          "元启",
+          "销售部"
         ],
         "master": "马欢",
         "labels": [
@@ -122673,6 +122665,20 @@
         "admin": false
       },
       {
+        "name": "杨浩东",
+        "userId": "17966091594195427",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "康雷",
         "userId": "17960040945357493",
         "top": "新星训练营",
@@ -122683,6 +122689,20 @@
           "新星训练营"
         ],
         "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "杨淑焕01",
+        "userId": "01605522073226340044",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "王雨馨",
         "labels": [],
         "admin": false
       },
@@ -122729,20 +122749,6 @@
         "admin": false
       },
       {
-        "name": "牛佳慧",
-        "userId": "17962640014842072",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "韩晴",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "刘雨馨",
         "userId": "17961770138468938",
         "top": "新星训练营",
@@ -122773,34 +122779,20 @@
       {
         "name": "杨蓓蕾",
         "userId": "02206949614026527859",
-        "top": "新星训练营",
+        "top": "组织效能中心",
         "tops": [
-          "新星训练营",
-          "组织效能中心"
+          "组织效能中心",
+          "新星训练营"
         ],
         "depts": [
-          "新星训练营",
-          "HRBP组"
+          "HRBP组",
+          "新星训练营"
         ],
         "master": "许志远",
         "labels": [
           "主管理员"
         ],
         "admin": true
-      },
-      {
-        "name": "乔晴",
-        "userId": "17961854745566931",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "高营",
-        "labels": [],
-        "admin": false
       },
       {
         "name": "付树山",
@@ -122817,8 +122809,8 @@
         "admin": false
       },
       {
-        "name": "张效柯",
-        "userId": "17966087167869737",
+        "name": "仝钰泽",
+        "userId": "17961763562896248",
         "top": "新星训练营",
         "tops": [
           "新星训练营"
@@ -122826,7 +122818,7 @@
         "depts": [
           "新星训练营"
         ],
-        "master": "李然",
+        "master": "刘安定",
         "labels": [],
         "admin": false
       },
@@ -122859,20 +122851,6 @@
         "admin": false
       },
       {
-        "name": "马梦龙",
-        "userId": "17961766726371298",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "刘安定",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "韩晴",
         "userId": "51615405021231787",
         "top": "绒光_Elite事业部",
@@ -122889,16 +122867,16 @@
         "admin": false
       },
       {
-        "name": "梁佳东",
-        "userId": "013043566526360138",
-        "top": "创新项目部",
+        "name": "白梦怡",
+        "userId": "1796608772496185",
+        "top": "新星训练营",
         "tops": [
-          "创新项目部"
+          "新星训练营"
         ],
         "depts": [
-          "红禧"
+          "新星训练营"
         ],
-        "master": "梁静",
+        "master": "李然",
         "labels": [],
         "admin": false
       },
@@ -122927,20 +122905,6 @@
           "新星训练营"
         ],
         "master": "崔彤",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "李翼萱",
-        "userId": "17947943608177389",
-        "top": "望辰_Crown事业部",
-        "tops": [
-          "望辰_Crown事业部"
-        ],
-        "depts": [
-          "星辰四部"
-        ],
-        "master": "王雨馨",
         "labels": [],
         "admin": false
       },
@@ -122987,6 +122951,25 @@
         "admin": false
       },
       {
+        "name": "高营",
+        "userId": "29661017231262669",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部",
+          "创新项目部"
+        ],
+        "depts": [
+          "慧晟三部",
+          "盛视",
+          "昭荣二部"
+        ],
+        "master": "王乐乐",
+        "labels": [
+          "主管"
+        ],
+        "admin": false
+      },
+      {
         "name": "刘思影",
         "userId": "17963496315076475",
         "top": "新星训练营",
@@ -123029,6 +123012,20 @@
         "admin": false
       },
       {
+        "name": "李晴",
+        "userId": "17966093636458317",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "梁静",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "张丹丹",
         "userId": "17966086586381812",
         "top": "新星训练营",
@@ -123043,22 +123040,8 @@
         "admin": false
       },
       {
-        "name": "侯双双",
-        "userId": "17937570913153554",
-        "top": "望辰_Crown事业部",
-        "tops": [
-          "望辰_Crown事业部"
-        ],
-        "depts": [
-          "星辰四部"
-        ],
-        "master": "王雨馨",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "吴家辉",
-        "userId": "17966084837512531",
+        "name": "杜宇涵",
+        "userId": "17966947718863721",
         "top": "新星训练营",
         "tops": [
           "新星训练营"
@@ -123066,7 +123049,7 @@
         "depts": [
           "新星训练营"
         ],
-        "master": "柴冠华",
+        "master": "胡帅",
         "labels": [],
         "admin": false
       },
@@ -123081,6 +123064,20 @@
           "新星训练营"
         ],
         "master": "李然",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "梁旭",
+        "userId": "17966948891827209",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "胡帅",
         "labels": [],
         "admin": false
       },
@@ -123109,20 +123106,6 @@
           "新星训练营"
         ],
         "master": "胡家硕",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "刘若彤",
-        "userId": "17957444002129096",
-        "top": "新星训练营",
-        "tops": [
-          "新星训练营"
-        ],
-        "depts": [
-          "新星训练营"
-        ],
-        "master": "李秀琦",
         "labels": [],
         "admin": false
       },
@@ -123157,14 +123140,14 @@
       {
         "name": "罗思会",
         "userId": "01111427385632110644",
-        "top": "新星训练营",
+        "top": "组织效能中心",
         "tops": [
-          "新星训练营",
-          "组织效能中心"
+          "组织效能中心",
+          "新星训练营"
         ],
         "depts": [
-          "新星训练营",
-          "HRBP组"
+          "HRBP组",
+          "新星训练营"
         ],
         "master": "许志远",
         "labels": [
@@ -123173,22 +123156,50 @@
         "admin": true
       },
       {
-        "name": "李秀琦",
-        "userId": "303709484526410548",
-        "top": "绒光_Elite事业部",
+        "name": "牛佳慧",
+        "userId": "17962640014842072",
+        "top": "新星训练营",
         "tops": [
-          "绒光_Elite事业部",
-          "双启"
+          "新星训练营"
         ],
         "depts": [
+          "新星训练营"
+        ],
+        "master": "韩晴",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "李秀琦",
+        "userId": "303709484526410548",
+        "top": "双启",
+        "tops": [
+          "双启",
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "一组",
           "晗盛六部",
-          "远航_业绩第一组",
-          "一组"
+          "远航_业绩第一组"
         ],
         "master": "吴自齐",
         "labels": [
           "主管"
         ],
+        "admin": false
+      },
+      {
+        "name": "刘飞燕",
+        "userId": "17966093205013819",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "李然",
+        "labels": [],
         "admin": false
       },
       {
@@ -123220,16 +123231,30 @@
         "admin": false
       },
       {
-        "name": "罗祥磊",
-        "userId": "055554332332321948",
-        "top": "创新项目部",
+        "name": "乔晴",
+        "userId": "17961854745566931",
+        "top": "新星训练营",
         "tops": [
-          "创新项目部",
-          "渠道运营部"
+          "新星训练营"
         ],
         "depts": [
-          "推广引流组",
-          "渠道组"
+          "新星训练营"
+        ],
+        "master": "高营",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "罗祥磊",
+        "userId": "055554332332321948",
+        "top": "渠道运营部",
+        "tops": [
+          "渠道运营部",
+          "创新项目部"
+        ],
+        "depts": [
+          "渠道组",
+          "推广引流组"
         ],
         "master": "",
         "labels": [
@@ -123252,16 +123277,44 @@
         "admin": false
       },
       {
-        "name": "郭宵宵",
-        "userId": "031220683536405325",
-        "top": "组织效能中心",
+        "name": "张效柯",
+        "userId": "17966087167869737",
+        "top": "新星训练营",
         "tops": [
-          "组织效能中心"
+          "新星训练营"
         ],
         "depts": [
-          "财务组"
+          "新星训练营"
         ],
-        "master": "郭家杞",
+        "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "马梦龙",
+        "userId": "17961766726371298",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "刘安定",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "梁佳东",
+        "userId": "013043566526360138",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "红禧"
+        ],
+        "master": "梁静",
         "labels": [],
         "admin": false
       },
@@ -123310,6 +123363,20 @@
         "admin": false
       },
       {
+        "name": "李翼萱",
+        "userId": "17947943608177389",
+        "top": "望辰_Crown事业部",
+        "tops": [
+          "望辰_Crown事业部"
+        ],
+        "depts": [
+          "星辰四部"
+        ],
+        "master": "王雨馨",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "孔瑞明",
         "userId": "17922351157941838",
         "top": "创新项目部",
@@ -123348,34 +123415,6 @@
           "盛视"
         ],
         "master": "高营",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "张烁硕",
-        "userId": "01155061140824327892",
-        "top": "电商运营部",
-        "tops": [
-          "电商运营部"
-        ],
-        "depts": [
-          "电商客服组"
-        ],
-        "master": "柴冠华",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "王德晓",
-        "userId": "17935847339816028",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部"
-        ],
-        "depts": [
-          "推广引流组"
-        ],
-        "master": "罗祥磊",
         "labels": [],
         "admin": false
       },
@@ -123424,6 +123463,34 @@
         "admin": false
       },
       {
+        "name": "侯双双",
+        "userId": "17937570913153554",
+        "top": "望辰_Crown事业部",
+        "tops": [
+          "望辰_Crown事业部"
+        ],
+        "depts": [
+          "星辰四部"
+        ],
+        "master": "王雨馨",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "吴家辉",
+        "userId": "17966084837512531",
+        "top": "新星训练营",
+        "tops": [
+          "新星训练营"
+        ],
+        "depts": [
+          "新星训练营"
+        ],
+        "master": "柴冠华",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "刘坤",
         "userId": "1792375346737291",
         "top": "创新项目部",
@@ -123448,20 +123515,6 @@
           "推广引流组"
         ],
         "master": "罗祥磊",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "马琰",
-        "userId": "04641729021255236",
-        "top": "供应链管理中心",
-        "tops": [
-          "供应链管理中心"
-        ],
-        "depts": [
-          "产品部"
-        ],
-        "master": "葛华阳",
         "labels": [],
         "admin": false
       },
@@ -123524,20 +123577,6 @@
         "admin": false
       },
       {
-        "name": "王萌",
-        "userId": "17925475993321206",
-        "top": "电商运营部",
-        "tops": [
-          "电商运营部"
-        ],
-        "depts": [
-          "素材组"
-        ],
-        "master": "钱林阳",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "李岩",
         "userId": "3035422408843547",
         "top": "创新项目部",
@@ -123580,20 +123619,6 @@
         "admin": false
       },
       {
-        "name": "薛灵芝",
-        "userId": "17954861738089862",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部"
-        ],
-        "depts": [
-          "盛视"
-        ],
-        "master": "高营",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "钱映烨",
         "userId": "125129286837419833",
         "top": "创新项目部",
@@ -123604,20 +123629,6 @@
           "盛视"
         ],
         "master": "高营",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "刘倩01",
-        "userId": "011607464249672017",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部"
-        ],
-        "depts": [
-          "推广引流组"
-        ],
-        "master": "罗祥磊",
         "labels": [],
         "admin": false
       },
@@ -123708,8 +123719,8 @@
         "admin": false
       },
       {
-        "name": "李雪",
-        "userId": "2224315017858460",
+        "name": "郭宵宵",
+        "userId": "031220683536405325",
         "top": "组织效能中心",
         "tops": [
           "组织效能中心"
@@ -123722,8 +123733,8 @@
         "admin": false
       },
       {
-        "name": "童佩佩",
-        "userId": "17919427277453327",
+        "name": "李雪",
+        "userId": "2224315017858460",
         "top": "组织效能中心",
         "tops": [
           "组织效能中心"
@@ -123744,22 +123755,6 @@
         ],
         "depts": [
           "萌宠组"
-        ],
-        "master": "马欢",
-        "labels": [
-          "主管"
-        ],
-        "admin": false
-      },
-      {
-        "name": "王建飞",
-        "userId": "015662065129218287",
-        "top": "组织效能中心",
-        "tops": [
-          "组织效能中心"
-        ],
-        "depts": [
-          "技术组"
         ],
         "master": "马欢",
         "labels": [
@@ -123810,6 +123805,20 @@
         "admin": false
       },
       {
+        "name": "张烁硕",
+        "userId": "01155061140824327892",
+        "top": "电商运营部",
+        "tops": [
+          "电商运营部"
+        ],
+        "depts": [
+          "电商客服组"
+        ],
+        "master": "柴冠华",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "李军锋",
         "userId": "103566194626100382",
         "top": "组织效能中心",
@@ -123824,16 +123833,16 @@
         "admin": false
       },
       {
-        "name": "宋洋洋",
-        "userId": "372132494123414315",
-        "top": "组织效能中心",
+        "name": "王德晓",
+        "userId": "17935847339816028",
+        "top": "创新项目部",
         "tops": [
-          "组织效能中心"
+          "创新项目部"
         ],
         "depts": [
-          "技术组"
+          "推广引流组"
         ],
-        "master": "王建飞",
+        "master": "罗祥磊",
         "labels": [],
         "admin": false
       },
@@ -123880,22 +123889,22 @@
         "admin": false
       },
       {
-        "name": "赵梦瑶01",
-        "userId": "251230636435660997",
-        "top": "组织效能中心",
+        "name": "张晟煊",
+        "userId": "03284765460724243691",
+        "top": "供应链管理中心",
         "tops": [
-          "组织效能中心"
+          "供应链管理中心"
         ],
         "depts": [
-          "财务组"
+          "产品部"
         ],
-        "master": "郭家杞",
+        "master": "葛华阳",
         "labels": [],
         "admin": false
       },
       {
-        "name": "张晟煊",
-        "userId": "03284765460724243691",
+        "name": "马琰",
+        "userId": "04641729021255236",
         "top": "供应链管理中心",
         "tops": [
           "供应链管理中心"
@@ -123922,20 +123931,6 @@
         "admin": false
       },
       {
-        "name": "小达",
-        "userId": "035311006436767375",
-        "top": "组织效能中心",
-        "tops": [
-          "组织效能中心"
-        ],
-        "depts": [
-          "萌宠组"
-        ],
-        "master": "六六",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "樊红玉",
         "userId": "06615031081223742",
         "top": "组织效能中心",
@@ -123946,20 +123941,6 @@
           "财务组"
         ],
         "master": "",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "顾萧丹",
-        "userId": "17951398320802700",
-        "top": "组织效能中心",
-        "tops": [
-          "组织效能中心"
-        ],
-        "depts": [
-          "财务组"
-        ],
-        "master": "郭家杞",
         "labels": [],
         "admin": false
       },
@@ -124009,16 +123990,44 @@
         "admin": true
       },
       {
-        "name": "张志岩",
-        "userId": "17947943178586614",
-        "top": "供应链管理中心",
+        "name": "王萌",
+        "userId": "17925475993321206",
+        "top": "电商运营部",
         "tops": [
-          "供应链管理中心"
+          "电商运营部"
         ],
         "depts": [
-          "品牌部"
+          "素材组"
         ],
-        "master": "何佳倚",
+        "master": "钱林阳",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "薛灵芝",
+        "userId": "17954861738089862",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "盛视"
+        ],
+        "master": "高营",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "刘倩01",
+        "userId": "011607464249672017",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "推广引流组"
+        ],
+        "master": "罗祥磊",
         "labels": [],
         "admin": false
       },
@@ -124137,6 +124146,20 @@
         "admin": false
       },
       {
+        "name": "童佩佩",
+        "userId": "17919427277453327",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "财务组"
+        ],
+        "master": "郭家杞",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "包子",
         "userId": "0353111827401546666641",
         "top": "组织效能中心",
@@ -124165,20 +124188,6 @@
         "admin": false
       },
       {
-        "name": "沈雪妮",
-        "userId": "444130371427921036",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物二组"
-        ],
-        "master": "王雪娅",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "张千姿",
         "userId": "1793930454085872",
         "top": "绒光_Elite事业部",
@@ -124190,6 +124199,22 @@
         ],
         "master": "王雪娅",
         "labels": [],
+        "admin": false
+      },
+      {
+        "name": "王建飞",
+        "userId": "015662065129218287",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "技术组"
+        ],
+        "master": "马欢",
+        "labels": [
+          "主管"
+        ],
         "admin": false
       },
       {
@@ -124217,6 +124242,20 @@
           "远航_搞钱天团"
         ],
         "master": "吴自齐",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "宋洋洋",
+        "userId": "372132494123414315",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "技术组"
+        ],
+        "master": "王建飞",
         "labels": [],
         "admin": false
       },
@@ -124263,16 +124302,16 @@
         "admin": false
       },
       {
-        "name": "朱叶杰",
-        "userId": "352263522926079531",
-        "top": "绒光_Elite事业部",
+        "name": "赵梦瑶01",
+        "userId": "251230636435660997",
+        "top": "组织效能中心",
         "tops": [
-          "绒光_Elite事业部"
+          "组织效能中心"
         ],
         "depts": [
-          "宠物一组"
+          "财务组"
         ],
-        "master": "王雪娅",
+        "master": "郭家杞",
         "labels": [],
         "admin": false
       },
@@ -124299,20 +124338,6 @@
         ],
         "depts": [
           "宠物一组"
-        ],
-        "master": "王雪娅",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "赖佳",
-        "userId": "58342659251141981",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "百货二组"
         ],
         "master": "王雪娅",
         "labels": [],
@@ -124347,6 +124372,20 @@
         "admin": false
       },
       {
+        "name": "小达",
+        "userId": "035311006436767375",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "萌宠组"
+        ],
+        "master": "六六",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "李然",
         "userId": "013339175250848808",
         "top": "双启",
@@ -124360,6 +124399,20 @@
         "labels": [
           "主管"
         ],
+        "admin": false
+      },
+      {
+        "name": "顾萧丹",
+        "userId": "17951398320802700",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "财务组"
+        ],
+        "master": "郭家杞",
+        "labels": [],
         "admin": false
       },
       {
@@ -124391,30 +124444,16 @@
         "admin": false
       },
       {
-        "name": "闫诗佳",
-        "userId": "17917706289605306",
-        "top": "绒光_Elite事业部",
+        "name": "张志岩",
+        "userId": "17947943178586614",
+        "top": "供应链管理中心",
         "tops": [
-          "绒光_Elite事业部"
+          "供应链管理中心"
         ],
         "depts": [
-          "宠物二组"
+          "品牌部"
         ],
-        "master": "王雪娅",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "黄鹏倩",
-        "userId": "17944486779614984",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物一组"
-        ],
-        "master": "高营",
+        "master": "何佳倚",
         "labels": [],
         "admin": false
       },
@@ -124435,20 +124474,6 @@
         "admin": false
       },
       {
-        "name": "马赛赛",
-        "userId": "01343722636839148236",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "百货一组"
-        ],
-        "master": "王雪娅",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "王琳惠",
         "userId": "502354190629372376",
         "top": "供应链管理中心",
@@ -124459,20 +124484,6 @@
           "产品部"
         ],
         "master": "葛华阳",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "冯蔺城",
-        "userId": "481365522521175235",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物一组"
-        ],
-        "master": "高营",
         "labels": [],
         "admin": false
       },
@@ -124519,20 +124530,6 @@
         "admin": false
       },
       {
-        "name": "武璐婕",
-        "userId": "17947942517969101",
-        "top": "望辰_Crown事业部",
-        "tops": [
-          "望辰_Crown事业部"
-        ],
-        "depts": [
-          "一组"
-        ],
-        "master": "崔彤",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "张颖柯",
         "userId": "362266522024639801",
         "top": "绒光_Elite事业部",
@@ -124561,8 +124558,8 @@
         "admin": false
       },
       {
-        "name": "李依晨",
-        "userId": "160359365426072633",
+        "name": "韦向前",
+        "userId": "550508164338057666",
         "top": "绒光_Elite事业部",
         "tops": [
           "绒光_Elite事业部"
@@ -124575,16 +124572,16 @@
         "admin": false
       },
       {
-        "name": "韦向前",
-        "userId": "550508164338057666",
+        "name": "沈雪妮",
+        "userId": "444130371427921036",
         "top": "绒光_Elite事业部",
         "tops": [
           "绒光_Elite事业部"
         ],
         "depts": [
-          "宠物一组"
+          "宠物二组"
         ],
-        "master": "韩晴",
+        "master": "王雪娅",
         "labels": [],
         "admin": false
       },
@@ -124645,6 +124642,20 @@
         "admin": false
       },
       {
+        "name": "朱叶杰",
+        "userId": "352263522926079531",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "宠物一组"
+        ],
+        "master": "王雪娅",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "董戈",
         "userId": "17912517929791482",
         "top": "绒光_Elite事业部",
@@ -124654,21 +124665,7 @@
         "depts": [
           "宠物二组"
         ],
-        "master": "李秀琦",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "张紫怡",
-        "userId": "17918562856873100",
-        "top": "望辰_Crown事业部",
-        "tops": [
-          "望辰_Crown事业部"
-        ],
-        "depts": [
-          "一组"
-        ],
-        "master": "崔彤",
+        "master": "韩晴",
         "labels": [],
         "admin": false
       },
@@ -124683,6 +124680,20 @@
           "宠物二组"
         ],
         "master": "韩晴",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "赖佳",
+        "userId": "58342659251141981",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "百货二组"
+        ],
+        "master": "王雪娅",
         "labels": [],
         "admin": false
       },
@@ -124715,20 +124726,6 @@
         "admin": false
       },
       {
-        "name": "王岩岩",
-        "userId": "17931524492129806",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物三组"
-        ],
-        "master": "韩晴",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "于鹏展",
         "userId": "510306666120605684",
         "top": "绒光_Elite事业部",
@@ -124743,14 +124740,14 @@
         "admin": false
       },
       {
-        "name": "翁欣茹",
-        "userId": "17947943812407571",
+        "name": "许俊俊",
+        "userId": "1795571719504278",
         "top": "绒光_Elite事业部",
         "tops": [
           "绒光_Elite事业部"
         ],
         "depts": [
-          "宠物三组"
+          "宠物四组"
         ],
         "master": "高营",
         "labels": [],
@@ -124799,20 +124796,6 @@
         "admin": false
       },
       {
-        "name": "陈硕佳",
-        "userId": "17923748951494549",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物二组"
-        ],
-        "master": "王雪娅",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "陈文广",
         "userId": "01614657126837801504",
         "top": "绒光_Elite事业部",
@@ -124841,6 +124824,34 @@
         "admin": false
       },
       {
+        "name": "闫诗佳",
+        "userId": "17917706289605306",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "宠物二组"
+        ],
+        "master": "王雪娅",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "黄鹏倩",
+        "userId": "17944486779614984",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "宠物一组"
+        ],
+        "master": "高营",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "王典典",
         "userId": "423819082529092811",
         "top": "绒光_Elite事业部",
@@ -124851,6 +124862,20 @@
           "宠物二组"
         ],
         "master": "韩晴",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "马赛赛",
+        "userId": "01343722636839148236",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "百货一组"
+        ],
+        "master": "王雪娅",
         "labels": [],
         "admin": false
       },
@@ -124869,36 +124894,22 @@
         "admin": false
       },
       {
-        "name": "张楠",
-        "userId": "2121241559781888",
+        "name": "冯蔺城",
+        "userId": "481365522521175235",
         "top": "绒光_Elite事业部",
         "tops": [
           "绒光_Elite事业部"
         ],
         "depts": [
-          "宠物二组"
-        ],
-        "master": "李秀琦",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "王常红",
-        "userId": "04072616301829205557",
-        "top": "绒光_Elite事业部",
-        "tops": [
-          "绒光_Elite事业部"
-        ],
-        "depts": [
-          "宠物三组"
+          "宠物一组"
         ],
         "master": "高营",
         "labels": [],
         "admin": false
       },
       {
-        "name": "胡宵雪",
-        "userId": "322919214532472694",
+        "name": "王常红",
+        "userId": "04072616301829205557",
         "top": "绒光_Elite事业部",
         "tops": [
           "绒光_Elite事业部"
@@ -124967,16 +124978,16 @@
         "admin": false
       },
       {
-        "name": "李恩熙",
-        "userId": "17912518266435202",
+        "name": "武璐婕",
+        "userId": "17947942517969101",
         "top": "望辰_Crown事业部",
         "tops": [
           "望辰_Crown事业部"
         ],
         "depts": [
-          "四组"
+          "一组"
         ],
-        "master": "毛静萱",
+        "master": "崔彤",
         "labels": [],
         "admin": false
       },
@@ -124995,16 +125006,16 @@
         "admin": false
       },
       {
-        "name": "张文慧",
-        "userId": "553548572424232928",
-        "top": "望辰_Crown事业部",
+        "name": "李依晨",
+        "userId": "160359365426072633",
+        "top": "绒光_Elite事业部",
         "tops": [
-          "望辰_Crown事业部"
+          "绒光_Elite事业部"
         ],
         "depts": [
-          "三组"
+          "宠物一组"
         ],
-        "master": "毛静萱",
+        "master": "韩晴",
         "labels": [],
         "admin": false
       },
@@ -125093,14 +125104,14 @@
         "admin": false
       },
       {
-        "name": "闫萌",
-        "userId": "17947940916436504",
+        "name": "张紫怡",
+        "userId": "17918562856873100",
         "top": "望辰_Crown事业部",
         "tops": [
           "望辰_Crown事业部"
         ],
         "depts": [
-          "四组"
+          "一组"
         ],
         "master": "崔彤",
         "labels": [],
@@ -125117,20 +125128,6 @@
           "二组"
         ],
         "master": "王雨馨",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "董庆云",
-        "userId": "17956580189379639",
-        "top": "望辰_Crown事业部",
-        "tops": [
-          "望辰_Crown事业部"
-        ],
-        "depts": [
-          "三组"
-        ],
-        "master": "崔彤",
         "labels": [],
         "admin": false
       },
@@ -125163,6 +125160,20 @@
         "admin": false
       },
       {
+        "name": "王岩岩",
+        "userId": "17931524492129806",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "宠物三组"
+        ],
+        "master": "韩晴",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "冯文露",
         "userId": "431707283020939898",
         "top": "望辰_Crown事业部",
@@ -125187,6 +125198,20 @@
           "二组"
         ],
         "master": "王雨馨",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "翁欣茹",
+        "userId": "17947943812407571",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "宠物三组"
+        ],
+        "master": "高营",
         "labels": [],
         "admin": false
       },
@@ -125247,34 +125272,6 @@
         "admin": false
       },
       {
-        "name": "孔晓钰",
-        "userId": "364669190923318289",
-        "top": "望辰_Crown事业部",
-        "tops": [
-          "望辰_Crown事业部"
-        ],
-        "depts": [
-          "三组"
-        ],
-        "master": "崔彤",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "翟佳琪",
-        "userId": "426846614632118582",
-        "top": "望辰_Crown事业部",
-        "tops": [
-          "望辰_Crown事业部"
-        ],
-        "depts": [
-          "二组"
-        ],
-        "master": "崔彤",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "周慧慧",
         "userId": "335546241321563208",
         "top": "绒光_Elite事业部",
@@ -125317,16 +125314,30 @@
         "admin": false
       },
       {
-        "name": "高诗雅",
-        "userId": "1791769839548863",
-        "top": "创新项目部",
+        "name": "张楠",
+        "userId": "2121241559781888",
+        "top": "绒光_Elite事业部",
         "tops": [
-          "创新项目部"
+          "绒光_Elite事业部"
         ],
         "depts": [
-          "宠物一组"
+          "宠物二组"
         ],
-        "master": "陈华锋",
+        "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "胡宵雪",
+        "userId": "322919214532472694",
+        "top": "绒光_Elite事业部",
+        "tops": [
+          "绒光_Elite事业部"
+        ],
+        "depts": [
+          "宠物三组"
+        ],
+        "master": "高营",
         "labels": [],
         "admin": false
       },
@@ -125373,6 +125384,20 @@
         "admin": false
       },
       {
+        "name": "李恩熙",
+        "userId": "17912518266435202",
+        "top": "望辰_Crown事业部",
+        "tops": [
+          "望辰_Crown事业部"
+        ],
+        "depts": [
+          "四组"
+        ],
+        "master": "毛静萱",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "张梦蝶",
         "userId": "01323255212624267440",
         "top": "望辰_Crown事业部",
@@ -125381,6 +125406,20 @@
         ],
         "depts": [
           "二组"
+        ],
+        "master": "毛静萱",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "张文慧",
+        "userId": "553548572424232928",
+        "top": "望辰_Crown事业部",
+        "tops": [
+          "望辰_Crown事业部"
+        ],
+        "depts": [
+          "三组"
         ],
         "master": "毛静萱",
         "labels": [],
@@ -125399,51 +125438,6 @@
         "master": "陈华锋",
         "labels": [],
         "admin": false
-      },
-      {
-        "name": "熊东洋",
-        "userId": "01096912212228580217",
-        "top": "双启",
-        "tops": [
-          "双启"
-        ],
-        "depts": [
-          "二组"
-        ],
-        "master": "刘安定",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "任思伟",
-        "userId": "17935847658862986",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部"
-        ],
-        "depts": [
-          "康元二部"
-        ],
-        "master": "余永强",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "许志远",
-        "userId": "284340610835170461",
-        "top": "组织效能中心",
-        "tops": [
-          "组织效能中心"
-        ],
-        "depts": [
-          "HRBP组"
-        ],
-        "master": "胡家硕",
-        "labels": [
-          "主管",
-          "子管理员"
-        ],
-        "admin": true
       },
       {
         "name": "郑怡茹",
@@ -125488,6 +125482,20 @@
         "admin": false
       },
       {
+        "name": "闫萌",
+        "userId": "17947940916436504",
+        "top": "望辰_Crown事业部",
+        "tops": [
+          "望辰_Crown事业部"
+        ],
+        "depts": [
+          "四组"
+        ],
+        "master": "崔彤",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "宋梦研",
         "userId": "17945352577543818",
         "top": "望辰_Crown事业部",
@@ -125516,30 +125524,16 @@
         "admin": false
       },
       {
-        "name": "史甜笑",
-        "userId": "17932389185003998",
-        "top": "创新项目部",
+        "name": "董庆云",
+        "userId": "17956580189379639",
+        "top": "望辰_Crown事业部",
         "tops": [
-          "创新项目部"
+          "望辰_Crown事业部"
         ],
         "depts": [
-          "宠物二组"
+          "三组"
         ],
-        "master": "陈华锋",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "尤松",
-        "userId": "17956580663613192",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部"
-        ],
-        "depts": [
-          "康元二部"
-        ],
-        "master": "王乐乐",
+        "master": "崔彤",
         "labels": [],
         "admin": false
       },
@@ -125609,7 +125603,7 @@
         "depts": [
           "康元二部"
         ],
-        "master": "王乐乐",
+        "master": "余永强",
         "labels": [],
         "admin": false
       },
@@ -125628,8 +125622,36 @@
         "admin": false
       },
       {
+        "name": "孔晓钰",
+        "userId": "364669190923318289",
+        "top": "望辰_Crown事业部",
+        "tops": [
+          "望辰_Crown事业部"
+        ],
+        "depts": [
+          "三组"
+        ],
+        "master": "崔彤",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "王苗苗",
         "userId": "01220946691329497259",
+        "top": "望辰_Crown事业部",
+        "tops": [
+          "望辰_Crown事业部"
+        ],
+        "depts": [
+          "二组"
+        ],
+        "master": "崔彤",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "翟佳琪",
+        "userId": "426846614632118582",
         "top": "望辰_Crown事业部",
         "tops": [
           "望辰_Crown事业部"
@@ -125656,20 +125678,6 @@
         "admin": false
       },
       {
-        "name": "吕旭敏",
-        "userId": "17944486116712166",
-        "top": "创新项目部",
-        "tops": [
-          "创新项目部"
-        ],
-        "depts": [
-          "宠物二组"
-        ],
-        "master": "陈华锋",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "殷嘉蕾",
         "userId": "17915110883856875",
         "top": "创新项目部",
@@ -125684,16 +125692,16 @@
         "admin": false
       },
       {
-        "name": "余永强",
-        "userId": "17931523209952947",
+        "name": "高诗雅",
+        "userId": "1791769839548863",
         "top": "创新项目部",
         "tops": [
           "创新项目部"
         ],
         "depts": [
-          "康元二部"
+          "宠物一组"
         ],
-        "master": "王乐乐",
+        "master": "陈华锋",
         "labels": [],
         "admin": false
       },
@@ -125833,23 +125841,54 @@
         "depts": [
           "康盈一部"
         ],
-        "master": "王乐乐",
+        "master": "宋阿芳",
         "labels": [],
         "admin": false
       },
       {
-        "name": "祁俊恒",
-        "userId": "450528665530488265",
+        "name": "熊东洋",
+        "userId": "01096912212228580217",
         "top": "双启",
         "tops": [
           "双启"
         ],
         "depts": [
-          "一组"
+          "二组"
         ],
-        "master": "李秀琦",
+        "master": "刘安定",
         "labels": [],
         "admin": false
+      },
+      {
+        "name": "任思伟",
+        "userId": "17935847658862986",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "康元二部"
+        ],
+        "master": "余永强",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "许志远",
+        "userId": "284340610835170461",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "HRBP组"
+        ],
+        "master": "胡家硕",
+        "labels": [
+          "主管",
+          "子管理员"
+        ],
+        "admin": true
       },
       {
         "name": "李浩勇",
@@ -125880,30 +125919,16 @@
         "admin": false
       },
       {
-        "name": "张博涵",
-        "userId": "282766631524091835",
-        "top": "组织效能中心",
+        "name": "史甜笑",
+        "userId": "17932389185003998",
+        "top": "创新项目部",
         "tops": [
-          "组织效能中心"
+          "创新项目部"
         ],
         "depts": [
-          "行政组"
+          "宠物二组"
         ],
-        "master": "胡家硕",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "杨璟",
-        "userId": "17929797766537398",
-        "top": "渠道运营部",
-        "tops": [
-          "渠道运营部"
-        ],
-        "depts": [
-          "商务组"
-        ],
-        "master": "王雨馨",
+        "master": "陈华锋",
         "labels": [],
         "admin": false
       },
@@ -125917,21 +125942,7 @@
         "depts": [
           "康盈一部"
         ],
-        "master": "王乐乐",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "刘孜",
-        "userId": "040139473041674884",
-        "top": "双启",
-        "tops": [
-          "双启"
-        ],
-        "depts": [
-          "一组"
-        ],
-        "master": "李秀琦",
+        "master": "宋阿芳",
         "labels": [],
         "admin": false
       },
@@ -125992,6 +126003,20 @@
         "admin": false
       },
       {
+        "name": "尤松",
+        "userId": "17956580663613192",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "康元二部"
+        ],
+        "master": "余永强",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "付一鸣",
         "userId": "391258115320056315",
         "top": "渠道运营部",
@@ -126014,20 +126039,6 @@
         ],
         "depts": [
           "四组"
-        ],
-        "master": "李秀琦",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "陈甜",
-        "userId": "0261466368171222612",
-        "top": "双启",
-        "tops": [
-          "双启"
-        ],
-        "depts": [
-          "二组"
         ],
         "master": "李秀琦",
         "labels": [],
@@ -126062,20 +126073,6 @@
         "admin": false
       },
       {
-        "name": "常学林",
-        "userId": "17923748916806336",
-        "top": "双启",
-        "tops": [
-          "双启"
-        ],
-        "depts": [
-          "三组"
-        ],
-        "master": "李秀琦",
-        "labels": [],
-        "admin": false
-      },
-      {
         "name": "路正阳",
         "userId": "046229054435808607",
         "top": "渠道运营部",
@@ -126086,6 +126083,20 @@
           "带货组"
         ],
         "master": "付一鸣",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "吕旭敏",
+        "userId": "17944486116712166",
+        "top": "创新项目部",
+        "tops": [
+          "创新项目部"
+        ],
+        "depts": [
+          "宠物二组"
+        ],
+        "master": "陈华锋",
         "labels": [],
         "admin": false
       },
@@ -126127,7 +126138,7 @@
         "depts": [
           "康盈一部"
         ],
-        "master": "王乐乐",
+        "master": "宋阿芳",
         "labels": [],
         "admin": false
       },
@@ -126146,16 +126157,16 @@
         "admin": false
       },
       {
-        "name": "唐嘉航",
-        "userId": "04045217400721642833",
-        "top": "双启",
+        "name": "余永强",
+        "userId": "17931523209952947",
+        "top": "创新项目部",
         "tops": [
-          "双启"
+          "创新项目部"
         ],
         "depts": [
-          "一组"
+          "康元二部"
         ],
-        "master": "李秀琦",
+        "master": "王乐乐",
         "labels": [],
         "admin": false
       },
@@ -126174,30 +126185,16 @@
         "admin": false
       },
       {
-        "name": "潘煦哲",
-        "userId": "17953987317874191",
-        "top": "渠道运营部",
+        "name": "陈甜",
+        "userId": "0261466368171222612",
+        "top": "双启",
         "tops": [
-          "渠道运营部"
+          "双启"
         ],
         "depts": [
-          "商务组"
+          "二组"
         ],
-        "master": "王雨馨",
-        "labels": [],
-        "admin": false
-      },
-      {
-        "name": "刘浩洋",
-        "userId": "5254403721092570",
-        "top": "渠道运营部",
-        "tops": [
-          "渠道运营部"
-        ],
-        "depts": [
-          "商务组"
-        ],
-        "master": "王雨馨",
+        "master": "李秀琦",
         "labels": [],
         "admin": false
       },
@@ -126248,6 +126245,20 @@
         "admin": false
       },
       {
+        "name": "常学林",
+        "userId": "17923748916806336",
+        "top": "双启",
+        "tops": [
+          "双启"
+        ],
+        "depts": [
+          "三组"
+        ],
+        "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
         "name": "刘韬",
         "userId": "17937572229636134",
         "top": "渠道运营部",
@@ -126287,7 +126298,7 @@
         "depts": [
           "商务组"
         ],
-        "master": "王雨馨",
+        "master": "刘浩洋",
         "labels": [],
         "admin": false
       },
@@ -126302,6 +126313,104 @@
           "行政组"
         ],
         "master": "胡家硕",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "祁俊恒",
+        "userId": "450528665530488265",
+        "top": "双启",
+        "tops": [
+          "双启"
+        ],
+        "depts": [
+          "一组"
+        ],
+        "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "潘煦哲",
+        "userId": "17953987317874191",
+        "top": "渠道运营部",
+        "tops": [
+          "渠道运营部"
+        ],
+        "depts": [
+          "商务组"
+        ],
+        "master": "刘浩洋",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "刘浩洋",
+        "userId": "5254403721092570",
+        "top": "渠道运营部",
+        "tops": [
+          "渠道运营部"
+        ],
+        "depts": [
+          "商务组"
+        ],
+        "master": "王雨馨",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "张博涵",
+        "userId": "282766631524091835",
+        "top": "组织效能中心",
+        "tops": [
+          "组织效能中心"
+        ],
+        "depts": [
+          "行政组"
+        ],
+        "master": "胡家硕",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "杨璟",
+        "userId": "17929797766537398",
+        "top": "渠道运营部",
+        "tops": [
+          "渠道运营部"
+        ],
+        "depts": [
+          "商务组"
+        ],
+        "master": "刘浩洋",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "刘孜",
+        "userId": "040139473041674884",
+        "top": "双启",
+        "tops": [
+          "双启"
+        ],
+        "depts": [
+          "一组"
+        ],
+        "master": "李秀琦",
+        "labels": [],
+        "admin": false
+      },
+      {
+        "name": "唐嘉航",
+        "userId": "04045217400721642833",
+        "top": "双启",
+        "tops": [
+          "双启"
+        ],
+        "depts": [
+          "一组"
+        ],
+        "master": "李秀琦",
         "labels": [],
         "admin": false
       }
@@ -127115,12 +127224,12 @@
       }
     ],
     "stat": {
-      "user_count": 279,
+      "user_count": 286,
       "dept_count": 100,
       "level1_count": 10,
       "role_count": 26,
       "admin_count": 9,
-      "with_master": 271,
+      "with_master": 278,
       "no_master_count": 8,
       "no_master": [
         "马欢",
@@ -127135,11 +127244,11 @@
       "by_top": {
         "绒光_Elite事业部": 54,
         "望辰_Crown事业部": 49,
-        "新星训练营": 44,
-        "创新项目部": 38,
-        "组织效能中心": 32,
-        "双启": 26,
-        "渠道运营部": 14,
+        "新星训练营": 48,
+        "组织效能中心": 35,
+        "创新项目部": 35,
+        "双启": 27,
+        "渠道运营部": 16,
         "供应链管理中心": 13,
         "电商运营部": 8,
         "(未挂靠)": 1
@@ -127150,7 +127259,7 @@
         "主管理员": 3
       }
     },
-    "src": "钉钉通讯录（全公司在职 279 人 / 100 部门 / 26 角色）"
+    "src": "钉钉通讯录（全公司在职 286 人 / 100 部门 / 26 角色）"
   },
   "recruit_demand": {
     "rows": [
@@ -162388,11 +162497,11 @@
     "src": "需求总表（sheet229）共 929 条需求台账"
   },
   "org_xcheck": {
-    "dingtalk_count": 279,
+    "dingtalk_count": 286,
     "humingce_active_count": 386,
-    "both_count": 267,
-    "dingtalk_only_count": 12,
-    "humingce_only_count": 119,
+    "both_count": 272,
+    "dingtalk_only_count": 14,
+    "humingce_only_count": 114,
     "dingtalk_only": [
       "六六",
       "包子",
@@ -162402,10 +162511,12 @@
       "尧婕",
       "张旭辉",
       "李军锋",
+      "杜宇涵",
+      "杨淑焕01",
+      "梁旭",
       "樊红玉",
       "罗祥磊",
-      "肉肉",
-      "陈硕佳"
+      "肉肉"
     ],
     "humingce_only": [
       "丁梦璐",
@@ -162417,7 +162528,7 @@
       "刘志远",
       "刘慧聪",
       "刘晓颖",
-      "刘飞燕",
+      "刘若彤",
       "单志军",
       "原桠栋",
       "吴俊豪",
@@ -162428,7 +162539,6 @@
       "姜梦欣",
       "姜梦霞",
       "孔昆明",
-      "孙家强",
       "孟小蒙",
       "孟祥晗",
       "尚晓静",
@@ -162453,7 +162563,6 @@
       "李想01",
       "李晓乐",
       "李晓兰",
-      "李晴",
       "李梅",
       "李梦珂",
       "李正阳",
@@ -162465,10 +162574,8 @@
       "李雨桐",
       "李雨薇",
       "李雪灵",
-      "李静雯",
       "杨仰佳",
       "杨晨佳",
-      "杨浩东",
       "杨煜博",
       "杨菲菲",
       "柴鑫雅",
@@ -162479,7 +162586,6 @@
       "满慧",
       "熊鹰",
       "王佑",
-      "王培又",
       "王文强",
       "王权威",
       "王柯元",
@@ -162610,14 +162716,14 @@
         "humingce_top": "望辰-Crown事业部"
       },
       {
-        "name": "刘若彤",
-        "dingtalk_top": "新星训练营",
-        "humingce_top": "绒光-Elite事业部"
-      },
-      {
         "name": "刘雨馨",
         "dingtalk_top": "新星训练营",
         "humingce_top": "望辰-Crown事业部"
+      },
+      {
+        "name": "刘飞燕",
+        "dingtalk_top": "新星训练营",
+        "humingce_top": "双启"
       },
       {
         "name": "单雨欣",
@@ -162653,6 +162759,11 @@
         "name": "孔晓钰",
         "dingtalk_top": "望辰_Crown事业部",
         "humingce_top": "望辰-Crown事业部"
+      },
+      {
+        "name": "孙家强",
+        "dingtalk_top": "新星训练营",
+        "humingce_top": "绒光-Elite事业部"
       },
       {
         "name": "孙纪元",
@@ -162803,11 +162914,6 @@
         "name": "朱叶杰",
         "dingtalk_top": "绒光_Elite事业部",
         "humingce_top": "绒光-Elite事业部"
-      },
-      {
-        "name": "朱思雨",
-        "dingtalk_top": "新星训练营",
-        "humingce_top": "组织效能中心"
       },
       {
         "name": "朱雅琪",
@@ -166566,7 +166672,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-07 18:13:45",
+      "generated_at": "2026-12-08 10:41:02",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -167234,7 +167340,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-07 18:13:57"
+      "generated_at": "2026-12-08 10:41:38"
     },
     "by_dept": {
       "一部": {
@@ -167495,7 +167601,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-07 18:13:57"
+      "generated_at": "2026-12-08 10:41:38"
     },
     "monthly": [
       {
@@ -170477,13 +170583,13 @@
     }
   ],
   "warn_pack": {
-    "asof": "2026-12-07",
+    "asof": "2026-12-08",
     "month": "2026-12",
     "progress": {
-      "dom": 7,
+      "dom": 8,
       "dim": 31,
-      "ratio": 22.6,
-      "left": 24
+      "ratio": 25.8,
+      "left": 23
     },
     "thresholds": {
       "r1_rel_pp": -10.0,
@@ -170501,8 +170607,8 @@
     "summary": {
       "cards": 6,
       "bp_objects": 4,
-      "mgr_objects": 6,
-      "objects": 10,
+      "mgr_objects": 10,
+      "objects": 14,
       "bp_rules": [
         "R1",
         "R4",
@@ -170514,10 +170620,10 @@
         "tgt": 2720000.0,
         "act": 388761.03,
         "rate": 14.29,
-        "prog": 22.58,
-        "dev_pp": -8.29,
+        "prog": 25.81,
+        "dev_pp": -11.52,
         "gap": 2331238.97,
-        "need_day": 97134.96
+        "need_day": 101358.22
       },
       "depts": [
         {
@@ -170525,43 +170631,43 @@
           "tgt": 840000.0,
           "act": 162254.83,
           "rate": 19.32,
-          "prog": 22.58,
-          "dev_pp": -3.26,
+          "prog": 25.81,
+          "dev_pp": -6.49,
           "gap": 677745.17,
-          "need_day": 28239.38,
-          "rel_pp": 5.71
+          "need_day": 29467.18,
+          "rel_pp": 5.7
         },
         {
           "dept": "二部",
           "tgt": 920000.0,
           "act": 118201.86,
           "rate": 12.85,
-          "prog": 22.58,
-          "dev_pp": -9.73,
+          "prog": 25.81,
+          "dev_pp": -12.96,
           "gap": 801798.14,
-          "need_day": 33408.26,
-          "rel_pp": -0.76
+          "need_day": 34860.79,
+          "rel_pp": -0.77
         },
         {
           "dept": "六部",
           "tgt": 280000.0,
           "act": 24909.26,
           "rate": 8.9,
-          "prog": 22.58,
-          "dev_pp": -13.68,
+          "prog": 25.81,
+          "dev_pp": -16.91,
           "gap": 255090.74,
-          "need_day": 10628.78,
-          "rel_pp": -4.71
+          "need_day": 11090.9,
+          "rel_pp": -4.72
         },
         {
           "dept": "七部",
           "tgt": 530000.0,
           "act": 80199.42,
           "rate": 15.13,
-          "prog": 22.58,
-          "dev_pp": -7.45,
+          "prog": 25.81,
+          "dev_pp": -10.67,
           "gap": 449800.58,
-          "need_day": 18741.69,
+          "need_day": 19556.55,
           "rel_pp": 1.52
         },
         {
@@ -170569,13 +170675,13 @@
           "tgt": 150000.0,
           "act": 3195.66,
           "rate": 2.13,
-          "prog": 22.58,
-          "dev_pp": -20.45,
+          "prog": 25.81,
+          "dev_pp": -23.68,
           "gap": 146804.34,
-          "need_day": 6116.85,
-          "rel_pp": -11.48,
+          "need_day": 6382.8,
+          "rel_pp": -11.49,
           "owner": "BP",
-          "action": "带缺口与需日均数据找部门负责人对一次剩余 24 天的抢收方案；若缺口靠人补，同步启动补编/调品"
+          "action": "带缺口与需日均数据找部门负责人对一次剩余 23 天的抢收方案；若缺口靠人补，同步启动补编/调品"
         }
       ],
       "hit": [
@@ -170584,13 +170690,13 @@
           "tgt": 150000.0,
           "act": 3195.66,
           "rate": 2.13,
-          "prog": 22.58,
-          "dev_pp": -20.45,
+          "prog": 25.81,
+          "dev_pp": -23.68,
           "gap": 146804.34,
-          "need_day": 6116.85,
-          "rel_pp": -11.48,
+          "need_day": 6382.8,
+          "rel_pp": -11.49,
           "owner": "BP",
-          "action": "带缺口与需日均数据找部门负责人对一次剩余 24 天的抢收方案；若缺口靠人补，同步启动补编/调品"
+          "action": "带缺口与需日均数据找部门负责人对一次剩余 23 天的抢收方案；若缺口靠人补，同步启动补编/调品"
         }
       ]
     },
@@ -170672,12 +170778,29 @@
           "daily": "冬马漱口水",
           "group": "三组",
           "cur": 14094.39,
-          "prev": 30227.66,
-          "dev": -53.4,
+          "prev": 39829.04,
+          "dev": -64.6,
           "gtgt": 250000.0,
           "gtgt_merged": [],
           "gtgt_miss": [],
-          "loss": 16133.27,
+          "loss": 25734.65,
+          "owner": "MGR",
+          "action": "交组长核实下滑原因（选题/投放/账号），BP 只需旁证"
+        },
+        {
+          "dept": "二部",
+          "product": "虎太郎生骨肉猫粮（43%蛋白）",
+          "daily": "虎太郎生骨肉猫粮",
+          "group": "一组",
+          "cur": 33367.26,
+          "prev": 51356.28,
+          "dev": -35.0,
+          "gtgt": 530000.0,
+          "gtgt_merged": [
+            "一组+二组"
+          ],
+          "gtgt_miss": [],
+          "loss": 17989.02,
           "owner": "MGR",
           "action": "交组长核实下滑原因（选题/投放/账号），BP 只需旁证"
         },
@@ -170687,20 +170810,35 @@
           "daily": "冬马猫粮",
           "group": "二组",
           "cur": 22384.94,
-          "prev": 34244.13,
-          "dev": -34.6,
+          "prev": 38953.97,
+          "dev": -42.5,
           "gtgt": 250000.0,
           "gtgt_merged": [],
           "gtgt_miss": [],
-          "loss": 11859.19,
+          "loss": 16569.03,
+          "owner": "MGR",
+          "action": "交组长核实下滑原因（选题/投放/账号），BP 只需旁证"
+        },
+        {
+          "dept": "六部",
+          "product": "映鹿猫粮",
+          "daily": "映鹿猫粮",
+          "group": "二组",
+          "cur": 23022.11,
+          "prev": 35591.02,
+          "dev": -35.3,
+          "gtgt": 210000.0,
+          "gtgt_merged": [],
+          "gtgt_miss": [],
+          "loss": 12568.91,
           "owner": "MGR",
           "action": "交组长核实下滑原因（选题/投放/账号），BP 只需旁证"
         }
       ],
       "cur_a": "2026-12-01",
-      "cur_b": "2026-12-07",
+      "cur_b": "2026-12-08",
       "prev_a": "2026-11-01",
-      "prev_b": "2026-11-06",
+      "prev_b": "2026-11-07",
       "gtgt_miss": 0
     },
     "r4": {
@@ -170711,11 +170849,33 @@
           "name": "李泽",
           "stage": "试用期",
           "last": "2026-11-15",
-          "days": 22,
+          "days": 23,
           "onboard": "2026-11-05",
           "high": true,
           "owner": "BP",
           "action": "超 21 天无爆文登记 → 转正节点前 BP 必须面谈确认能力与意愿，准备延期/淘汰预案"
+        },
+        {
+          "dept": "宠元气友组",
+          "name": "李浩勇",
+          "stage": "试用期",
+          "last": "2026-11-30",
+          "days": 8,
+          "onboard": "2026-07-02",
+          "high": false,
+          "owner": "MGR",
+          "action": "带教组长核查是否无选题/无账号/未带教，BP 下期复核"
+        },
+        {
+          "dept": "八部",
+          "name": "孙雅莉",
+          "stage": "试用期",
+          "last": "2026-11-30",
+          "days": 8,
+          "onboard": "2026-09-14",
+          "high": false,
+          "owner": "MGR",
+          "action": "带教组长核查是否无选题/无账号/未带教，BP 下期复核"
         }
       ],
       "never": [
@@ -170724,14 +170884,21 @@
           "name": "焦斗",
           "stage": "试用期",
           "onboard": "2026-10-26",
-          "days": 42
+          "days": 43
         },
         {
           "dept": "二部",
           "name": "翁欣茹",
           "stage": "试用期",
           "onboard": "2026-11-16",
-          "days": 21
+          "days": 22
+        },
+        {
+          "dept": "二部",
+          "name": "郭孝亮",
+          "stage": "试岗",
+          "onboard": "2026-11-23",
+          "days": 15
         }
       ],
       "fresh": [
@@ -170740,66 +170907,59 @@
           "name": "张丹丹",
           "stage": "试岗",
           "onboard": "2026-12-07",
-          "days": 0
+          "days": 1
         },
         {
           "dept": "七部",
           "name": "牛佳慧",
           "stage": "试岗",
           "onboard": "2026-12-03",
-          "days": 4
+          "days": 5
         },
         {
           "dept": "七部",
           "name": "王奥冉",
           "stage": "试岗",
           "onboard": "2026-12-04",
-          "days": 3
+          "days": 4
         },
         {
           "dept": "七部",
           "name": "赵涵瑞",
           "stage": "试岗",
           "onboard": "2026-12-02",
-          "days": 5
+          "days": 6
         },
         {
           "dept": "二部",
           "name": "丁佳旭",
           "stage": "试岗",
           "onboard": "2026-12-02",
-          "days": 5
+          "days": 6
         },
         {
           "dept": "二部",
           "name": "许俊俊",
           "stage": "试岗",
           "onboard": "2026-11-25",
-          "days": 12
-        },
-        {
-          "dept": "二部",
-          "name": "郭孝亮",
-          "stage": "试岗",
-          "onboard": "2026-11-23",
-          "days": 14
+          "days": 13
         },
         {
           "dept": "八部",
           "name": "吴玉绅",
           "stage": "试岗",
           "onboard": "2026-12-03",
-          "days": 4
+          "days": 5
         },
         {
           "dept": "八部",
           "name": "孙家强",
           "stage": "试岗",
           "onboard": "2026-12-07",
-          "days": 0
+          "days": 1
         }
       ],
-      "n_fresh": 9,
+      "n_fresh": 8,
       "name_via": [
         {
           "dept": "八部",
@@ -170807,7 +170967,7 @@
           "raw_name": "王静01",
           "matched": "王静",
           "last": "2026-12-06",
-          "days": 1
+          "days": 2
         }
       ],
       "n_high": 1
@@ -170996,7 +171156,7 @@
       "R1：三部 当月基础目标缺失，未判定",
       "R2：当月 MTD 人效按进度折算后与近 3 月均值比，无部门跌破 -25%（折算值属估算，月未收口会有偏差）",
       "R3：9 个主推品名与日业绩表在售产品名对不上（如品牌改名/新上架），未判定，不臆造归属",
-      "R4：2 名非转正人员在《X部积分表》里**从未有过**爆文登记记录，因花名册入职日期为空、无法区分「11 月刚入职」与「长期不产出」，本版只列出名单供人工核对，不计入「≥7 天无新增」的判定",
+      "R4：3 名非转正人员在《X部积分表》里**从未有过**爆文登记记录，因花名册入职日期为空、无法区分「11 月刚入职」与「长期不产出」，本版只列出名单供人工核对，不计入「≥7 天无新增」的判定",
       "R5：逐人产出 = 该产品当月净业绩 × 11 月业绩积分占比，再按部门「可划分覆盖率」归一后与部门人均比；当月无任何积分记录的人无法折算，不判定（那类人由 R4 覆盖）"
     ]
   },
