@@ -227,7 +227,7 @@ th,td{padding:5px 6px;}
 <div class="container" id="mainContent" style="display:none;">
 <div class="header">
 <h1>众辉宠物中心 · 个人经营工作台</h1>
-<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-08 16:36</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
+<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-08 18:01</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
 </div>
 <div class="range-bar">
 <label>统计区间：</label>
@@ -3125,13 +3125,29 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
              日表按**短名**记业绩 → 这些行取不到同名业绩，划分额必然 0，看着像「没业绩」。
              实际钱已在同名短名行分过一次（负责人、积分池完全相同），不是漏算。
              此处只在净业绩为 0 时补一句说明，金额与排序一概不动。 */
+          /* ⭐ 2026-12-08 第 7 轮（用户：「没显示业绩是找不到这个产品还是业绩为 0？为 0 应该标出来」）：
+             三种成因必须区分清楚，且数值列一律显示 0 而不是「-」：
+               ① real0   —— 日表有同名产品，区间内净业绩确为 0（上游没录出单）
+               ② merged  —— 日表按**短名**记业绩（对照表是全名，如「（43%蛋白）」），钱已在短名行算过，本行按 0 计
+               ③ nosale  —— 日表里根本没有这个产品名，本月确实没卖
+             判定依赖 prodSums_（本部门区间内产品→净业绩）与本行前缀短名，不引入新数据源。 */
           if(netMonth<=0){
+            /* ⚠️ 不能用 prodSums_ 判「日表是否有此名」——prodSums_ 由 prodSet_ 预置全表构成，
+               每个产品都有一个键（值可能 0），hasOwnProperty 恒真。必须回到日明细逐日查。 */
+            const _inDaily_=augDays_.some(dt=>dd_[dt]&&dd_[dt].p&&Object.prototype.hasOwnProperty.call(dd_[dt].p,pk));
             const _al_=(function(){let b='';for(const k in prodSums_){if(k!==pk&&pk.indexOf(k)===0&&(prodSums_[k]||0)>0&&k.length>b.length)b=k;}return b;})();
-            cellHtml+=`<div style="color:#888;font-size:10px;">`
-              +(_al_
-                ? `对照表写法：日表无同名产品 → 本行按 0 计；该名称在日表通常并入「${esc(_al_)}」行（¥${Math.round(prodSums_[_al_]).toLocaleString()}）核算，不重复计`
-                : `12 月日表未出现该产品名 → 本月无销售记录（负责人与积分已登记，出单即自动出数）`)
-              +`</div>`;
+            const _kind_=_inDaily_?'real0':(_al_?'merged':'nosale');
+            const _badge_=_kind_==='real0'
+              ? '<span style="background:#f1f5f9;color:#64748b;border:1px solid #cbd5e1;border-radius:3px;padding:0 4px;font-size:10px;margin-right:4px;">业绩为 0</span>'
+              : (_kind_==='merged'
+                ? '<span style="background:#fff7ed;color:#b45309;border:1px solid #fed7aa;border-radius:3px;padding:0 4px;font-size:10px;margin-right:4px;">名称未直连</span>'
+                : '<span style="background:#fff7ed;color:#b45309;border:1px solid #fed7aa;border-radius:3px;padding:0 4px;font-size:10px;margin-right:4px;">业绩为 0 · 本月无销售</span>');
+            const _txt_=_kind_==='real0'
+              ? `日表有同名产品，但${_mLbl_}区间内净业绩为 <b>0</b>（上游尚未录入出单）`
+              : (_kind_==='merged'
+                ? `日表按短名「${esc(_al_)}」记业绩（¥${Math.round(prodSums_[_al_]).toLocaleString()}）；本行是对照表的全名写法，按 <b>0</b> 计，不重复汇总`
+                : `日表里查无此产品名，${_mLbl_}确实没有销售记录（负责人与积分已登记，出单即自动出数）`);
+            cellHtml+=`<div style="color:#888;font-size:10px;line-height:1.6;">${_badge_}${_txt_}</div>`;
           }
         } else {
           noJf_++;
@@ -3151,10 +3167,19 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       // 共享负责人组：打浅色底 + 角标，避免用户把「数字雷同」误判为算错
       const _sh_=_isShared_(pk);
       const _rowStyle_=_sh_?'background:var(--bg-info-soft);':'';
+      /* ⭐ 2026-12-08 第 7 轮（用户：「为 0 应该标出来业绩为 0」）：
+         数值列原为「有业绩才显示数字、否则 -」，- 与 0 混在一起看不出所以然。
+         现统一：>0 正常色、=0 显式写 0（灰）、<0（退货冲减）写负数（绿，符合国内涨红跌绿口径）。 */
+      const _numCell_=(v,posColor)=>{
+        const n=Math.round(v);
+        if(v>0)  return `<b style="color:${posColor}">${n.toLocaleString()}</b>`;
+        if(v<0)  return `<b style="color:var(--c-down)">${n.toLocaleString()}</b>`;
+        return '<span style="color:#c2c8d0;">0</span>';
+      };
       html+=`<tr style="${_rowStyle_}"><td style="position:sticky;left:0;background:${_sh_?'var(--bg-info-soft)':'#fff'};font-weight:600;">${esc(pk)}${_sh_?'<span style="font-size:10px;color:var(--c-info);border:1px solid var(--c-info);border-radius:3px;padding:0 3px;margin-left:4px;font-weight:400;" title="该产品与同组其他产品由同一批人共同负责，故负责人积分池数值相同">同批负责</span>':''}</td>`
-        +`<td class="text-right" style="font-weight:700;color:${netMonth>0?'var(--c-primary)':'#999'}">${netMonth>0?Math.round(netMonth).toLocaleString():'-'}</td>`
-        +`<td class="text-right" style="${netWeek>0?'color:var(--c-up)':'color:#999'}">${netWeek>0?Math.round(netWeek).toLocaleString():'-'}</td>`
-        +`<td class="text-right" style="${netLm>0?'color:#7c3aed':'color:#999'}">${netLm>0?Math.round(netLm).toLocaleString():'-'}</td>`
+        +`<td class="text-right">${_numCell_(netMonth,'var(--c-primary)')}</td>`
+        +`<td class="text-right">${_numCell_(netWeek,'var(--c-up)')}</td>`
+        +`<td class="text-right">${_numCell_(netLm,'#7c3aed')}</td>`
         +`<td style="font-size:11px;color:#555;">${cellHtml}</td>`
         +`<td style="font-size:11px;color:#555;">${whoHtml}</td>`
         +`<td style="font-size:11px;color:#555;">${belongHtml_}</td></tr>`;
