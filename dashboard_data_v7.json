@@ -114,9 +114,9 @@
         "leader": "李秀琦",
         "base_target": 210000.0,
         "stretch_target": 260000.0,
-        "headcount": 3,
+        "headcount": 5,
         "headcount_reg": 5,
-        "eff_target": 70000.0,
+        "eff_target": 42000.0,
         "actual": 30411.77,
         "actual_jul": 45159.39,
         "actual_prev": 45159.39,
@@ -251,7 +251,7 @@
       }
     ],
     "data_through_day": 8,
-    "generated_at": "2026-12-09 10:19",
+    "generated_at": "2026-12-09 10:24",
     "expect_day": 8,
     "dept_last_day": {
       "一部": 8,
@@ -8130,7 +8130,7 @@
       "m5_net_total": 591436.63,
       "m6_net_total": 294391.88,
       "m7_net_total": 265816.08,
-      "headcount": 3,
+      "headcount": 5,
       "weekly_persons": [],
       "target_ready": true,
       "aug_net_total": 209398.5,
@@ -121977,7 +121977,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 47.5,
+      "age_h": 47.6,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -121988,10 +121988,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 137,
-      "fail_streak": 5,
+      "runs": 138,
+      "fail_streak": 6,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（47.5 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（47.6 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
