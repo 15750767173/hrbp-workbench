@@ -227,7 +227,7 @@ th,td{padding:5px 6px;}
 <div class="container" id="mainContent" style="display:none;">
 <div class="header">
 <h1>众辉宠物中心 · 个人经营工作台</h1>
-<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-09 15:11</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
+<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-09 15:14</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
 </div>
 <div class="range-bar">
 <label>统计区间：</label>
@@ -310,6 +310,10 @@ let PERSONNEL = DATA.personnel || {};
 let TALENT_MAP = (HR && HR.talent_map) || {};
 let OV = DATA.overview || {};
 let TRACK_MONTH = String((OV.current_month||'2026-09').slice(5,7));  // '09'→'9'（少量文案用）
+/* ⭐ 2026-12-09：人效表列头的「进行中」角标 —— 当前追踪月 = 工作台实时核算（MTD），
+   部门表 / 首页合计表 / 小组表共用同一标记，避免三处口径表述不一致。 */
+function effCurMk_(ym){ return String(ym)===String((OV||{}).current_month||'')
+  ? '<span style="display:block;font-size:9px;font-weight:400;color:#b45309;">进行中</span>' : ''; }
 // ── v7.73（2026-10-06 跨月）：当月/上月中文标签，全部文案由它派生，翻月后无需再改源码 ──
 let CM_LBL = Number(TRACK_MONTH) + '月';                                          // '10月'
 let PM_LBL = (Number(TRACK_MONTH) === 1 ? 12 : Number(TRACK_MONTH) - 1) + '月';    // '9月'
@@ -1613,7 +1617,7 @@ ${x.mg?`<div class="stat-row"><span>业绩归属</span><span class="val" style="
       };
       html+='<div class="section-title" style="margin-top:18px;">📊 宠物板块合计 · 人效分析（'+eyms.map(yLbl).join(' / ')+'）</div>';
       html+='<div style="font-size:11px;color:#888;margin-bottom:6px;">口径：<b>'+(EFT.depts||[]).length+' 个部门</b>加权合计（'+(EFT.depts||[]).join(' / ')+'）· <b style="color:#b45309;">'+esc(EFT.note||'')+'</b> · 平均人效=Σ实际完成÷Σ((月初+月末)/2)，转正人员人效=Σ转正产出÷Σ转正人数（加权，非各部门比率平均）</div>';
-      html+='<div class="scroll-x"><table><thead><tr><th>指标</th>'+eyms.map(function(ym){return '<th>'+yLbl(ym)+'</th>';}).join('')+'</tr></thead><tbody>';
+      html+='<div class="scroll-x"><table><thead><tr><th>指标</th>'+eyms.map(function(ym){return '<th>'+yLbl(ym)+effCurMk_(ym)+'</th>';}).join('')+'</tr></thead><tbody>';
       erows.forEach(function(rr){
         html+='<tr><td style="font-weight:600;">'+esc(rr[0])+'</td>'+eyms.map(function(ym){ return '<td>'+fmtCell(rr[1], (EM[rr[1]]||{})[ym])+'</td>'; }).join('')+'</tr>';
       });
@@ -2843,7 +2847,7 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
         if(!_gyms.length) return;
         const _gymLabels=_gyms.map(_ymLbl);
         html+='<div style="font-weight:600;margin:12px 0 4px;">'+esc(g.name||'')+'</div>';
-        html+='<div class="scroll-x"><table><thead><tr><th>指标</th>'+_gymLabels.map(l=>'<th>'+l+'</th>').join('')+'</tr></thead><tbody>';
+        html+='<div class="scroll-x"><table><thead><tr><th>指标</th>'+_gyms.map(ym=>'<th>'+_ymLbl(ym)+effCurMk_(ym)+'</th>').join('')+'</tr></thead><tbody>';
         _rows.forEach(rr=>{
           const lbl=rr[0], key=rr[1];
           const v=_gm[key]||{};
