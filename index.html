@@ -227,7 +227,7 @@ th,td{padding:5px 6px;}
 <div class="container" id="mainContent" style="display:none;">
 <div class="header">
 <h1>众辉宠物中心 · 个人经营工作台</h1>
-<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-09 16:27</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
+<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-09 16:41</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
 </div>
 <div class="range-bar">
 <label>统计区间：</label>
@@ -3435,7 +3435,13 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
     return { net: p[nf] || 0, comm: (cf ? (p[cf] || 0) : 0), bad: bf ? !!p[bf] : false };
   };
   const _mLbl = k => k ? (Number(k.slice(5, 7)) + '月') : '';
-  const _histSpan = 1 + _histN;                 // 小组行/占位行需要跨过的列数（历史净 + 提成）
+  /* ⭐ 2026-12-09（用户：「这里也应该有12月的」）：历史列只覆盖「已收官月」（k < 当前月），
+     所以进入 12 月后右端仍停在 11 月 → 本表补一列「当月净（进行中）」。
+     口径：当月提成计算表尚未出具 → 暂按「每日净业绩 × 本人划分占比」的 MTD 累计列示
+     （与左侧「N月完成业绩」同源同值，只是挪到历史列旁边便于看趋势）；
+     下月翻月后本列自动右移成新月份，原当月转入「已收官」列并切为提成表权威口径。 */
+  const _cmColSpare = 1;                        // 右端「当月净(进行中)」列
+  const _histSpan = 1 + _histN + _cmColSpare;   // 小组行/占位行需要跨过的列数（历史净 + 提成 + 当月）
   // ⭐ 2026-11-04：本表是「目标表 person 级」口径，person 级目标只对当月可用 → 明确标注，
   //   避免用户选历史月时误以为本表也跟随区间（页首概览与上方产品面板已全部跟随所选区间）
   // ⭐ 2026-12-05：目标未录入时前端会回落到 targets_8_hist 展示**历史小组结构**
@@ -3447,8 +3453,8 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
   // 未录入月：目标列统一加「8月」来源标注（灰橙色小字）
   const _H8 = d.target_ready ? '' : '<span style="font-size:9px;color:#b45309;margin-left:2px">8月</span>';
   // v7.53：两层结构 📁小组 → 👤责任人（产品层按需求移除；人员按源表顺序直挂小组）
-  html+=`<div class="section-title">目标 · 实际 · ${_hmKeys.length?(_mLbl(_hmKeys[0])+'~'+_mLbl(_commKey)+'净业绩 · '+_mLbl(_commKey)+'提成'):'历史净业绩'} <span style="font-size:12px;color:#888;font-weight:400">（${mTag}）</span></div>`;
-  html+=`<div style="font-size:11px;color:#888;margin-bottom:6px;">层级 📁小组 → 👤责任人 · 本月完成业绩=按产品划分额（产品净业绩×本人积分占比，悬停可看拆解） · 完成率=本月完成业绩÷目标 · 历史列仅责任人行有效 · <b>入职日期</b>取花名册（优先「入职日期」，为空回退「到岗日期」并标灰「到岗」） · <b>历史净业绩无记录一律标 0.00</b>（不足 1 万保留 3 位小数，如 0.108） · ${_hmKeys.length?`历史净业绩（${_hmKeys.map(_mLbl).join('/')}）来自各月提成计算表权威口径，${_mLbl(_commKey)}提成同表`:'历史列数据源未就绪'} · 当月列为<b>进行中</b>口径，随每日同步自动更新</div>`;
+  html+=`<div class="section-title">目标 · 实际 · ${_hmKeys.length?(_mLbl(_hmKeys[0])+'~'+_mLbl(_commKey)+'净业绩 · '+_mLbl(_commKey)+'提成 · '+_curMM+'月净(进行中)'):'历史净业绩'} <span style="font-size:12px;color:#888;font-weight:400">（${mTag}）</span></div>`;
+  html+=`<div style="font-size:11px;color:#888;margin-bottom:6px;">层级 📁小组 → 👤责任人 · 本月完成业绩=按产品划分额（产品净业绩×本人积分占比，悬停可看拆解） · 完成率=本月完成业绩÷目标 · 历史列仅责任人行有效 · <b>入职日期</b>取花名册（优先「入职日期」，为空回退「到岗日期」并标灰「到岗」） · <b>历史净业绩无记录一律标 0.00</b>（不足 1 万保留 3 位小数，如 0.108） · ${_hmKeys.length?`历史净业绩（${_hmKeys.map(_mLbl).join('/')}）来自各月提成计算表权威口径，${_mLbl(_commKey)}提成同表`:'历史列数据源未就绪'} · 最右「${_curMM}月净」为<b>当月进行中</b>（${_curYm} 提成计算表未出具，暂按 MTD 划分额，与左侧「${_curMM}月完成业绩」同源）· 当月列为<b>进行中</b>口径，随每日同步自动更新</div>`;
   // 2026-09-22 修正：本表「本月完成业绩」口径已从「业绩归属」改为「划分额」
   //   （原口径会把整组产品净业绩重复算给同组每个人，见 personSplitAct 注释）
   html+=`<div style="background:var(--bg-info-soft);border-left:3px solid var(--c-info);border-radius:6px;padding:8px 12px;margin-bottom:8px;font-size:11px;line-height:1.7;color:#555;">`
@@ -3472,6 +3478,7 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
     +'<th class="text-center">完成率</th>'
     +_hmKeys.map(k=>`<th class="text-right"${k===_commKey?' style="background:var(--bg-info-soft)"':''} title="${k} 提成计算表权威净业绩（已收官）">${_mLbl(k)}净(万)</th>`).join('')
     +(_commKey?`<th class="text-right" style="background:var(--bg-info-soft)" title="${_commKey} 提成计算表：个人提成+管理提成">${_mLbl(_commKey)}提成(元)</th>`:'')
+    +`<th class="text-right" style="background:var(--bg-warn-soft);color:#b45309;border-left:2px dashed #f0c48a;" title="${_curYm} 为当月进行中：当月提成计算表尚未出具，暂按「每日净业绩×本人划分占比」的 MTD 累计列示（与左侧「${_curMM}月完成业绩」同源同值）；下月提成表出具后本列自动右移为新月份、${_curMM} 月转入收官列并切为权威口径">${_curMM}月净(万)<span style="font-weight:400;font-size:9px;color:#b45309;"> 进行中</span></th>`
     +'</tr></thead><tbody>';
   const personRow = p=>{
     /* 2026-09-22 修复：原 sumProductKeys 会把「整组产品净业绩」重复算给同组每个人
@@ -3513,7 +3520,10 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       ? `<td class="text-right" style="${sc > 0 ? 'color:var(--c-accent);font-weight:700' : 'color:#bbb'}" title="${_commKey} 提成（个人提成+管理提成，取提成计算表）">${sc > 0 ? Math.round(sc).toLocaleString() + (scBad ? ' <span style="color:#999;font-size:10px">按明细修正</span>' : '') : '-'}</td>`
       : '';
     const hireCell = hireCell_(p.name, histD.name);
-    return `<tr><td>　👤 ${nameCell}</td><td>${talentCell}</td><td class="text-center">${hireCell}</td><td class="text-right">${fmtW(p.person_base)}${_H8}</td><td class="text-right">${fmtW(p.person_stretch)}${_H8}</td><td class="text-right" style="${completionClass};font-weight:600" ${actTitle}>${fmtW(pAct)}${undivNote}</td><td class="text-center" style="${completionClass}">${pctCell||'-'}</td>${_histCells}${_commTd}</tr>`;
+    /* 当月净（进行中）：与左侧「N月完成业绩」同源（划分额 MTD），放到历史列右侧便于连起来看趋势。
+       下月翻月后本列自动变成新月份；原当月由 hist_m 以提成表权威口径接管。 */
+    const _cmTd = `<td class="text-right" style="background:rgba(255,247,230,.55);border-left:2px dashed #f0c48a;${pAct>0?'color:#b45309;font-weight:700':'color:#bbb'}" title="${_curYm} 进行中（MTD）：当月提成计算表尚未出具，按每日净业绩×本人划分占比列示，与左侧「${_curMM}月完成业绩」同源同值">${pAct>0?fmtWp(pAct):'<span style="color:#c9ced6;">0.00</span>'}</td>`;
+    return `<tr><td>　👤 ${nameCell}</td><td>${talentCell}</td><td class="text-center">${hireCell}</td><td class="text-right">${fmtW(p.person_base)}${_H8}</td><td class="text-right">${fmtW(p.person_stretch)}${_H8}</td><td class="text-right" style="${completionClass};font-weight:600" ${actTitle}>${fmtW(pAct)}${undivNote}</td><td class="text-center" style="${completionClass}">${pctCell||'-'}</td>${_histCells}${_commTd}${_cmTd}</tr>`;
   };
   // v7.53 归组四步：①小组自有产品行名==人员产品名→直属 ②关键词命中数>精确>长度 ③双字相似度≥0.5 ④继承邻近已归组者
   const gKws=histD.groups.map(g=>{
