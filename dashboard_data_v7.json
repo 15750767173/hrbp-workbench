@@ -14,6 +14,8 @@
         "stretch_target": 1020000,
         "headcount": 15,
         "headcount_reg": 15,
+        "excl_staff": [],
+        "excl_note": "",
         "eff_target": 56000.0,
         "actual": 212623.9,
         "actual_jul": 203213.59,
@@ -46,6 +48,8 @@
         "stretch_target": 1100000,
         "headcount": 15,
         "headcount_reg": 15,
+        "excl_staff": [],
+        "excl_note": "",
         "eff_target": 61333.33,
         "actual": 155314.08,
         "actual_jul": 202027.68,
@@ -87,6 +91,8 @@
         "stretch_target": 0,
         "headcount": 0,
         "headcount_reg": 0,
+        "excl_staff": [],
+        "excl_note": "",
         "eff_target": 0,
         "actual": 0,
         "actual_jul": 0,
@@ -114,9 +120,13 @@
         "leader": "李秀琦",
         "base_target": 210000.0,
         "stretch_target": 260000.0,
-        "headcount": 5,
+        "headcount": 4,
         "headcount_reg": 5,
-        "eff_target": 42000.0,
+        "excl_staff": [
+          "李秀琦"
+        ],
+        "excl_note": "李秀琦 为本部门主管，人事归属不在本部门（花名册：远航-业绩第一组），工资亦不经本部门发放 → <b>不计入本部门人员数 / 人工成本 / 人均人效</b>；其管理提成仍按各月提成计算表列示，不并入人员口径。",
+        "eff_target": 52500.0,
         "actual": 31732.19,
         "actual_jul": 45159.39,
         "actual_prev": 45159.39,
@@ -141,6 +151,8 @@
         "stretch_target": 750000.0,
         "headcount": 12,
         "headcount_reg": 10,
+        "excl_staff": [],
+        "excl_note": "",
         "eff_target": 50000.0,
         "actual": 112880.64,
         "actual_jul": 84297.19,
@@ -245,7 +257,7 @@
       }
     ],
     "data_through_day": 8,
-    "generated_at": "2026-12-09 16:20",
+    "generated_at": "2026-12-09 17:01",
     "expect_day": 8,
     "dept_last_day": {
       "一部": 8,
@@ -8124,7 +8136,7 @@
       "m5_net_total": 591436.63,
       "m6_net_total": 294391.88,
       "m7_net_total": 265816.08,
-      "headcount": 5,
+      "headcount": 4,
       "weekly_persons": [],
       "target_ready": true,
       "aug_net_total": 209398.5,
@@ -8142,7 +8154,8 @@
         "2026-09",
         "2026-10",
         "2026-11"
-      ]
+      ],
+      "headcount_src": 5
     },
     {
       "name": "七部",
@@ -17350,15 +17363,6 @@
           "dec": "—（优化）"
         },
         {
-          "name": "董戈",
-          "hire": "46301",
-          "aug": "—",
-          "sep": "—",
-          "oct": "3,456.74　✗",
-          "nov": "0.00（未登记产品）",
-          "dec": "0.00（未登记产品）"
-        },
-        {
           "name": "常明珠",
           "hire": "46323",
           "aug": "—",
@@ -17563,7 +17567,7 @@
         "live_amt": 16267.74,
         "exit": 11,
         "exit_amt": 0.0,
-        "noreg": 1,
+        "noreg": 0,
         "zero": 0
       },
       "nb_auto_ym": "2026-12"
@@ -18004,6 +18008,15 @@
           "oct": "0.00 ✗（10/30 离职）",
           "nov": "—（优化）",
           "dec": "—（优化）"
+        },
+        {
+          "name": "董戈",
+          "hire": "46301",
+          "aug": "—",
+          "sep": "—",
+          "oct": "3,456.74　✗",
+          "nov": "0.00（未登记产品）",
+          "dec": "3,050.54"
         }
       ],
       "groups": [
@@ -18295,8 +18308,8 @@
         }
       ],
       "nb_nov": {
-        "live": 3,
-        "live_amt": 31029.0,
+        "live": 4,
+        "live_amt": 34079.54,
         "exit": 35,
         "exit_amt": 0.0,
         "noreg": 0,
@@ -122653,7 +122666,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 53.5,
+      "age_h": 54.2,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -122664,10 +122677,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 140,
-      "fail_streak": 8,
+      "runs": 141,
+      "fail_streak": 9,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（53.5 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（54.2 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
