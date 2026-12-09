@@ -257,7 +257,7 @@
       }
     ],
     "data_through_day": 8,
-    "generated_at": "2026-12-09 17:34",
+    "generated_at": "2026-12-09 17:38",
     "expect_day": 8,
     "dept_last_day": {
       "一部": 8,
@@ -16168,11 +16168,11 @@
         }
       ],
       "nb_nov": {
-        "live": 5,
-        "live_amt": 170781.29,
+        "live": 4,
+        "live_amt": 51729.63,
         "exit": 11,
-        "exit_amt": 22729.92,
-        "noreg": 0,
+        "exit_amt": 0.0,
+        "noreg": 1,
         "zero": 0
       },
       "nb_auto_ym": "2026-12"
@@ -16734,9 +16734,9 @@
       ],
       "nb_nov": {
         "live": 2,
-        "live_amt": 15630.35,
+        "live_amt": 26479.89,
         "exit": 8,
-        "exit_amt": 4294.86,
+        "exit_amt": 0.0,
         "noreg": 0,
         "zero": 0
       },
@@ -17161,9 +17161,9 @@
       ],
       "nb_nov": {
         "live": 2,
-        "live_amt": 28807.71,
+        "live_amt": 9424.1,
         "exit": 19,
-        "exit_amt": 2381.82,
+        "exit_amt": 0.0,
         "noreg": 0,
         "zero": 0
       }
@@ -17564,9 +17564,9 @@
       ],
       "nb_nov": {
         "live": 1,
-        "live_amt": 18437.12,
+        "live_amt": 16267.74,
         "exit": 11,
-        "exit_amt": 424.64,
+        "exit_amt": 0.0,
         "noreg": 0,
         "zero": 0
       },
@@ -18309,9 +18309,9 @@
       ],
       "nb_nov": {
         "live": 4,
-        "live_amt": 69760.67,
+        "live_amt": 34079.54,
         "exit": 35,
-        "exit_amt": 10499.08,
+        "exit_amt": 0.0,
         "noreg": 0,
         "zero": 0
       },
@@ -73343,6 +73343,15 @@
         "time": "2026/12/09"
       },
       {
+        "name": "王琼玥",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "",
+        "days": "0",
+        "time": "2026/12/09"
+      },
+      {
         "name": "张笑笑",
         "post": "新媒体编辑",
         "chushi": "是",
@@ -80468,15 +80477,6 @@
         "fushi": "是",
         "offer": "已接",
         "days": "49",
-        "time": "2026/10/20"
-      },
-      {
-        "name": "郭庆",
-        "post": "总账会计",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "48",
         "time": "2026/10/20"
       }
     ],
@@ -122406,8 +122406,8 @@
       {
         "id": 153,
         "name": "招聘数据表",
-        "expected": 5922,
-        "local": 5922,
+        "expected": 5923,
+        "local": 5923,
         "state": "正常",
         "file": "_hr_ziliao153.json",
         "cat": "招聘",
@@ -122666,8 +122666,8 @@
       {
         "id": 228,
         "name": "招聘数据表(2)",
-        "expected": 5922,
-        "local": 5922,
+        "expected": 5923,
+        "local": 5923,
         "state": "正常",
         "file": "_ex_228.json",
         "cat": "招聘",
@@ -122684,12 +122684,12 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-09 17:33:47",
+    "time": "2026-12-09 17:38:01",
     "total": 35,
     "ok": 35,
     "bad": [],
     "bad_names": [],
-    "records_total": 23562,
+    "records_total": 23564,
     "by_cat": {
       "HR流程": 2,
       "产品人员": 2,
@@ -122710,7 +122710,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 54.7,
+      "age_h": 54.8,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -122721,10 +122721,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 141,
-      "fail_streak": 9,
+      "runs": 142,
+      "fail_streak": 10,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（54.7 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（54.8 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -144795,7 +144795,7 @@
         "post": "新媒体编辑",
         "level": "p1-p2",
         "need": 1.0,
-        "interview": 1.0,
+        "interview": 2.0,
         "offer": 1.0,
         "arrive": 0.0,
         "status": "",
@@ -144806,7 +144806,7 @@
         "deadline": "2026/12/31",
         "salary": "4000",
         "progress": 0.0,
-        "pass": 1.0
+        "pass": 2.0
       },
       {
         "no": "ZH2612102",
@@ -145612,7 +145612,7 @@
     "stat": {
       "total": 931,
       "need_total": 930.0,
-      "interview_total": 2142.0,
+      "interview_total": 2143.0,
       "offer_total": 867.0,
       "arrive_total": 649.0,
       "gap": 281.0,
@@ -145689,9 +145689,9 @@
   },
   "recruit_funnel": {
     "stat": {
-      "total": 5922,
+      "total": 5923,
       "by_source": {
-        "BOSS": 5172,
+        "BOSS": 5173,
         "(未填)": 488,
         "内推": 118,
         "转介绍": 61,
@@ -145706,7 +145706,7 @@
         "到岗": 1403,
         "过初试": 1201,
         "已发offer未到岗": 725,
-        "过复试": 481
+        "过复试": 482
       },
       "interview_months": {
         "1900年01月": 473,
@@ -145730,7 +145730,7 @@
         "2026年09月": 334,
         "2026年10月": 555,
         "2026年11月": 638,
-        "2026年12月": 167
+        "2026年12月": 168
       },
       "arrive_months": {
         "2025年04月": 39,
@@ -145792,7 +145792,7 @@
         "李彦鹏": 289,
         "张珂": 212,
         "高秋慧": 204,
-        "康豫盈": 184,
+        "康豫盈": 186,
         "晋素敏": 181
       }
     },
@@ -146438,7 +146438,7 @@
         "month": "0"
       }
     ],
-    "src": "招聘数据表（sheet228）共 5922 条候选人记录"
+    "src": "招聘数据表（sheet228）共 5923 条候选人记录"
   },
   "recruit_ledger": {
     "rows": [
@@ -163437,7 +163437,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」（陈总列=宠元气友组）",
-      "generated_at": "2026-12-09 17:34:30",
+      "generated_at": "2026-12-09 17:38:36",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -166458,7 +166458,7 @@
     "note": "八部无人效表数据、元启不并入合计，人效合计仅含 5 个部门；当月列为工作台实时核算（MTD），历史月为源表/归档权威值"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-09 17:34:44",
+    "generated_at": "2026-12-09 17:38:48",
     "months": [
       "2026-02",
       "2026-03",
@@ -167327,7 +167327,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-09 17:34:31",
+      "generated_at": "2026-12-09 17:38:36",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -167995,7 +167995,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-09 17:34:44"
+      "generated_at": "2026-12-09 17:38:48"
     },
     "by_dept": {
       "一部": {
@@ -168257,7 +168257,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-09 17:34:44"
+      "generated_at": "2026-12-09 17:38:48"
     },
     "monthly": [
       {
@@ -168664,8 +168664,8 @@
       {
         "week": "2026-W50",
         "date": "2026-12-07",
-        "interview": 42,
-        "pass": 21,
+        "interview": 43,
+        "pass": 22,
         "trial": 24,
         "offer": 13,
         "keep": 18
@@ -168706,11 +168706,11 @@
       },
       {
         "name": "韩晴",
-        "pass": 133,
+        "pass": 134,
         "offer": 111,
         "onboard": 26,
-        "pass_rate": 70.74,
-        "interview": 188
+        "pass_rate": 70.9,
+        "interview": 189
       },
       {
         "name": "王雨馨",
@@ -171668,9 +171668,9 @@
             "张琳琳"
           ],
           "nonreg_n": 8,
-          "nonreg_avg": 776.29,
+          "nonreg_avg": 1282.44,
           "dept_avg": 9406.72,
-          "eff_ratio": 8.3,
+          "eff_ratio": 13.6,
           "flag": "big_in_out",
           "owner": "BP",
           "action": "大进大出 → BP 介入招聘质量与留存（试用期带教/转正标准/离职面谈）"
@@ -171682,9 +171682,9 @@
           "left_rate": 0.0,
           "left_names": [],
           "nonreg_n": 6,
-          "nonreg_avg": 2944.24,
+          "nonreg_avg": 2830.87,
           "dept_avg": 10634.59,
-          "eff_ratio": 27.7
+          "eff_ratio": 26.6
         },
         {
           "dept": "三部",
@@ -171707,9 +171707,9 @@
           "left_rate": 0.0,
           "left_names": [],
           "nonreg_n": 1,
-          "nonreg_avg": 5597.17,
+          "nonreg_avg": 18437.12,
           "dept_avg": 6346.44,
-          "eff_ratio": 88.2
+          "eff_ratio": 290.5
         }
       ],
       "hit": [
@@ -171727,9 +171727,9 @@
             "张琳琳"
           ],
           "nonreg_n": 8,
-          "nonreg_avg": 776.29,
+          "nonreg_avg": 1282.44,
           "dept_avg": 9406.72,
-          "eff_ratio": 8.3,
+          "eff_ratio": 13.6,
           "flag": "big_in_out",
           "owner": "BP",
           "action": "大进大出 → BP 介入招聘质量与留存（试用期带教/转正标准/离职面谈）"
@@ -171750,9 +171750,9 @@
             "张琳琳"
           ],
           "nonreg_n": 8,
-          "nonreg_avg": 776.29,
+          "nonreg_avg": 1282.44,
           "dept_avg": 9406.72,
-          "eff_ratio": 8.3,
+          "eff_ratio": 13.6,
           "flag": "big_in_out",
           "owner": "BP",
           "action": "大进大出 → BP 介入招聘质量与留存（试用期带教/转正标准/离职面谈）"
@@ -171773,9 +171773,9 @@
             "张琳琳"
           ],
           "nonreg_n": 8,
-          "nonreg_avg": 776.29,
+          "nonreg_avg": 1282.44,
           "dept_avg": 9406.72,
-          "eff_ratio": 8.3,
+          "eff_ratio": 13.6,
           "flag": "big_in_out",
           "owner": "BP",
           "action": "大进大出 → BP 介入招聘质量与留存（试用期带教/转正标准/离职面谈）"
