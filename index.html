@@ -227,7 +227,7 @@ th,td{padding:5px 6px;}
 <div class="container" id="mainContent" style="display:none;">
 <div class="header">
 <h1>众辉宠物中心 · 个人经营工作台</h1>
-<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-09 16:20</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
+<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-09 16:24</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
 </div>
 <div class="range-bar">
 <label>统计区间：</label>
@@ -1457,6 +1457,15 @@ ${x.mg?`<div class="stat-row"><span>业绩归属</span><span class="val" style="
     const spanTxt = yLbl(moKeys[0])+'–'+yLbl(moKeys[moKeys.length-1])+'（'+moKeys.length+' 个月）';
     const lastMo = moKeys[moKeys.length-1];
     const last = SCT[lastMo] || {};
+    // ⭐ 2026-12-09：平均人效（人效表加权口径，8 月起；当月为工作台实时核算）
+    const _ovEffM = ((EFT.metrics||{}).avg_eff)||{};
+    const _ovEffAvg = function(mo){
+      const v=_ovEffM[mo];
+      if(v==null||v==='') return null;
+      const n=parseFloat(String(v).replace(/,/g,''));
+      return isNaN(n)?null:n;
+    };
+    const _ovCurYm = String((DATA.overview||{}).current_month||'');
     // ⭐ 2026-12-08：薪资未月结月份（pending）→ 成本类单元格标红「待补」，净业绩照常显示
     const SC_PEND_TAG = '<span style="color:#dc2626;font-weight:600;">待补</span>';
     const isPend = function(r){ return !!(r && r.pending); };
@@ -1464,12 +1473,16 @@ ${x.mg?`<div class="stat-row"><span>业绩归属</span><span class="val" style="
 
     // ── ① 人工成本与人效比（合计表）──
     html+='<div class="section-title">💰 宠物板块合计 · 人工成本与人效比（'+moKeys.map(yLbl).join(' / ')+'）</div>';
-    html+='<div style="font-size:11px;color:#888;margin-bottom:6px;">范围：<b>一部 / 二部 / 三部 / 六部 / 七部 / 八部</b> 合计（不含 TK直播组、跨境电商、盈光事业部、星辰各部、曦跃·星灿等非宠物架构）· <b>仅部门级汇总，不含任何个人薪资</b> · 人工总成本=固定成本+浮动成本（含社保公积金分摊）· 净业绩取《众辉-宠物各部门汇总》「各部门净业绩汇总」（与多维表同源）· 逐月为「当月有薪资记录」的宠物部门合计，参与部门数各月可能不同 · <b style="color:#dc2626;">红色「待补」＝薪资分析表尚未月结，先占位，出数后自动补齐</b></div>';
+    html+='<div style="font-size:11px;color:#888;margin-bottom:6px;">范围：<b>一部 / 二部 / 三部 / 六部 / 七部 / 八部</b> 合计（不含 TK直播组、跨境电商、盈光事业部、星辰各部、曦跃·星灿等非宠物架构）· <b>仅部门级汇总，不含任何个人薪资</b> · 人工总成本=固定成本+浮动成本（含社保公积金分摊）· 净业绩取《众辉-宠物各部门汇总》「各部门净业绩汇总」（与多维表同源）· 逐月为「当月有薪资记录」的宠物部门合计，参与部门数各月可能不同 · <b>平均人效另取人效表（加权口径，8 月起；当月为工作台实时核算，2–7 月显示「-」）</b> · <b style="color:#dc2626;">红色「待补」＝薪资分析表尚未月结，先占位，出数后自动补齐</b></div>';
     const rows1 = [
       ['参与部门数', function(r){ return r.depts; }],
       ['发薪人数', function(r){ return isPend(r) ? '@@H@@'+SC_PEND_TAG : r.headcount; }],
       ['人工总成本（万）', function(r){ return isPend(r) ? '@@H@@'+SC_PEND_TAG : wan(r.total_cost); }],
       ['人均成本（元）', function(r){ return isPend(r) ? '@@H@@'+SC_PEND_TAG : yuan(r.avg_cost); }],
+      ['平均人效（元）', function(r, mo){
+        const v = _ovEffAvg(mo);
+        return (v==null) ? '-' : Math.round(v).toLocaleString();
+      }],
       ['净业绩（万）', function(r){ return (r.net_output>0) ? wan(r.net_output) : '-'; }],
       ['成本占净业绩', function(r){ return isPend(r) ? '@@H@@'+SC_PEND_TAG : ((r.cost_ratio==null) ? '-' : r.cost_ratio.toFixed(1)+'%'); }],
     ];
@@ -1479,7 +1492,7 @@ ${x.mg?`<div class="stat-row"><span>业绩归属</span><span class="val" style="
         : '<th>'+yLbl(mo)+'</th>';
     }).join('')+'</tr></thead><tbody>';
     rows1.forEach(function(rf){
-      html+='<tr><td style="font-weight:600;">'+esc(rf[0])+'</td>'+moKeys.map(function(mo){ return '<td>'+rawCell(rf[1](SCT[mo]))+'</td>'; }).join('')+'</tr>';
+      html+='<tr><td style="font-weight:600;">'+esc(rf[0])+'</td>'+moKeys.map(function(mo){ return '<td>'+rawCell(rf[1](SCT[mo], mo))+'</td>'; }).join('')+'</tr>';
     });
     html+='</tbody></table></div>';
     const hasR = moKeys.filter(function(mo){ return SCT[mo].cost_ratio!=null; });
@@ -1500,6 +1513,11 @@ ${x.mg?`<div class="stat-row"><span>业绩归属</span><span class="val" style="
     const costArr = moKeys.map(function(mo){ const v=SCT[mo].total_cost; return (v==null||isNaN(v))? null : +(v/10000).toFixed(2); });
     const ratioArr = moKeys.map(function(mo){ const v=SCT[mo].cost_ratio; return (v==null||isNaN(v))? null : +v.toFixed(2); });
     const xLbl = moKeys.map(yLbl);
+    // 平均人效序列（人效表加权口径，8 月起；当月为进行中）
+    const ovEffShow = moKeys.filter(function(mo){ return _ovEffAvg(mo)!=null; });
+    if(_ovCurYm && _ovEffAvg(_ovCurYm)!=null && ovEffShow.indexOf(_ovCurYm)<0) ovEffShow.push(_ovCurYm);
+    const ovEffArr = ovEffShow.map(function(mo){ return +(_ovEffAvg(mo)||0).toFixed(2); });
+    const ovEffXLbl = ovEffShow.map(function(mo){ return yLbl(mo)+((mo===_ovCurYm)?'（进行中）':''); });
     // ⭐ 2026-12-08：待补月（薪资未月结）红色虚线竖线 + X 轴刻度标红，成本点留空
     const pendIdx = [];
     moKeys.forEach(function(mo,i){ if(isPend(SCT[mo])) pendIdx.push(i); });
@@ -1539,6 +1557,7 @@ ${x.mg?`<div class="stat-row"><span>业绩归属</span><span class="val" style="
     };
     const cvId = 'ovsc_'+(Math.random().toString(36).slice(2,8));
     const cvId2 = cvId+'_ratio';
+    const cvId3 = cvId+'_eff';
     const lastNetTxt = (last.net_output>0) ? (last.net_output/10000).toFixed(2)+' 万' : '-';
     const lastPend = isPend(last);
     const lastCostTxt = lastPend ? SC_PEND_TAG : ((last.total_cost==null||isNaN(last.total_cost)) ? '-' : (last.total_cost/10000).toFixed(2)+' 万');
@@ -1580,6 +1599,31 @@ ${x.mg?`<div class="stat-row"><span>业绩归属</span><span class="val" style="
               interaction:{mode:'index',intersect:false} },
             plugins:[DL_PLUGIN,PEND_PLUGIN] });
         }
+        // ── 图 3：平均人效（元/人 · 人效表加权口径）──
+        const cv3=document.getElementById(cvId3);
+        if(cv3 && ovEffShow.length>=2){
+          new Chart(cv3,{ type:'line',
+            data:{ labels:ovEffXLbl, datasets:[
+              {label:'平均人效（元/人）',data:ovEffArr,borderColor:'#2563eb',backgroundColor:'rgba(37,99,235,0.10)',
+               pointRadius:4,pointHoverRadius:6,pointBackgroundColor:'#2563eb',pointBorderColor:'#fff',pointBorderWidth:2,
+               borderWidth:2.4,tension:0.3,fill:true,yAxisID:'y',spanGaps:true,
+               segment:{borderDash:function(c){
+                 return (ovEffShow[c.p0]===_ovCurYm || ovEffShow[c.p1]===_ovCurYm) ? [6,4] : undefined;
+               }},
+               pointStyle:ovEffShow.map(function(mo){ return (mo===_ovCurYm)?'rectRot':'circle'; }),
+               _dlFmt:function(v){ return Math.round(v).toLocaleString(); },_dlColor:'#1d4ed8'}
+            ]},
+            options:{ responsive:true,maintainAspectRatio:false, layout:{padding:{top:20,right:8}},
+              plugins:{ legend:{display:false},
+                tooltip:{mode:'index',intersect:false,callbacks:{label:function(c){
+                  const ym=ovEffShow[c.dataIndex]||'';
+                  return c.dataset.label+': '+Math.round(c.parsed.y).toLocaleString()+' 元'+(ym===_ovCurYm?'（当月进行中，MTD）':'');
+                }}} },
+              scales:{ y:{position:'left',beginAtZero:false,ticks:{callback:function(v){return Math.round(v).toLocaleString();},font:{size:10},color:'#2563eb'},grid:{color:'#eef3fd'},title:{display:true,text:'平均人效（元/人）',font:{size:10},color:'#2563eb'}},
+                x:{ticks:{font:{size:10},color:'#888'},grid:{display:false}} },
+              interaction:{mode:'index',intersect:false} },
+            plugins:[DL_PLUGIN] });
+        }
       },0);
       html+='<div style="margin-top:18px;">';
       html+='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;"><span style="font-weight:600;font-size:13px;">📈 宠物板块合计 · 净业绩与人工成本趋势（'+spanTxt+'）</span>'
@@ -1595,6 +1639,21 @@ ${x.mg?`<div class="stat-row"><span>业绩归属</span><span class="val" style="
       html+='<div style="font-size:11px;color:#999;margin-top:4px;">图上数值即当月合计原值（图 1 单位：万元，净业绩与人工成本同轴可比；图 2 单位：%）。无净业绩的月份留空不标注。'
         +(pendIdx.length ? '<b style="color:#dc2626;">红色虚线月＝薪资分析表尚未月结，净业绩已有、人工成本先留空标「待补」，出数后自动补齐。</b>' : '')+'</div>';
       html+='</div>';
+      // ── 图 3：平均人效趋势（合计 · 人效表加权口径）──
+      if(ovEffShow.length>=2){
+        const _ovEffLast = ovEffArr[ovEffArr.length-1];
+        const _ovEffLastMo = ovEffShow[ovEffShow.length-1];
+        const _ovEffPrev = ovEffArr.length>1 ? ovEffArr[ovEffArr.length-2] : null;
+        const _ovEffDelta = (_ovEffPrev && _ovEffPrev>0) ? (_ovEffLast/_ovEffPrev-1)*100 : null;
+        html+='<div style="margin-top:18px;">';
+        html+='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;"><span style="font-weight:600;font-size:13px;">📊 宠物板块合计 · 平均人效趋势（'+yLbl(ovEffShow[0])+'–'+yLbl(_ovEffLastMo)+(String(_ovEffLastMo)===_ovCurYm?' 进行中':'')+'）</span>'
+          +'<span style="font-size:11px;color:#555;background:#f4f7fe;border:1px solid #e3ebfb;border-radius:4px;padding:3px 8px;"><b style="color:#666;">'+yLbl(_ovEffLastMo)+'</b>：<b style="color:#2563eb;">'+Math.round(_ovEffLast).toLocaleString()+' 元/人</b>'
+          +(_ovEffDelta==null?'':'　·　较上月 <b style="color:'+(_ovEffDelta>=0?'#059669':'#dc2626')+';">'+(_ovEffDelta>=0?'+':'')+_ovEffDelta.toFixed(1)+'%</b>')+'</span></div>';
+        html+='<div style="position:relative;height:210px;"><canvas id="'+cvId3+'"></canvas></div>';
+        html+='<div style="font-size:11px;color:#999;margin-top:4px;">口径：加权合计（'+(EFT.depts||[]).join(' / ')+'），平均人效=Σ实际完成÷Σ((月初+月末)/2)，不是各部门比率的简单平均；人效表覆盖 8 月起，故 2–7 月为「-」。'
+          +'<b style="color:#b45309;">'+(String(_ovEffLastMo)===_ovCurYm?('末点 '+yLbl(_ovEffLastMo)+' 为进行中（MTD 累计业绩 ÷ 当前平均在册），虚线相连，月底收官后转实线。'):'')+'</b></div>';
+        html+='</div>';
+      }
     }
 
     // ── ④ 人效分析（合计 · 加权口径）──
@@ -2413,24 +2472,41 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       const s = (v==null) ? '' : String(v);
       return (s.indexOf('@@H@@')===0) ? s.slice(5) : esc(s);
     };
+    // ⭐ 2026-12-09 用户要求：在成本表里加「平均人效」、并补一张人效趋势图。
+    //   口径：人效表（金山·宠物部门每月人效数据分析表）avg_eff = Σ净业绩 ÷ Σ((月初+月末)/2)。
+    //   与「人均成本」是两个源：成本看薪资分析表（2 月起），人效看人效表（8 月起，当月由工作台自动核算）。
+    //   故 2–7 月人效行显示 '-'（不是 0），避免把「无此口径」误读成「人效为 0」。
+    const _scEffM = (((DATA.month_eff_full || {})[d.name] || {}).metrics || {}).avg_eff || {};
+    const _scEffAvg = function(mo){
+      const v = _scEffM[mo];
+      if(v==null || v==='') return null;
+      const n = parseFloat(String(v).replace(/,/g,''));
+      return isNaN(n) ? null : n;
+    };
+    const _scCurYm = String((DATA.overview||{}).current_month||'');
     // ⭐ 2026-11-21 用户定口径：统一用「人工总成本」（固定成本+浮动成本，含社保公积金分摊），
     //    不再并列「应发工资」——两套数并列易被误读，且成本口径才是真实用人成本。
     const _scDefs = [
       ['发薪人数', function(r){ return _scIsPend(r) ? _SC_PEND : r.headcount; }],
       ['人工总成本（万）', function(r){ return _scIsPend(r) ? _SC_PEND : _scWan(r.total_cost); }],
       ['人均成本（元）', function(r){ return _scIsPend(r) ? _SC_PEND : _scYuan(r.avg_cost); }],
+      // 2026-12-09 新增：平均人效（人效表口径）。不随薪资「待补」变红——它不依赖薪资月结。
+      ['平均人效（元）', function(r, mo){
+        const v = _scEffAvg(mo);
+        return (v==null) ? '-' : Math.round(v).toLocaleString();
+      }],
       ['净业绩（万）', function(r){ return (r.net_output>0) ? _scWan(r.net_output) : '-'; }],
       ['成本占净业绩', function(r){ return _scIsPend(r) ? _SC_PEND : ((r.cost_ratio==null) ? '-' : r.cost_ratio.toFixed(1)+'%'); }],
     ];
     html+='<div class="section-title" style="margin-top:18px;">💰 人工成本与人效比（'+_scKeys.map(_scLbl).join(' / ')+'）</div>';
-    html+='<div style="font-size:11px;color:#888;margin-bottom:6px;">数据源：薪资分析表（月末发薪口径）× <b>《众辉-宠物各部门汇总》各部门净业绩汇总</b>（多维表同源）· <b>仅部门级汇总，不含任何个人薪资</b> · 人工总成本=固定成本+浮动成本（含社保公积金分摊）· 净业绩取多维表月度净业绩（覆盖 2 月起至今，与图表同区间）· <b style="color:#dc2626;">红色「待补」＝薪资分析表尚未月结，先占位，出数后自动补齐</b></div>';
+    html+='<div style="font-size:11px;color:#888;margin-bottom:6px;">数据源：薪资分析表（月末发薪口径）× <b>《众辉-宠物各部门汇总》各部门净业绩汇总</b>（多维表同源）· <b>仅部门级汇总，不含任何个人薪资</b> · 人工总成本=固定成本+浮动成本（含社保公积金分摊）· 净业绩取多维表月度净业绩（覆盖 2 月起至今，与图表同区间）· <b>平均人效另取人效表（8 月起；当月为工作台实时核算，故 2–7 月显示「-」）</b> · <b style="color:#dc2626;">红色「待补」＝薪资分析表尚未月结，先占位，出数后自动补齐</b></div>';
     html+='<div class="scroll-x"><table><thead><tr><th>指标</th>'+_scKeys.map(function(mo){
       return _scIsPend(_scPick[mo])
         ? '<th style="color:#dc2626;">'+_scLbl(mo)+'<span style="font-size:9px;font-weight:400;">（待补）</span></th>'
         : '<th>'+_scLbl(mo)+'</th>';
     }).join('')+'</tr></thead><tbody>';
     _scDefs.forEach(function(df){
-      html+='<tr><td style="font-weight:600;">'+esc(df[0])+'</td>'+_scKeys.map(function(mo){ return '<td>'+_scRaw(df[1](_scPick[mo]))+'</td>'; }).join('')+'</tr>';
+      html+='<tr><td style="font-weight:600;">'+esc(df[0])+'</td>'+_scKeys.map(function(mo){ return '<td>'+_scRaw(df[1](_scPick[mo], mo))+'</td>'; }).join('')+'</tr>';
     });
     html+='</tbody></table></div>';
     const _scHas = _scKeys.filter(function(mo){ return _scPick[mo].cost_ratio!=null; });
@@ -2458,10 +2534,17 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       const _scSpan = _scLbl(_scShow[0])+'–'+_scLbl(_scShow[_scShow.length-1])+'（'+_scShow.length+' 个月）';
       const _chartId = 'sc_'+d.name.replace(/[^0-9A-Za-z一-龥]/g,'')+'_'+(Math.random().toString(36).slice(2,7));
       const _chartId2 = _chartId+'_ratio';
+      const _chartId3 = _chartId+'_eff';
       const _scNetArr = _scShow.map(function(mo){ const v=_scPick[mo].net_output; return (v>0)? +(v/10000).toFixed(2) : null; });
       const _scCostArr = _scShow.map(function(mo){ const v=_scPick[mo].total_cost; return (v==null||isNaN(v))? null : +(v/10000).toFixed(2); });
       const _scRatioArr = _scShow.map(function(mo){ const v=_scPick[mo].cost_ratio; return (v==null||isNaN(v))? null : +v.toFixed(2); });
       const _scXLbl = _scShow.map(_scLbl);
+      // ── 平均人效序列（人效表口径，8 月起；当月为「进行中」）──
+      //   与金额/占比不同源、不同单位（元/人），故单独一张图，不混轴。
+      const _effShow = _scShow.filter(function(mo){ return _scEffAvg(mo)!=null; });
+      if(_scCurYm && _scEffAvg(_scCurYm)!=null && _effShow.indexOf(_scCurYm)<0) _effShow.push(_scCurYm);
+      const _effArr = _effShow.map(function(mo){ return +(_scEffAvg(mo)||0).toFixed(2); });
+      const _effXLbl = _effShow.map(function(mo){ return _scLbl(mo)+((mo===_scCurYm)?'（进行中）':''); });
       // ⭐ 2026-12-08：待补月（薪资未月结）在图上用红色虚线竖线 + 红色「成本待补」标注，
       //   X 轴刻度也标红，成本点留空（spanGaps 会跨过空点，避免误读成断崖下跌）。
       const _scPendIdx = [];
@@ -2577,6 +2660,44 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
             plugins:[_dlPlugin,_scPendPlugin]
           });
         }
+        // ── 图 3：平均人效（元/人 · 人效表口径，8 月起；末点为当月进行中）──
+        const cv3=document.getElementById(_chartId3);
+        if(cv3 && _effShow.length>=2){
+          new Chart(cv3,{
+            type:'line',
+            data:{
+              labels:_effXLbl,
+              datasets:[
+                {label:'平均人效（元/人）',data:_effArr,borderColor:'#2563eb',backgroundColor:'rgba(37,99,235,0.10)',
+                 pointRadius:4,pointHoverRadius:6,pointBackgroundColor:'#2563eb',pointBorderColor:'#fff',pointBorderWidth:2,
+                 borderWidth:2.4,tension:0.3,fill:true,yAxisID:'y',spanGaps:true,
+                 // 当月（进行中）与前一点之间用虚线，避免把 MTD 值当成完整月比较
+                 segment:{borderDash:function(c){
+                   return (_effShow[c.p0]===_scCurYm || _effShow[c.p1]===_scCurYm) ? [6,4] : undefined;
+                 }},
+                 pointStyle:_effShow.map(function(mo){ return (mo===_scCurYm)?'rectRot':'circle'; }),
+                 _dlFmt:function(v){ return Math.round(v).toLocaleString(); },_dlColor:'#1d4ed8'}
+              ]
+            },
+            options:{
+              responsive:true,maintainAspectRatio:false,
+              layout:{padding:{top:20,right:8}},
+              plugins:{
+                legend:{display:false},
+                tooltip:{mode:'index',intersect:false,callbacks:{label:function(c){
+                  const ym=_effShow[c.dataIndex]||'';
+                  return c.dataset.label+': '+Math.round(c.parsed.y).toLocaleString()+' 元'+(ym===_scCurYm?'（当月进行中，MTD）':'');
+                }}}
+              },
+              scales:{
+                y:{position:'left',beginAtZero:false,ticks:{callback:function(v){return Math.round(v).toLocaleString();},font:{size:10},color:'#2563eb'},grid:{color:'#eef3fd'},title:{display:true,text:'平均人效（元/人）',font:{size:10},color:'#2563eb'}},
+                x:{ticks:{font:{size:10},color:'#888'},grid:{display:false}}
+              },
+              interaction:{mode:'index',intersect:false}
+            },
+            plugins:[_dlPlugin]
+          });
+        }
       },0);
       // 最新月三项徽标（标题行直接可读，无需 hover）
       const _scNetTxt = (_scLast.net_output>0) ? (_scLast.net_output/10000).toFixed(2)+' 万' : '-';
@@ -2601,6 +2722,23 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
       html+='<div style="font-size:11px;color:#999;margin-top:4px;">图上数值即当月原值（图 1 单位：万元，净业绩与人工成本同轴可比；图 2 单位：%）。净业绩取《众辉-宠物各部门汇总》「各部门净业绩汇总」（与多维表同源）；人工总成本=固定成本+浮动成本（含社保公积金分摊）；成本占比=人工总成本÷净业绩。区间与上方表格一致（2 月起至今）；无净业绩的月份留空不标注。'
         +(_scPendIdx.length ? '<b style="color:#dc2626;">红色虚线月＝薪资分析表尚未月结，净业绩已有、人工成本先留空标「待补」，出数后自动补齐（无需改前端）。</b>' : '')+'</div>';
       html+='</div>';
+      // ── 图 3：平均人效趋势（人效表口径 · 8 月起）──
+      if(_effShow.length>=2){
+        const _effLast = _effArr[_effArr.length-1];
+        const _effLastMo = _effShow[_effShow.length-1];
+        const _effPrev = _effArr.length>1 ? _effArr[_effArr.length-2] : null;
+        const _effDelta = (_effPrev && _effPrev>0) ? (_effLast/_effPrev-1)*100 : null;
+        html+='<div style="margin-top:18px;">';
+        html+='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;"><span style="font-weight:600;font-size:13px;">📊 '+esc(d.name)+' · 平均人效趋势（'+_scLbl(_effShow[0])+'–'+_scLbl(_effLastMo)+(String(_effLastMo)===_scCurYm?' 进行中':'')+'）</span>'
+          +'<span style="font-size:11px;color:#555;background:#f4f7fe;border:1px solid #e3ebfb;border-radius:4px;padding:3px 8px;">'
+          +'<b style="color:#666;">'+esc(_scLbl(_effLastMo))+'</b>：<b style="color:#2563eb;">'+Math.round(_effLast).toLocaleString()+' 元/人</b>'
+          +(_effDelta==null?'':'　·　较上月 <b style="color:'+(_effDelta>=0?'#059669':'#dc2626')+';">'+(_effDelta>=0?'+':'')+_effDelta.toFixed(1)+'%</b>')
+          +'</span></div>';
+        html+='<div style="position:relative;height:200px;"><canvas id="'+_chartId3+'"></canvas></div>';
+        html+='<div style="font-size:11px;color:#999;margin-top:4px;">口径：平均人效 = 当月净业绩 ÷ ((月初人数+月末人数)/2)，取自人效表（金山·宠物部门每月人效数据分析表），与上方「人均成本」不同源（成本看薪资分析表，2 月起；人效表仅覆盖 8 月起，故 2–7 月为「-」）。'
+          +'<b style="color:#b45309;">'+(String(_effLastMo)===_scCurYm?('末点 '+esc(_scLbl(_effLastMo))+' 为进行中（MTD 累计业绩 ÷ 当前平均在册），以虚线相连，月底收官后自动转实线并与历史月可比。'):'')+'</b></div>';
+        html+='</div>';
+      }
     }
   }
 
