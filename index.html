@@ -227,7 +227,7 @@ th,td{padding:5px 6px;}
 <div class="container" id="mainContent" style="display:none;">
 <div class="header">
 <h1>众辉宠物中心 · 个人经营工作台</h1>
-<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-09 16:24</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
+<div class="date">数据版本 v7.5 · 数据源：金山多维表（daily业绩+目标拆解+HRBP资料） · <span id="dataTime">最后更新：--</span><span id="buildStamp" style="margin-left:10px;color:#94a3b8;" title="页面内置数据快照时间">· 快照 2026-12-09 16:27</span> · <span id="dataCut" style="font-weight:600;"></span> · <span id="liveTag" style="color:#059669;font-weight:600;">● 自动跟随中</span></div>
 </div>
 <div class="range-bar">
 <label>统计区间：</label>
@@ -1648,7 +1648,10 @@ ${x.mg?`<div class="stat-row"><span>业绩归属</span><span class="val" style="
         html+='<div style="margin-top:18px;">';
         html+='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;"><span style="font-weight:600;font-size:13px;">📊 宠物板块合计 · 平均人效趋势（'+yLbl(ovEffShow[0])+'–'+yLbl(_ovEffLastMo)+(String(_ovEffLastMo)===_ovCurYm?' 进行中':'')+'）</span>'
           +'<span style="font-size:11px;color:#555;background:#f4f7fe;border:1px solid #e3ebfb;border-radius:4px;padding:3px 8px;"><b style="color:#666;">'+yLbl(_ovEffLastMo)+'</b>：<b style="color:#2563eb;">'+Math.round(_ovEffLast).toLocaleString()+' 元/人</b>'
-          +(_ovEffDelta==null?'':'　·　较上月 <b style="color:'+(_ovEffDelta>=0?'#059669':'#dc2626')+';">'+(_ovEffDelta>=0?'+':'')+_ovEffDelta.toFixed(1)+'%</b>')+'</span></div>';
+          +((String(_ovEffLastMo)===_ovCurYm)
+              ? '　·　<b style="color:#b45309;">MTD 累计（月底收官后再环比）</b>'
+              : (_ovEffDelta==null?'':'　·　较上月 <b style="color:'+(_ovEffDelta>=0?'#059669':'#dc2626')+';">'+(_ovEffDelta>=0?'+':'')+_ovEffDelta.toFixed(1)+'%</b>'))
+          +'</span></div>';
         html+='<div style="position:relative;height:210px;"><canvas id="'+cvId3+'"></canvas></div>';
         html+='<div style="font-size:11px;color:#999;margin-top:4px;">口径：加权合计（'+(EFT.depts||[]).join(' / ')+'），平均人效=Σ实际完成÷Σ((月初+月末)/2)，不是各部门比率的简单平均；人效表覆盖 8 月起，故 2–7 月为「-」。'
           +'<b style="color:#b45309;">'+(String(_ovEffLastMo)===_ovCurYm?('末点 '+yLbl(_ovEffLastMo)+' 为进行中（MTD 累计业绩 ÷ 当前平均在册），虚线相连，月底收官后转实线。'):'')+'</b></div>';
@@ -2732,7 +2735,9 @@ ${_mga?'<div class="stat"><div class="num" style="color:#3730a3;font-size:15px;"
         html+='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;"><span style="font-weight:600;font-size:13px;">📊 '+esc(d.name)+' · 平均人效趋势（'+_scLbl(_effShow[0])+'–'+_scLbl(_effLastMo)+(String(_effLastMo)===_scCurYm?' 进行中':'')+'）</span>'
           +'<span style="font-size:11px;color:#555;background:#f4f7fe;border:1px solid #e3ebfb;border-radius:4px;padding:3px 8px;">'
           +'<b style="color:#666;">'+esc(_scLbl(_effLastMo))+'</b>：<b style="color:#2563eb;">'+Math.round(_effLast).toLocaleString()+' 元/人</b>'
-          +(_effDelta==null?'':'　·　较上月 <b style="color:'+(_effDelta>=0?'#059669':'#dc2626')+';">'+(_effDelta>=0?'+':'')+_effDelta.toFixed(1)+'%</b>')
+          +((String(_effLastMo)===_scCurYm)
+              ? '　·　<b style="color:#b45309;">MTD 累计（月底收官后再环比）</b>'
+              : (_effDelta==null?'':'　·　较上月 <b style="color:'+(_effDelta>=0?'#059669':'#dc2626')+';">'+(_effDelta>=0?'+':'')+_effDelta.toFixed(1)+'%</b>'))
           +'</span></div>';
         html+='<div style="position:relative;height:200px;"><canvas id="'+_chartId3+'"></canvas></div>';
         html+='<div style="font-size:11px;color:#999;margin-top:4px;">口径：平均人效 = 当月净业绩 ÷ ((月初人数+月末人数)/2)，取自人效表（金山·宠物部门每月人效数据分析表），与上方「人均成本」不同源（成本看薪资分析表，2 月起；人效表仅覆盖 8 月起，故 2–7 月为「-」）。'
