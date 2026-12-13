@@ -272,7 +272,7 @@
       ]
     },
     "data_through_day": 12,
-    "generated_at": "2026-12-13 11:33",
+    "generated_at": "2026-12-13 18:01",
     "expect_day": 12,
     "dept_last_day": {
       "一部": 12,
@@ -51754,7 +51754,7 @@
         "dept": "太乙电商组",
         "status": "自离",
         "stage": "正式员工",
-        "age": "25",
+        "age": "26",
         "level": "P2",
         "type": "转正面谈",
         "interviewer": "杨蓓蕾",
@@ -54066,7 +54066,7 @@
         "dept": "创晖一部",
         "status": "自离",
         "stage": "试岗",
-        "age": "21",
+        "age": "22",
         "level": "P2",
         "type": "试岗期面谈",
         "interviewer": "杨蓓蕾",
@@ -75115,7 +75115,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "0",
+        "days": "-2",
         "time": "2026/12/09"
       },
       {
@@ -121606,7 +121606,7 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-13 11:30:34",
+    "time": "2026-12-13 18:00:46",
     "total": 35,
     "ok": 35,
     "bad": [],
@@ -121632,7 +121632,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 144.7,
+      "age_h": 151.2,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -121643,10 +121643,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 166,
-      "fail_streak": 34,
+      "runs": 167,
+      "fail_streak": 35,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（144.7 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（151.2 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -162640,7 +162640,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」",
-      "generated_at": "2026-12-13 11:32:49",
+      "generated_at": "2026-12-13 18:01:29",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -164218,7 +164218,7 @@
           "nonreg_headcount": 15,
           "nonreg_wage": 37871.44,
           "nonreg_cost": 38051.44,
-          "net_output": 1061030.61,
+          "net_output": 1060634.61,
           "cost_ratio": 13.99,
           "wage_ratio": 13.51
         },
@@ -164540,9 +164540,9 @@
           "nonreg_headcount": 13,
           "nonreg_wage": 33349.59,
           "nonreg_cost": 33505.59,
-          "net_output": 719821.45,
-          "cost_ratio": 18.45,
-          "wage_ratio": 17.74
+          "net_output": 709106.61,
+          "cost_ratio": 18.73,
+          "wage_ratio": 18.01
         },
         {
           "dept_raw": "和煦八部",
@@ -164962,9 +164962,9 @@
           "nonreg_headcount": 16,
           "nonreg_wage": 34127.02,
           "nonreg_cost": 34319.02,
-          "net_output": 925958.57,
-          "cost_ratio": 16.71,
-          "wage_ratio": 16.03
+          "net_output": 907105.88,
+          "cost_ratio": 17.06,
+          "wage_ratio": 16.36
         },
         {
           "dept_raw": "和煦八部",
@@ -165405,7 +165405,7 @@
           "nonreg_headcount": null,
           "nonreg_wage": null,
           "nonreg_cost": null,
-          "net_output": 719990.33,
+          "net_output": 656187.16,
           "cost_ratio": null,
           "wage_ratio": null
         },
@@ -165602,7 +165602,7 @@
       "total_cost": 431179.51,
       "wage": 411832.77,
       "avg_cost": 4738.24,
-      "net_output": 2898114.16,
+      "net_output": 2897718.16,
       "cost_ratio": 14.88,
       "reg_headcount": 36,
       "reg_cost": 293610.37,
@@ -165615,8 +165615,8 @@
       "total_cost": 393291.86,
       "wage": 373293.34,
       "avg_cost": 4274.91,
-      "net_output": 2007616.25,
-      "cost_ratio": 19.59,
+      "net_output": 1996901.41,
+      "cost_ratio": 19.7,
       "reg_headcount": 40,
       "reg_cost": 264784.2,
       "nonreg_headcount": 52,
@@ -165628,8 +165628,8 @@
       "total_cost": 428580.94,
       "wage": 406696.35,
       "avg_cost": 4559.37,
-      "net_output": 2373534.25,
-      "cost_ratio": 18.06,
+      "net_output": 2354681.56,
+      "cost_ratio": 18.2,
       "reg_headcount": 40,
       "reg_cost": 299011.54,
       "nonreg_headcount": 54,
@@ -165642,7 +165642,7 @@
       "total_cost": null,
       "wage": null,
       "avg_cost": null,
-      "net_output": 1850755.62,
+      "net_output": 1786952.45,
       "cost_ratio": null,
       "reg_headcount": null,
       "reg_cost": null,
@@ -165761,7 +165761,7 @@
     "note": "八部无人效表数据，人效合计仅含 5 个部门；当月列为工作台实时核算（MTD），历史月为源表/归档权威值"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-13 11:33:02",
+    "generated_at": "2026-12-13 18:01:42",
     "months": [
       "2026-02",
       "2026-03",
@@ -165897,32 +165897,32 @@
         "month": "2026-09",
         "dept": "合计",
         "headcount": 89.0,
-        "net_output": 2009801.14,
+        "net_output": 2007616.25,
         "revenue": 1755048.9,
         "net_profit": -23286.969999999998,
-        "per_head_output": 22582.035280898875,
+        "per_head_output": 22557.48595505618,
         "per_head_profit": -261.6513483146067,
         "net_margin": -1.3268559069778625,
         "mom_headcount": -2.197802197802201,
-        "mom_per_output": -29.09302059509631,
+        "mom_per_output": -29.170104813603604,
         "mom_per_profit": -104.54731487028064,
-        "mom_output": -30.65141574685244,
+        "mom_output": -30.726805806711223,
         "mom_profit": -104.44737388412062
       },
       "2026-10": {
         "month": "2026-10",
         "dept": "合计",
         "headcount": 88.0,
-        "net_output": 2369207.31,
+        "net_output": 2367632.44,
         "revenue": 2161823.8,
         "net_profit": 366806.98000000004,
-        "per_head_output": 26922.81034090909,
+        "per_head_output": 26904.91409090909,
         "per_head_profit": 4168.261136363637,
         "net_margin": 16.96747810806783,
         "mom_headcount": -1.1235955056179803,
-        "mom_per_output": 19.222249040067176,
+        "mom_per_output": 19.272662496675295,
         "mom_per_profit": null,
-        "mom_output": 17.88267320815631,
+        "mom_output": 17.932520221431748,
         "mom_profit": null
       }
     },
@@ -166174,30 +166174,30 @@
           "month": "2026-09",
           "dept": "二部",
           "headcount": 22.0,
-          "net_output": 635780.38,
+          "net_output": 634681.13,
           "revenue": 482562.13,
           "net_profit": -56987.94,
           "profit_src": "xmt_profit_sheet4",
-          "per_head_output": 28899.10818181818,
+          "per_head_output": 28849.142272727273,
           "per_head_profit": -2590.360909090909,
           "net_margin": -11.809451354999615,
           "mom_headcount": -4.347826086956519,
-          "mom_per_output": -26.239166349038644,
+          "mom_per_output": -26.366697174055332,
           "mom_per_profit": -142.31733802366776
         },
         "2026-10": {
           "month": "2026-10",
           "dept": "二部",
           "headcount": 20.0,
-          "net_output": 842544.51,
+          "net_output": 841728.01,
           "revenue": 716470.59,
           "net_profit": 147560.07,
           "profit_src": "finance_pnl_l1",
-          "per_head_output": 42127.2255,
+          "per_head_output": 42086.4005,
           "per_head_profit": 7378.003500000001,
           "net_margin": 20.595412018237905,
           "mom_headcount": -9.090909090909093,
-          "mom_per_output": 45.773444754617955,
+          "mom_per_output": 45.88440828546456,
           "mom_per_profit": null
         }
       },
@@ -166463,15 +166463,15 @@
           "month": "2026-10",
           "dept": "六部",
           "headcount": 12.0,
-          "net_output": 209111.85,
+          "net_output": 209095.05,
           "revenue": 203932.82,
           "net_profit": -20219.77,
           "profit_src": "finance_pnl_l1",
-          "per_head_output": 17425.9875,
+          "per_head_output": 17424.587499999998,
           "per_head_profit": -1684.9808333333333,
           "net_margin": -9.914917079065546,
           "mom_headcount": -7.692307692307687,
-          "mom_per_output": 18.529519594549203,
+          "mom_per_output": 18.51999695903528,
           "mom_per_profit": null
         }
       },
@@ -166585,30 +166585,30 @@
           "month": "2026-09",
           "dept": "七部",
           "headcount": 16.0,
-          "net_output": 319244.43,
+          "net_output": 318158.79,
           "revenue": 267504.54,
           "net_profit": -2428.7,
           "profit_src": "xmt_profit_sheet4",
-          "per_head_output": 19952.776875,
+          "per_head_output": 19884.924375,
           "per_head_profit": -151.79375,
           "net_margin": -0.9079098246332566,
           "mom_headcount": 0.0,
-          "mom_per_output": -1.4246539744281361,
+          "mom_per_output": -1.7598746661695808,
           "mom_per_profit": -108.73927651154365
         },
         "2026-10": {
           "month": "2026-10",
           "dept": "七部",
           "headcount": 18.0,
-          "net_output": 291839.68,
+          "net_output": 291098.11,
           "revenue": 289316.12,
           "net_profit": 10105.2,
           "profit_src": "finance_pnl_l1",
-          "per_head_output": 16213.315555555555,
+          "per_head_output": 16172.117222222221,
           "per_head_profit": 561.4000000000001,
           "net_margin": 3.4927884419298865,
           "mom_headcount": 12.5,
-          "mom_per_output": -18.74155834484289,
+          "mom_per_output": -18.671467302363208,
           "mom_per_profit": null
         }
       }
@@ -166630,7 +166630,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-13 11:32:49",
+      "generated_at": "2026-12-13 18:01:30",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -167298,7 +167298,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-13 11:33:02"
+      "generated_at": "2026-12-13 18:01:42"
     },
     "by_dept": {
       "一部": {
@@ -167559,7 +167559,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-13 11:33:02"
+      "generated_at": "2026-12-13 18:01:42"
     },
     "monthly": [
       {
