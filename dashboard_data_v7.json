@@ -275,7 +275,7 @@
       ]
     },
     "data_through_day": 14,
-    "generated_at": "2026-12-15 14:17",
+    "generated_at": "2026-12-15 17:28",
     "expect_day": 14,
     "dept_last_day": {
       "一部": 14,
@@ -51042,8 +51042,8 @@
         "creator": null,
         "created": "2026/12/10",
         "deadline": "2026/12/12 19:00",
-        "done": "",
-        "progress": null,
+        "done": "12/12",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -51856,6 +51856,61 @@
         "creator": null,
         "created": "2026/12/15",
         "deadline": "2026/12/15 19:00",
+        "done": "",
+        "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "星辰二部王鑫试岗期面谈",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/15",
+        "deadline": "2026/12/15 19:00",
+        "done": "",
+        "progress": null,
+        "interviewee": "王鑫01",
+        "record": null
+      },
+      {
+        "task": "星辰一部冯雨杰离职面谈（优化）",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/15",
+        "deadline": "2026/12/15 19:00",
+        "done": "",
+        "progress": null,
+        "interviewee": "冯雨杰",
+        "record": null
+      },
+      {
+        "task": "星辰四部潘心怡离职面谈（优化）",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/15",
+        "deadline": "2026/12/15 19:00",
+        "done": "",
+        "progress": null,
+        "interviewee": "潘心怡",
+        "record": null
+      },
+      {
+        "task": "星辰二部薛研离职面谈（优化）",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/15",
+        "deadline": "",
+        "done": "",
+        "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "星辰二部闫萌调岗面谈",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/15",
+        "deadline": "",
         "done": "",
         "progress": null,
         "interviewee": null,
@@ -75445,6 +75500,51 @@
     "zaizhi_note": "XMT在职人员sheet4（前500条，超过500条时需分页补拉）",
     "shigang": [
       {
+        "name": "蒋培",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "已接",
+        "days": "-1",
+        "time": "2026/12/15"
+      },
+      {
+        "name": "杜祥坤",
+        "post": "新媒体编辑组长",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "",
+        "days": "0",
+        "time": "2026/12/15"
+      },
+      {
+        "name": "刘招慧",
+        "post": "税务会计",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "",
+        "days": "0",
+        "time": "2026/12/15"
+      },
+      {
+        "name": "丁晨阳",
+        "post": "PR专员",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "已接",
+        "days": "-1",
+        "time": "2026/12/15"
+      },
+      {
+        "name": "杨艳如",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "是",
+        "offer": "已接",
+        "days": "0",
+        "time": "2026/12/15"
+      },
+      {
         "name": "张刘芳",
         "post": "PR专员",
         "chushi": "是",
@@ -75765,7 +75865,7 @@
         "chushi": "是",
         "fushi": "是",
         "offer": "已接",
-        "days": "0",
+        "days": "-2",
         "time": "2026/12/09"
       },
       {
@@ -82597,51 +82697,6 @@
         "fushi": "是",
         "offer": "已接",
         "days": "19",
-        "time": "2026/10/22"
-      },
-      {
-        "name": "皮娅楠",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "1",
-        "time": "2026/10/22"
-      },
-      {
-        "name": "杨明阳",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "7",
-        "time": "2026/10/22"
-      },
-      {
-        "name": "何晴",
-        "post": "招聘专员",
-        "chushi": "是",
-        "fushi": "",
-        "offer": "待定",
-        "days": "0",
-        "time": "2026/10/22"
-      },
-      {
-        "name": "刘佳音",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "否",
-        "offer": "",
-        "days": "0",
-        "time": "2026/10/22"
-      },
-      {
-        "name": "刘洋萌",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "否",
-        "offer": "",
-        "days": "0",
         "time": "2026/10/22"
       }
     ],
@@ -91302,7 +91357,7 @@
           "net": 2193.4300000000003,
           "jf": 21.93,
           "group": "宠物一组",
-          "n": 13
+          "n": 12
         }
       },
       "uiko南极磷虾油": {
@@ -91328,7 +91383,7 @@
           "net": 2193.4300000000003,
           "jf": 21.93,
           "group": "宠物一组",
-          "n": 13
+          "n": 12
         }
       },
       "uiko鱼油": {
@@ -91354,7 +91409,7 @@
           "net": 2193.4300000000003,
           "jf": 21.93,
           "group": "宠物一组",
-          "n": 13
+          "n": 12
         }
       },
       "元气友滑板": {
@@ -91362,7 +91417,7 @@
           "net": 0.0,
           "jf": 0.0,
           "group": "百货一组",
-          "n": 18
+          "n": 19
         }
       },
       "uiko化毛球片": {
@@ -91551,6 +91606,12 @@
           "jf": 12.26,
           "group": "一组",
           "n": 4
+        },
+        "陈文广": {
+          "net": 0.0,
+          "jf": 0.0,
+          "group": "一组",
+          "n": 1
         }
       },
       "虎太郎夹心试吃": {
@@ -92000,7 +92061,7 @@
         "group": "百货一组"
       },
       "王硕硕": {
-        "n": 18,
+        "n": 19,
         "ks": 0.0,
         "jf": 0.0,
         "group": "百货一组"
@@ -92042,7 +92103,7 @@
         "group": ""
       },
       "张千姿": {
-        "n": 13,
+        "n": 12,
         "ks": 2193.43,
         "jf": 21.93,
         "group": "宠物一组"
@@ -92091,6 +92152,12 @@
         "ks": 216.72,
         "jf": 2.17,
         "group": "二组"
+      },
+      "陈文广": {
+        "n": 1,
+        "ks": 0.0,
+        "jf": 0.0,
+        "group": "一组"
       },
       "甘佳欣": {
         "n": 7,
@@ -92300,7 +92367,7 @@
           "group": "百货一组"
         },
         "王硕硕": {
-          "n": 18,
+          "n": 19,
           "ks": 0.0,
           "jf": 0.0,
           "group": "百货一组"
@@ -92342,7 +92409,7 @@
           "group": ""
         },
         "张千姿": {
-          "n": 13,
+          "n": 12,
           "ks": 2193.43,
           "jf": 21.93,
           "group": "宠物一组"
@@ -92391,6 +92458,12 @@
           "ks": 216.72,
           "jf": 2.17,
           "group": "二组"
+        },
+        "陈文广": {
+          "n": 1,
+          "ks": 0.0,
+          "jf": 0.0,
+          "group": "一组"
         },
         "甘佳欣": {
           "n": 7,
@@ -93915,7 +93988,7 @@
             "net": 2193.4300000000003,
             "jf": 21.93,
             "group": "宠物一组",
-            "n": 13
+            "n": 12
           }
         },
         "uiko南极磷虾油": {
@@ -93941,7 +94014,7 @@
             "net": 2193.4300000000003,
             "jf": 21.93,
             "group": "宠物一组",
-            "n": 13
+            "n": 12
           }
         },
         "uiko鱼油": {
@@ -93967,7 +94040,7 @@
             "net": 2193.4300000000003,
             "jf": 21.93,
             "group": "宠物一组",
-            "n": 13
+            "n": 12
           }
         },
         "元气友滑板": {
@@ -93975,7 +94048,7 @@
             "net": 0.0,
             "jf": 0.0,
             "group": "百货一组",
-            "n": 18
+            "n": 19
           }
         },
         "uiko化毛球片": {
@@ -94164,6 +94237,12 @@
             "jf": 12.26,
             "group": "一组",
             "n": 4
+          },
+          "陈文广": {
+            "net": 0.0,
+            "jf": 0.0,
+            "group": "一组",
+            "n": 1
           }
         },
         "虎太郎夹心试吃": {
@@ -97070,7 +97149,7 @@
               "s": 13.5262,
               "jf": 21.93,
               "net": 2193.43,
-              "c": 13
+              "c": 12
             },
             {
               "n": "王馨毅",
@@ -97161,7 +97240,7 @@
               "s": 13.5262,
               "jf": 21.93,
               "net": 2193.43,
-              "c": 13
+              "c": 12
             },
             {
               "n": "王馨毅",
@@ -97211,7 +97290,7 @@
               "s": 13.5262,
               "jf": 21.93,
               "net": 2193.43,
-              "c": 13
+              "c": 12
             },
             {
               "n": "王馨毅",
@@ -97261,7 +97340,7 @@
               "s": 100.0,
               "jf": 0.0,
               "net": 0.0,
-              "c": 18
+              "c": 19
             }
           ]
         },
@@ -107544,8 +107623,8 @@
     "二部": {
       "file": "_xc_jfdet_erbu.json",
       "kind": "detail",
-      "records": 795,
-      "kept": 46,
+      "records": 796,
+      "kept": 47,
       "det_person": {
         "许晓宁": 45.91,
         "王常红": 42.72,
@@ -107560,17 +107639,19 @@
         "郭孝亮": 14.66,
         "翁欣茹": 47.13,
         "张楠楠": 2.17,
-        "冯蔺城": 5.0
+        "冯蔺城": 5.0,
+        "陈文广": 0.0
       }
     },
     "三部": {
       "file": "_jf_sanbu.json",
       "kind": "detail",
-      "records": 238,
-      "kept": 4,
+      "records": 239,
+      "kept": 5,
       "det_person": {
         "翟文裕": 0.0,
-        "田荣娴": 0.0
+        "田荣娴": 0.0,
+        "陈文广": 0.0
       }
     },
     "六部": {
@@ -107648,7 +107729,8 @@
       "邵静芳": 5.55,
       "冯蔺城": 5.0,
       "张楠楠": 2.17,
-      "黄鹏倩": 0.0
+      "黄鹏倩": 0.0,
+      "陈文广": 0.0
     },
     "六部": {
       "陈书慧": 12.36,
@@ -122189,8 +122271,8 @@
       {
         "id": 134,
         "name": "BP工作进度表",
-        "expected": 1333,
-        "local": 1333,
+        "expected": 1338,
+        "local": 1338,
         "state": "正常",
         "file": "_hr_bp.json",
         "cat": "HR流程",
@@ -122229,8 +122311,8 @@
       {
         "id": 153,
         "name": "招聘数据表",
-        "expected": 6000,
-        "local": 6000,
+        "expected": 6006,
+        "local": 6006,
         "state": "正常",
         "file": "_hr_ziliao153.json",
         "cat": "招聘",
@@ -122269,8 +122351,8 @@
       {
         "id": 188,
         "name": "一部月度积分统计表",
-        "expected": 132,
-        "local": 132,
+        "expected": 131,
+        "local": 131,
         "state": "正常",
         "file": "_xc_jf_yibu.json",
         "cat": "积分月度",
@@ -122279,7 +122361,7 @@
       {
         "id": 192,
         "name": "三部积分表",
-        "expected": 238,
+        "expected": 239,
         "local": 236,
         "state": "已停抓",
         "file": "_xc_jfdet_sanbu.json",
@@ -122471,8 +122553,8 @@
       {
         "id": 226,
         "name": "二部积分表",
-        "expected": 795,
-        "local": 795,
+        "expected": 796,
+        "local": 796,
         "state": "正常",
         "file": "_xc_jfdet_erbu.json",
         "cat": "积分明细",
@@ -122481,8 +122563,8 @@
       {
         "id": 227,
         "name": "二部月度积分统计表",
-        "expected": 104,
-        "local": 104,
+        "expected": 105,
+        "local": 105,
         "state": "正常",
         "file": "_xc_jf_erbu.json",
         "cat": "积分月度",
@@ -122491,8 +122573,8 @@
       {
         "id": 228,
         "name": "招聘数据表(2)",
-        "expected": 6000,
-        "local": 6000,
+        "expected": 6006,
+        "local": 6006,
         "state": "正常",
         "file": "_ex_228.json",
         "cat": "招聘",
@@ -122509,12 +122591,12 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-15 14:16:18",
+    "time": "2026-12-15 17:27:01",
     "total": 35,
     "ok": 35,
     "bad": [],
     "bad_names": [],
-    "records_total": 24134,
+    "records_total": 24153,
     "by_cat": {
       "HR流程": 2,
       "产品人员": 2,
@@ -122535,7 +122617,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 195.4,
+      "age_h": 198.6,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -122546,10 +122628,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 177,
-      "fail_streak": 45,
+      "runs": 178,
+      "fail_streak": 46,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（195.4 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（198.6 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -139116,7 +139198,7 @@
         "post": "新媒体推广主管",
         "level": "M2",
         "need": 1.0,
-        "interview": 3.0,
+        "interview": 4.0,
         "offer": 1.0,
         "arrive": 1.0,
         "status": "已完成",
@@ -139127,7 +139209,7 @@
         "deadline": "2026/11/30",
         "salary": "8000-9000",
         "progress": 0.0,
-        "pass": 1.0
+        "pass": 2.0
       },
       {
         "no": "ZH2611137",
@@ -142739,7 +142821,7 @@
         "interview": 1.0,
         "offer": 0.0,
         "arrive": 0.0,
-        "status": "",
+        "status": "终止",
         "urgency": "c",
         "import": "一类",
         "owner": "苗梦菁",
@@ -142759,7 +142841,7 @@
         "interview": 0.0,
         "offer": 0.0,
         "arrive": 0.0,
-        "status": "",
+        "status": "终止",
         "urgency": "b",
         "import": "一类",
         "owner": "晋素敏",
@@ -142879,7 +142961,7 @@
         "interview": 0.0,
         "offer": 0.0,
         "arrive": 0.0,
-        "status": "",
+        "status": "终止",
         "urgency": "c",
         "import": "一类",
         "owner": "李彦鹏",
@@ -142939,7 +143021,7 @@
         "interview": 0.0,
         "offer": 0.0,
         "arrive": 0.0,
-        "status": "",
+        "status": "终止",
         "urgency": "c",
         "import": "一类",
         "owner": "李彦鹏",
@@ -143000,7 +143082,7 @@
         "offer": 0.0,
         "arrive": 0.0,
         "status": "",
-        "urgency": "s",
+        "urgency": "a",
         "import": "一类",
         "owner": "晋素敏",
         "apply": "2026/11/26",
@@ -143079,7 +143161,7 @@
         "interview": 0.0,
         "offer": 0.0,
         "arrive": 0.0,
-        "status": "",
+        "status": "终止",
         "urgency": "c",
         "import": "一类",
         "owner": "苗梦菁",
@@ -143099,7 +143181,7 @@
         "interview": 0.0,
         "offer": 0.0,
         "arrive": 0.0,
-        "status": "",
+        "status": "终止",
         "urgency": "b",
         "import": "一类",
         "owner": "晋素敏",
@@ -145116,8 +145198,8 @@
         "post": "新媒体编辑",
         "level": "",
         "need": 1.0,
-        "interview": 4.0,
-        "offer": 0.0,
+        "interview": 5.0,
+        "offer": 1.0,
         "arrive": 0.0,
         "status": "",
         "urgency": "b",
@@ -145127,7 +145209,7 @@
         "deadline": "2026/12/31",
         "salary": "",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612129",
@@ -145713,14 +145795,14 @@
     "stat": {
       "total": 947,
       "need_total": 947.0,
-      "interview_total": 2209.0,
-      "offer_total": 898.0,
+      "interview_total": 2211.0,
+      "offer_total": 899.0,
       "arrive_total": 678.0,
       "gap": 269.0,
       "fill_rate": 71.59,
       "by_status": {
         "已完成": 679,
-        "终止": 141,
+        "终止": 147,
         "未完成": 60
       },
       "by_top": {
@@ -145790,11 +145872,11 @@
   },
   "recruit_funnel": {
     "stat": {
-      "total": 6000,
+      "total": 6006,
       "by_source": {
-        "BOSS": 5237,
-        "(未填)": 500,
-        "内推": 119,
+        "BOSS": 5241,
+        "(未填)": 501,
+        "内推": 120,
         "转介绍": 61,
         "海鸥": 60,
         "其他": 14,
@@ -145803,11 +145885,11 @@
         "猎聘": 1
       },
       "by_stage": {
-        "其他/未推进": 2147,
+        "其他/未推进": 2148,
         "到岗": 1433,
         "过初试": 1212,
-        "已发offer未到岗": 726,
-        "过复试": 482
+        "已发offer未到岗": 729,
+        "过复试": 484
       },
       "interview_months": {
         "1900年01月": 487,
@@ -145831,7 +145913,7 @@
         "2026年09月": 334,
         "2026年10月": 555,
         "2026年11月": 638,
-        "2026年12月": 231
+        "2026年12月": 237
       },
       "arrive_months": {
         "2025年04月": 39,
@@ -145854,7 +145936,7 @@
         "2026年09月": 144,
         "2026年10月": 208,
         "2026年11月": 247,
-        "2026年12月": 104
+        "2026年12月": 106
       },
       "leave_months": {
         "2025年10月": 20,
@@ -145884,14 +145966,14 @@
         "李雪芹": 1348,
         "盛琦雅": 1239,
         "张帅涛": 985,
-        "柴鑫雅": 630,
+        "柴鑫雅": 632,
         "刘晓颖": 513,
         "霍怡彤": 471,
         "杨蓓蕾": 459,
-        "原桠栋": 401,
+        "原桠栋": 405,
         "李盼盼": 307,
         "李彦鹏": 297,
-        "张珂": 227,
+        "张珂": 228,
         "高秋慧": 218,
         "康豫盈": 201,
         "晋素敏": 190
@@ -146539,7 +146621,7 @@
         "month": "0"
       }
     ],
-    "src": "招聘数据表（sheet228）共 6000 条候选人记录"
+    "src": "招聘数据表（sheet228）共 6006 条候选人记录"
   },
   "recruit_ledger": {
     "rows": [
@@ -160592,7 +160674,7 @@
         "level": "p2-p3",
         "num": 1.0,
         "month": "2026年12月",
-        "urg": "s",
+        "urg": "a",
         "worktime": "9:30-12:30/14:00-19:00",
         "rest": "单双轮休",
         "salary": "4000-5000",
@@ -163681,7 +163763,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」",
-      "generated_at": "2026-12-15 14:17:02",
+      "generated_at": "2026-12-15 17:27:48",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -163704,10 +163786,8 @@
         "2026-10",
         "2026-11"
       ],
-      "pending_months": [
-        "2026-11"
-      ],
-      "raw_records": 1429
+      "pending_months": [],
+      "raw_records": 1753
     },
     "by_month": {
       "2026-02": [
@@ -166430,128 +166510,582 @@
       ],
       "2026-11": [
         {
-          "dept_raw": "创晖一部",
-          "lvl1": "",
-          "pending": true,
-          "headcount": null,
-          "fixed_cost": null,
-          "float_cost": null,
-          "total_cost": null,
-          "wage": null,
-          "avg_cost": null,
-          "avg_wage": null,
-          "reg_headcount": null,
-          "reg_wage": null,
-          "reg_cost": null,
-          "nonreg_headcount": null,
-          "nonreg_wage": null,
-          "nonreg_cost": null,
-          "net_output": 656187.16,
+          "dept_raw": "AMZ-卓越",
+          "lvl1": "双启",
+          "headcount": 6,
+          "fixed_cost": 20035.67,
+          "float_cost": 17172.33,
+          "total_cost": 37208.0,
+          "wage": 36155.66,
+          "avg_cost": 6201.33,
+          "avg_wage": 6025.94,
+          "reg_headcount": 3,
+          "reg_wage": 32114.0,
+          "reg_cost": 33130.34,
+          "nonreg_headcount": 3,
+          "nonreg_wage": 4041.66,
+          "nonreg_cost": 4077.66,
+          "net_output": 0.0,
           "cost_ratio": null,
           "wage_ratio": null
         },
         {
-          "dept_raw": "昭荣二部",
-          "lvl1": "",
-          "pending": true,
-          "headcount": null,
-          "fixed_cost": null,
-          "float_cost": null,
-          "total_cost": null,
-          "wage": null,
-          "avg_cost": null,
-          "avg_wage": null,
-          "reg_headcount": null,
-          "reg_wage": null,
-          "reg_cost": null,
-          "nonreg_headcount": null,
-          "nonreg_wage": null,
-          "nonreg_cost": null,
-          "net_output": 586638.58,
+          "dept_raw": "TK直播组",
+          "lvl1": "双启",
+          "headcount": 2,
+          "fixed_cost": 6542.33,
+          "float_cost": 247.92,
+          "total_cost": 6790.25,
+          "wage": 6766.25,
+          "avg_cost": 3395.12,
+          "avg_wage": 3383.12,
+          "reg_headcount": 0,
+          "reg_wage": 0.0,
+          "reg_cost": 0.0,
+          "nonreg_headcount": 2,
+          "nonreg_wage": 6766.25,
+          "nonreg_cost": 6790.25,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "人资部",
+          "lvl1": "组织效能中心",
+          "headcount": 6,
+          "fixed_cost": 31240.34,
+          "float_cost": 6436.67,
+          "total_cost": 37677.01,
+          "wage": 36436.67,
+          "avg_cost": 6279.5,
+          "avg_wage": 6072.78,
+          "reg_headcount": 2,
+          "reg_wage": 16700.0,
+          "reg_cost": 17892.34,
+          "nonreg_headcount": 4,
+          "nonreg_wage": 19736.67,
+          "nonreg_cost": 19784.67,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "创晖一部",
+          "lvl1": "绒光-Elite事业部",
+          "headcount": 28,
+          "fixed_cost": 97956.14,
+          "float_cost": 36171.0,
+          "total_cost": 134127.14,
+          "wage": 128701.44,
+          "avg_cost": 4790.26,
+          "avg_wage": 4596.48,
+          "reg_headcount": 15,
+          "reg_wage": 101380.85,
+          "reg_cost": 106650.55,
+          "nonreg_headcount": 13,
+          "nonreg_wage": 27320.59,
+          "nonreg_cost": 27476.59,
+          "net_output": 656187.16,
+          "cost_ratio": 20.44,
+          "wage_ratio": 19.61
+        },
+        {
+          "dept_raw": "和煦八部",
+          "lvl1": "绒光-Elite事业部",
+          "headcount": 7,
+          "fixed_cost": 8743.78,
+          "float_cost": 572.8,
+          "total_cost": 9316.58,
+          "wage": 9232.58,
+          "avg_cost": 1330.94,
+          "avg_wage": 1318.94,
+          "reg_headcount": 0,
+          "reg_wage": 0.0,
+          "reg_cost": 0.0,
+          "nonreg_headcount": 7,
+          "nonreg_wage": 9232.58,
+          "nonreg_cost": 9316.58,
+          "net_output": 22169.7,
+          "cost_ratio": 42.02,
+          "wage_ratio": 41.65
+        },
+        {
+          "dept_raw": "商务部",
+          "lvl1": "渠道运营部",
+          "headcount": 4,
+          "fixed_cost": 13669.74,
+          "float_cost": 2680.0,
+          "total_cost": 16349.74,
+          "wage": 16301.74,
+          "avg_cost": 4087.43,
+          "avg_wage": 4075.43,
+          "reg_headcount": 0,
+          "reg_wage": 0.0,
+          "reg_cost": 0.0,
+          "nonreg_headcount": 4,
+          "nonreg_wage": 16301.74,
+          "nonreg_cost": 16349.74,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "学习项目组",
+          "lvl1": "双启",
+          "headcount": 6,
+          "fixed_cost": 23907.68,
+          "float_cost": 5017.19,
+          "total_cost": 28924.87,
+          "wage": 26892.19,
+          "avg_cost": 4820.81,
+          "avg_wage": 4482.03,
+          "reg_headcount": 4,
+          "reg_wage": 22509.69,
+          "reg_cost": 24518.37,
+          "nonreg_headcount": 2,
+          "nonreg_wage": 4382.5,
+          "nonreg_cost": 4406.5,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "年入百万组",
+          "lvl1": "创新项目部",
+          "headcount": 1,
+          "fixed_cost": 1212.34,
+          "float_cost": 0.0,
+          "total_cost": 1212.34,
+          "wage": 0.0,
+          "avg_cost": 1212.34,
+          "avg_wage": 0.0,
+          "reg_headcount": 0,
+          "reg_wage": 0.0,
+          "reg_cost": 0.0,
+          "nonreg_headcount": 1,
+          "nonreg_wage": 0.0,
+          "nonreg_cost": 1212.34,
+          "net_output": 0.0,
           "cost_ratio": null,
           "wage_ratio": null
         },
         {
           "dept_raw": "慧晟三部",
-          "lvl1": "",
-          "pending": true,
-          "headcount": null,
-          "fixed_cost": null,
-          "float_cost": null,
-          "total_cost": null,
-          "wage": null,
-          "avg_cost": null,
-          "avg_wage": null,
-          "reg_headcount": null,
-          "reg_wage": null,
-          "reg_cost": null,
-          "nonreg_headcount": null,
-          "nonreg_wage": null,
-          "nonreg_cost": null,
+          "lvl1": "绒光-Elite事业部",
+          "headcount": 6,
+          "fixed_cost": 23769.73,
+          "float_cost": 2414.55,
+          "total_cost": 26184.28,
+          "wage": 25131.94,
+          "avg_cost": 4364.05,
+          "avg_wage": 4188.66,
+          "reg_headcount": 3,
+          "reg_wage": 14160.99,
+          "reg_cost": 15177.33,
+          "nonreg_headcount": 3,
+          "nonreg_wage": 10970.95,
+          "nonreg_cost": 11006.95,
           "net_output": 61653.16,
+          "cost_ratio": 42.47,
+          "wage_ratio": 40.76
+        },
+        {
+          "dept_raw": "推广引流组",
+          "lvl1": "创新项目部",
+          "headcount": 10,
+          "fixed_cost": 33162.84,
+          "float_cost": 8684.28,
+          "total_cost": 41847.12,
+          "wage": 40746.78,
+          "avg_cost": 4184.71,
+          "avg_wage": 4074.68,
+          "reg_headcount": 2,
+          "reg_wage": 9342.28,
+          "reg_cost": 9366.28,
+          "nonreg_headcount": 8,
+          "nonreg_wage": 31404.5,
+          "nonreg_cost": 32480.84,
+          "net_output": 0.0,
           "cost_ratio": null,
           "wage_ratio": null
         },
         {
-          "dept_raw": "晗盛六部",
-          "lvl1": "",
-          "pending": true,
-          "headcount": null,
-          "fixed_cost": null,
-          "float_cost": null,
-          "total_cost": null,
-          "wage": null,
-          "avg_cost": null,
-          "avg_wage": null,
-          "reg_headcount": null,
-          "reg_wage": null,
-          "reg_cost": null,
-          "nonreg_headcount": null,
-          "nonreg_wage": null,
-          "nonreg_cost": null,
-          "net_output": 172937.18,
+          "dept_raw": "旭阳九部",
+          "lvl1": "绒光-Elite事业部",
+          "headcount": 3,
+          "fixed_cost": 9475.67,
+          "float_cost": 1253.93,
+          "total_cost": 10729.6,
+          "wage": 10693.6,
+          "avg_cost": 3576.53,
+          "avg_wage": 3564.53,
+          "reg_headcount": 0,
+          "reg_wage": 0.0,
+          "reg_cost": 0.0,
+          "nonreg_headcount": 3,
+          "nonreg_wage": 10693.6,
+          "nonreg_cost": 10729.6,
+          "net_output": 0.0,
           "cost_ratio": null,
           "wage_ratio": null
+        },
+        {
+          "dept_raw": "星灿-Luck部",
+          "lvl1": "渠道运营部",
+          "headcount": 9,
+          "fixed_cost": 13850.84,
+          "float_cost": 2224.23,
+          "total_cost": 16075.07,
+          "wage": 14986.73,
+          "avg_cost": 1786.12,
+          "avg_wage": 1665.19,
+          "reg_headcount": 2,
+          "reg_wage": 10847.1,
+          "reg_cost": 11851.44,
+          "nonreg_headcount": 7,
+          "nonreg_wage": 4139.63,
+          "nonreg_cost": 4223.63,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "星辰一部",
+          "lvl1": "望辰-Crown事业部",
+          "headcount": 25,
+          "fixed_cost": 85606.43,
+          "float_cost": 65287.54,
+          "total_cost": 150893.97,
+          "wage": 146613.63,
+          "avg_cost": 6035.76,
+          "avg_wage": 5864.55,
+          "reg_headcount": 6,
+          "reg_wage": 84499.05,
+          "reg_cost": 88551.39,
+          "nonreg_headcount": 19,
+          "nonreg_wage": 62114.58,
+          "nonreg_cost": 62342.58,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "星辰三部",
+          "lvl1": "望辰-Crown事业部",
+          "headcount": 14,
+          "fixed_cost": 42256.95,
+          "float_cost": 15515.2,
+          "total_cost": 57772.15,
+          "wage": 55643.47,
+          "avg_cost": 4126.58,
+          "avg_wage": 3974.53,
+          "reg_headcount": 5,
+          "reg_wage": 32113.67,
+          "reg_cost": 34134.35,
+          "nonreg_headcount": 9,
+          "nonreg_wage": 23529.8,
+          "nonreg_cost": 23637.8,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "星辰二部",
+          "lvl1": "望辰-Crown事业部",
+          "headcount": 28,
+          "fixed_cost": 65239.54,
+          "float_cost": 60608.63,
+          "total_cost": 125848.17,
+          "wage": 123551.49,
+          "avg_cost": 4494.58,
+          "avg_wage": 4412.55,
+          "reg_headcount": 10,
+          "reg_wage": 100331.93,
+          "reg_cost": 102412.61,
+          "nonreg_headcount": 18,
+          "nonreg_wage": 23219.56,
+          "nonreg_cost": 23435.56,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "星辰四部",
+          "lvl1": "创新项目部",
+          "headcount": 11,
+          "fixed_cost": 16429.83,
+          "float_cost": 1880.18,
+          "total_cost": 18310.01,
+          "wage": 18178.01,
+          "avg_cost": 1664.55,
+          "avg_wage": 1652.55,
+          "reg_headcount": 0,
+          "reg_wage": 0.0,
+          "reg_cost": 0.0,
+          "nonreg_headcount": 11,
+          "nonreg_wage": 18178.01,
+          "nonreg_cost": 18310.01,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "昭荣二部",
+          "lvl1": "绒光-Elite事业部",
+          "headcount": 20,
+          "fixed_cost": 68029.71,
+          "float_cost": 18944.45,
+          "total_cost": 86974.16,
+          "wage": 81644.46,
+          "avg_cost": 4348.71,
+          "avg_wage": 4082.22,
+          "reg_headcount": 10,
+          "reg_wage": 64398.46,
+          "reg_cost": 69608.16,
+          "nonreg_headcount": 10,
+          "nonreg_wage": 17246.0,
+          "nonreg_cost": 17366.0,
+          "net_output": 586638.58,
+          "cost_ratio": 14.83,
+          "wage_ratio": 13.92
         },
         {
           "dept_raw": "昱升七部",
-          "lvl1": "",
-          "pending": true,
-          "headcount": null,
-          "fixed_cost": null,
-          "float_cost": null,
-          "total_cost": null,
-          "wage": null,
-          "avg_cost": null,
-          "avg_wage": null,
-          "reg_headcount": null,
-          "reg_wage": null,
-          "reg_cost": null,
-          "nonreg_headcount": null,
-          "nonreg_wage": null,
-          "nonreg_cost": null,
+          "lvl1": "绒光-Elite事业部",
+          "headcount": 17,
+          "fixed_cost": 51383.06,
+          "float_cost": 11901.96,
+          "total_cost": 63285.02,
+          "wage": 60140.0,
+          "avg_cost": 3722.65,
+          "avg_wage": 3537.65,
+          "reg_headcount": 6,
+          "reg_wage": 36139.33,
+          "reg_cost": 39152.35,
+          "nonreg_headcount": 11,
+          "nonreg_wage": 24000.67,
+          "nonreg_cost": 24132.67,
           "net_output": 287368.67,
+          "cost_ratio": 22.02,
+          "wage_ratio": 20.93
+        },
+        {
+          "dept_raw": "晗盛六部",
+          "lvl1": "绒光-Elite事业部",
+          "headcount": 7,
+          "fixed_cost": 31920.67,
+          "float_cost": 5028.35,
+          "total_cost": 36949.02,
+          "wage": 33924.0,
+          "avg_cost": 5278.43,
+          "avg_wage": 4846.29,
+          "reg_headcount": 4,
+          "reg_wage": 22000.39,
+          "reg_cost": 24989.41,
+          "nonreg_headcount": 3,
+          "nonreg_wage": 11923.61,
+          "nonreg_cost": 11959.61,
+          "net_output": 172937.18,
+          "cost_ratio": 21.37,
+          "wage_ratio": 19.62
+        },
+        {
+          "dept_raw": "曦跃-Win部",
+          "lvl1": "渠道运营部",
+          "headcount": 6,
+          "fixed_cost": 30243.36,
+          "float_cost": 4973.79,
+          "total_cost": 35217.15,
+          "wage": 31223.79,
+          "avg_cost": 5869.52,
+          "avg_wage": 5203.97,
+          "reg_headcount": 5,
+          "reg_wage": 28223.79,
+          "reg_cost": 32205.15,
+          "nonreg_headcount": 1,
+          "nonreg_wage": 3000.0,
+          "nonreg_cost": 3012.0,
+          "net_output": 0.0,
           "cost_ratio": null,
           "wage_ratio": null
         },
         {
-          "dept_raw": "和煦八部",
-          "lvl1": "",
-          "pending": true,
-          "headcount": null,
-          "fixed_cost": null,
-          "float_cost": null,
-          "total_cost": null,
-          "wage": null,
-          "avg_cost": null,
-          "avg_wage": null,
-          "reg_headcount": null,
-          "reg_wage": null,
-          "reg_cost": null,
-          "nonreg_headcount": null,
-          "nonreg_wage": null,
-          "nonreg_cost": null,
-          "net_output": 22169.7,
+          "dept_raw": "盈光-Elite事业部",
+          "lvl1": "创新项目部",
+          "headcount": 21,
+          "fixed_cost": 47279.44,
+          "float_cost": 7871.03,
+          "total_cost": 55150.47,
+          "wage": 54898.47,
+          "avg_cost": 2626.21,
+          "avg_wage": 2614.21,
+          "reg_headcount": 2,
+          "reg_wage": 14845.77,
+          "reg_cost": 14869.77,
+          "nonreg_headcount": 19,
+          "nonreg_wage": 40052.7,
+          "nonreg_cost": 40280.7,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "盛视",
+          "lvl1": "创新项目部",
+          "headcount": 12,
+          "fixed_cost": 28120.67,
+          "float_cost": 2127.4,
+          "total_cost": 30248.07,
+          "wage": 30104.07,
+          "avg_cost": 2520.67,
+          "avg_wage": 2508.67,
+          "reg_headcount": 0,
+          "reg_wage": 0.0,
+          "reg_cost": 0.0,
+          "nonreg_headcount": 12,
+          "nonreg_wage": 30104.07,
+          "nonreg_cost": 30248.07,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "绒光-Elite事业部",
+          "lvl1": "绒光-Elite事业部",
+          "headcount": 1,
+          "fixed_cost": 23492.34,
+          "float_cost": 3472.0,
+          "total_cost": 26964.34,
+          "wage": 24472.0,
+          "avg_cost": 26964.34,
+          "avg_wage": 24472.0,
+          "reg_headcount": 1,
+          "reg_wage": 24472.0,
+          "reg_cost": 26964.34,
+          "nonreg_headcount": 0,
+          "nonreg_wage": 0.0,
+          "nonreg_cost": 0.0,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "远航-业绩第一组",
+          "lvl1": "双启",
+          "headcount": 29,
+          "fixed_cost": 69099.33,
+          "float_cost": 44754.94,
+          "total_cost": 113854.27,
+          "wage": 112337.93,
+          "avg_cost": 3926.01,
+          "avg_wage": 3873.72,
+          "reg_headcount": 5,
+          "reg_wage": 59543.19,
+          "reg_cost": 60771.53,
+          "nonreg_headcount": 24,
+          "nonreg_wage": 52794.74,
+          "nonreg_cost": 53082.74,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "远航-亿百万组",
+          "lvl1": "双启",
+          "headcount": 10,
+          "fixed_cost": 37283.75,
+          "float_cost": 8786.9,
+          "total_cost": 46070.65,
+          "wage": 45950.65,
+          "avg_cost": 4607.07,
+          "avg_wage": 4595.07,
+          "reg_headcount": 1,
+          "reg_wage": 13309.89,
+          "reg_cost": 13321.89,
+          "nonreg_headcount": 9,
+          "nonreg_wage": 32640.76,
+          "nonreg_cost": 32748.76,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "远航-全员爆单组",
+          "lvl1": "双启",
+          "headcount": 1,
+          "fixed_cost": 4120.33,
+          "float_cost": -10.0,
+          "total_cost": 4110.33,
+          "wage": 4098.33,
+          "avg_cost": 4110.33,
+          "avg_wage": 4098.33,
+          "reg_headcount": 0,
+          "reg_wage": 0.0,
+          "reg_cost": 0.0,
+          "nonreg_headcount": 1,
+          "nonreg_wage": 4098.33,
+          "nonreg_cost": 4110.33,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "远航-扶摇直上组",
+          "lvl1": "双启",
+          "headcount": 19,
+          "fixed_cost": 37766.67,
+          "float_cost": 5972.68,
+          "total_cost": 43739.35,
+          "wage": 42531.01,
+          "avg_cost": 2302.07,
+          "avg_wage": 2238.47,
+          "reg_headcount": 1,
+          "reg_wage": 8054.51,
+          "reg_cost": 9046.85,
+          "nonreg_headcount": 18,
+          "nonreg_wage": 34476.5,
+          "nonreg_cost": 34692.5,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "远航-搞钱天团",
+          "lvl1": "双启",
+          "headcount": 4,
+          "fixed_cost": 23490.84,
+          "float_cost": 20673.23,
+          "total_cost": 44164.07,
+          "wage": 42635.73,
+          "avg_cost": 11041.02,
+          "avg_wage": 10658.93,
+          "reg_headcount": 1,
+          "reg_wage": 27563.63,
+          "reg_cost": 29055.97,
+          "nonreg_headcount": 3,
+          "nonreg_wage": 15072.1,
+          "nonreg_cost": 15108.1,
+          "net_output": 0.0,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "销售一组",
+          "lvl1": "销售部",
+          "headcount": 1,
+          "fixed_cost": 1803.67,
+          "float_cost": 178.33,
+          "total_cost": 1982.0,
+          "wage": 1970.0,
+          "avg_cost": 1982.0,
+          "avg_wage": 1970.0,
+          "reg_headcount": 0,
+          "reg_wage": 0.0,
+          "reg_cost": 0.0,
+          "nonreg_headcount": 1,
+          "nonreg_wage": 1970.0,
+          "nonreg_cost": 1982.0,
+          "net_output": 0.0,
           "cost_ratio": null,
           "wage_ratio": null
         }
@@ -166678,17 +167212,16 @@
     },
     "2026-11": {
       "depts": 6,
-      "pending": true,
-      "headcount": null,
-      "total_cost": null,
-      "wage": null,
-      "avg_cost": null,
+      "headcount": 85,
+      "total_cost": 356836.2,
+      "wage": 338774.42,
+      "avg_cost": 4198.07,
       "net_output": 1786954.45,
-      "cost_ratio": null,
-      "reg_headcount": null,
-      "reg_cost": null,
-      "nonreg_headcount": null,
-      "nonreg_cost": null
+      "cost_ratio": 19.97,
+      "reg_headcount": 38,
+      "reg_cost": 255577.8,
+      "nonreg_headcount": 47,
+      "nonreg_cost": 101258.4
     }
   },
   "eff_total": {
@@ -166802,7 +167335,7 @@
     "note": "八部无人效表数据，人效合计仅含 5 个部门；当月列为工作台实时核算（MTD），历史月为源表/归档权威值"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-15 14:17:16",
+    "generated_at": "2026-12-15 17:28:01",
     "months": [
       "2026-02",
       "2026-03",
@@ -166953,15 +167486,15 @@
       "2026-10": {
         "month": "2026-10",
         "dept": "合计",
-        "headcount": 88.0,
+        "headcount": 87.0,
         "net_output": 2348779.75,
         "revenue": 2161823.8,
         "net_profit": 366806.98000000004,
-        "per_head_output": 26690.678977272728,
-        "per_head_profit": 4168.261136363637,
+        "per_head_output": 26997.4683908046,
+        "per_head_profit": 4216.1721839080465,
         "net_margin": 16.96747810806783,
-        "mom_headcount": -1.1235955056179803,
-        "mom_per_output": 18.957822208021426,
+        "mom_headcount": -2.2471910112359605,
+        "mom_per_output": 20.3251534977688,
         "mom_per_profit": null,
         "mom_output": 17.621217464111073,
         "mom_profit": null
@@ -167092,17 +167625,17 @@
         "2026-10": {
           "month": "2026-10",
           "dept": "一部",
-          "headcount": 30.0,
+          "headcount": 29.0,
           "net_output": 907105.88,
           "revenue": 853280.7,
           "net_profit": 208233.32,
           "profit_src": "finance_pnl_l1",
-          "per_head_output": 30236.862666666668,
-          "per_head_profit": 6941.1106666666665,
+          "per_head_output": 31279.513103448277,
+          "per_head_profit": 7180.459310344828,
           "net_margin": 24.403847409181996,
-          "mom_headcount": 15.384615384615374,
-          "mom_per_output": 10.866041614438405,
-          "mom_per_profit": 411.85126506735423
+          "mom_headcount": 11.538461538461542,
+          "mom_per_output": 14.6890085666604,
+          "mom_per_profit": 429.50130869036656
         }
       },
       "二部": {
@@ -167671,7 +168204,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-15 14:17:02",
+      "generated_at": "2026-12-15 17:27:48",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -168339,7 +168872,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-15 14:17:16"
+      "generated_at": "2026-12-15 17:28:01"
     },
     "by_dept": {
       "一部": {
@@ -168601,7 +169134,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-15 14:17:16"
+      "generated_at": "2026-12-15 17:28:01"
     },
     "monthly": [
       {
@@ -168906,18 +169439,18 @@
       },
       {
         "month": "2026-12",
-        "interview": 231,
-        "pass1": 162,
-        "pass2": 110,
+        "interview": 237,
+        "pass1": 167,
+        "pass2": 115,
         "trial": 85,
         "onboard": 35,
-        "offer": 88,
-        "r1": 70.13,
-        "r2": 67.9,
-        "r3": 77.27,
+        "offer": 91,
+        "r1": 70.46,
+        "r2": 68.86,
+        "r3": 73.91,
         "r4": 41.18,
-        "r_offer": 38.1,
-        "r_all": 15.15
+        "r_offer": 38.4,
+        "r_all": 14.77
       }
     ],
     "weekly": [
@@ -169023,10 +169556,10 @@
       {
         "week": "2026-W51",
         "date": "2026-12-14",
-        "interview": 8,
-        "pass": 1,
+        "interview": 14,
+        "pass": 6,
         "trial": 13,
-        "offer": 1,
+        "offer": 4,
         "keep": 12
       }
     ],
@@ -169073,11 +169606,11 @@
       },
       {
         "name": "王雨馨",
-        "pass": 112,
-        "offer": 91,
+        "pass": 113,
+        "offer": 92,
         "onboard": 43,
-        "pass_rate": 74.67,
-        "interview": 150
+        "pass_rate": 74.83,
+        "interview": 151
       },
       {
         "name": "崔彤",
@@ -169731,18 +170264,18 @@
     ],
     "latest": {
       "month": "2026-12",
-      "interview": 231,
-      "pass1": 162,
-      "pass2": 110,
+      "interview": 237,
+      "pass1": 167,
+      "pass2": 115,
       "trial": 85,
       "onboard": 35,
-      "offer": 88,
-      "r1": 70.13,
-      "r2": 67.9,
-      "r3": 77.27,
+      "offer": 91,
+      "r1": 70.46,
+      "r2": 68.86,
+      "r3": 73.91,
       "r4": 41.18,
-      "r_offer": 38.1,
-      "r_all": 15.15
+      "r_offer": 38.4,
+      "r_all": 14.77
     }
   },
   "talent_perf": [
@@ -171622,8 +172155,8 @@
     "summary": {
       "cards": 6,
       "bp_objects": 5,
-      "mgr_objects": 19,
-      "objects": 24,
+      "mgr_objects": 20,
+      "objects": 25,
       "bp_rules": [
         "R1",
         "R6"
@@ -172000,6 +172533,16 @@
     "r5": {
       "items": [
         {
+          "dept": "二部",
+          "name": "陈文广",
+          "mtd": 0.0,
+          "ratio": 0.0,
+          "dept_avg": 17804.97,
+          "cover": 37.6,
+          "owner": "MGR",
+          "action": "部门负责人做绩效改进沟通；若连续两月低于 25%，BP 启动调岗/淘汰评估"
+        },
+        {
           "dept": "六部",
           "name": "庾云龙",
           "mtd": 0.0,
@@ -172040,7 +172583,7 @@
           "action": "部门负责人做绩效改进沟通；若连续两月低于 25%，BP 启动调岗/淘汰评估"
         }
       ],
-      "total_hit": 4,
+      "total_hit": 5,
       "dup_in_r4": 3,
       "skipped": [
         "三部（当月无业绩划分记录）"
