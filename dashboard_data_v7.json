@@ -234,7 +234,7 @@
       ]
     },
     "data_through_day": 18,
-    "generated_at": "2026-12-19 11:01",
+    "generated_at": "2026-12-19 17:31",
     "expect_day": 18,
     "dept_last_day": {
       "一部": 18,
@@ -51379,13 +51379,13 @@
         "record": null
       },
       {
-        "task": "拉取李然团队人效，梳理李然团队人员，不合适进行优化",
+        "task": "拉取李然团队人效，梳理李然团队情况，与李然做初步沟通",
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/12/12",
-        "deadline": "",
-        "done": "",
-        "progress": null,
+        "deadline": "2026/12/19 17:02",
+        "done": "12/19",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -51841,13 +51841,13 @@
         "record": null
       },
       {
-        "task": "亚马逊独立线试用期目标责任书同步更新",
+        "task": "亚马逊独立线试用期目标责任书同步更新+对应不同职级首月入职目标制定标准以及完成目标对应带薪休假标准",
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/12/16",
         "deadline": "2026/12/18 19:52",
-        "done": "12/18",
-        "progress": null,
+        "done": "12/19",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       },
@@ -52062,6 +52062,50 @@
       },
       {
         "task": "李秀琦晋升调薪沟通",
+        "owner": "朱思雨",
+        "creator": null,
+        "created": "2026/12/19",
+        "deadline": "",
+        "done": "",
+        "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "策划转岗人员的欢迎仪式相关方案",
+        "owner": "朱思雨",
+        "creator": null,
+        "created": "2026/12/19",
+        "deadline": "",
+        "done": "",
+        "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "双启李洋试岗期面谈",
+        "owner": "朱思雨",
+        "creator": null,
+        "created": "2026/12/19",
+        "deadline": "",
+        "done": "",
+        "progress": null,
+        "interviewee": "李洋",
+        "record": null
+      },
+      {
+        "task": "双启王冰冰（组长）试岗期面谈",
+        "owner": "朱思雨",
+        "creator": null,
+        "created": "2026/12/19",
+        "deadline": "",
+        "done": "",
+        "progress": null,
+        "interviewee": "王冰冰01",
+        "record": null
+      },
+      {
+        "task": "双启小组工位牌、门牌定制对接",
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/12/19",
@@ -123423,8 +123467,8 @@
       {
         "id": 134,
         "name": "BP工作进度表",
-        "expected": 1358,
-        "local": 1358,
+        "expected": 1362,
+        "local": 1362,
         "state": "正常",
         "file": "_hr_bp.json",
         "cat": "HR流程",
@@ -123743,12 +123787,12 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-19 11:00:30",
+    "time": "2026-12-19 17:30:41",
     "total": 35,
     "ok": 35,
     "bad": [],
     "bad_names": [],
-    "records_total": 24321,
+    "records_total": 24325,
     "by_cat": {
       "HR流程": 2,
       "产品人员": 2,
@@ -123769,7 +123813,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 288.2,
+      "age_h": 294.7,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -123780,10 +123824,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 198,
-      "fail_streak": 66,
+      "runs": 199,
+      "fail_streak": 67,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（288.2 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（294.7 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -164989,7 +165033,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」",
-      "generated_at": "2026-12-19 11:01:13",
+      "generated_at": "2026-12-19 17:31:25",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -168561,7 +168605,7 @@
     "note": "八部无人效表数据，人效合计仅含 5 个部门；当月列为工作台实时核算（MTD），历史月为源表/归档权威值"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-19 11:01:25",
+    "generated_at": "2026-12-19 17:31:38",
     "months": [
       "2026-02",
       "2026-03",
@@ -169522,7 +169566,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-19 11:01:13",
+      "generated_at": "2026-12-19 17:31:25",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -170590,7 +170634,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-19 11:01:25"
+      "generated_at": "2026-12-19 17:31:38"
     },
     "by_dept": {
       "一部": {
@@ -170852,7 +170896,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-19 11:01:25"
+      "generated_at": "2026-12-19 17:31:38"
     },
     "monthly": [
       {
