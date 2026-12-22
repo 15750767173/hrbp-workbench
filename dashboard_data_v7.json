@@ -18,7 +18,7 @@
         "excl_note": "",
         "transfer_note": "",
         "eff_target": 56000.0,
-        "actual": 577717.44,
+        "actual": 577694.44,
         "actual_jul": 473855.72,
         "actual_prev": 473855.72,
         "completion": 68.8,
@@ -31,9 +31,9 @@
         "trial_count": 5,
         "shigang_count": 0,
         "shigang_list": [],
-        "yesterday_actual": 26034.18,
-        "daily_eff": 1370.22,
-        "monthly_eff": 30406.18,
+        "yesterday_actual": 26023.18,
+        "daily_eff": 1369.64,
+        "monthly_eff": 30404.97,
         "prev_staff": 21,
         "prev_month_eff": 29163.87
       },
@@ -48,7 +48,7 @@
         "excl_note": "",
         "transfer_note": "郭孝亮 已调出本部门 → 盈光-Elite事业部；<b>自本月起不计入本部门人员数 / 人均人效</b>，其历史业绩仍完整保留在本部门。",
         "eff_target": 61333.33,
-        "actual": 427955.41,
+        "actual": 427952.41,
         "actual_jul": 497802.38,
         "actual_prev": 497802.38,
         "completion": 46.5,
@@ -61,9 +61,9 @@
         "trial_count": 5,
         "shigang_count": 0,
         "shigang_list": [],
-        "yesterday_actual": 13837.08,
-        "daily_eff": 864.82,
-        "monthly_eff": 26747.21,
+        "yesterday_actual": 13834.08,
+        "daily_eff": 864.63,
+        "monthly_eff": 26747.03,
         "absorbed_from": [
           "三部"
         ],
@@ -227,7 +227,7 @@
       ]
     },
     "data_through_day": 21,
-    "generated_at": "2026-12-22 11:01",
+    "generated_at": "2026-12-22 11:51",
     "expect_day": 21,
     "dept_last_day": {
       "一部": 22,
@@ -15350,7 +15350,7 @@
           "2026-09": "701,858.60",
           "2026-10": "916,606.04",
           "2026-11": "656,187.16",
-          "2026-12": "577,717.44"
+          "2026-12": "577,694.44"
         },
         "rate": {
           "2026-08": "112.66%",
@@ -15364,7 +15364,7 @@
           "2026-09": "35,992.75",
           "2026-10": "40,738.05",
           "2026-11": "29,163.87",
-          "2026-12": "29,626.54"
+          "2026-12": "29,625.36"
         },
         "regular": {
           "2026-08": "11",
@@ -15392,14 +15392,14 @@
           "2026-09": "529,911.54",
           "2026-10": "722,661.99",
           "2026-11": "580,585.09",
-          "2026-12": "473,913.89"
+          "2026-12": "473,890.89"
         },
         "reg_eff": {
           "2026-08": "74,743.83",
           "2026-09": "40,762.43",
           "2026-10": "55,589.38",
           "2026-11": "41,470.36",
-          "2026-12": "33,850.99"
+          "2026-12": "33,849.35"
         },
         "nonreg_output": {
           "2026-08": "139,435.98",
@@ -15460,7 +15460,7 @@
           "sep": "26,589.00 ✘",
           "oct": "51,980.82",
           "nov": "86,788.13",
-          "dec": "59,018.30"
+          "dec": "59,008.01"
         },
         {
           "name": "赖佳",
@@ -15784,7 +15784,7 @@
               "2026-09": "171,934.65",
               "2026-10": "285,530.21",
               "2026-11": "232,309.51",
-              "2026-12": "200,963.41"
+              "2026-12": "200,940.41"
             },
             "rate": {
               "2026-08": "65.43%",
@@ -15798,7 +15798,7 @@
               "2026-09": "26,451.48",
               "2026-10": "38,070.69",
               "2026-11": "33,187.07",
-              "2026-12": "25,120.43"
+              "2026-12": "25,117.55"
             },
             "regular": {
               "2026-08": "2",
@@ -15826,14 +15826,14 @@
               "2026-09": "94,513.87",
               "2026-10": "229,449.49",
               "2026-11": "225,251.93",
-              "2026-12": "200,963.41"
+              "2026-12": "200,940.41"
             },
             "reg_eff": {
               "2026-08": "19,716.56",
               "2026-09": "23,628.47",
               "2026-10": "45,889.90",
               "2026-11": "37,541.99",
-              "2026-12": "33,493.90"
+              "2026-12": "33,490.07"
             },
             "nonreg_output": {
               "2026-08": "117,610.44",
@@ -15852,7 +15852,7 @@
       ],
       "nb_nov": {
         "live": 5,
-        "live_amt": 171273.42,
+        "live_amt": 171263.13,
         "exit": 11,
         "exit_amt": 0.0,
         "noreg": 0,
@@ -15888,7 +15888,7 @@
           "2026-09": "436,376.80",
           "2026-10": "718,787.77",
           "2026-11": "586,417.66",
-          "2026-12": "427,955.41"
+          "2026-12": "427,952.41"
         },
         "rate": {
           "2026-08": "57.70%",
@@ -15902,7 +15902,7 @@
           "2026-09": "26,447.08",
           "2026-10": "46,373.40",
           "2026-11": "37,833.40",
-          "2026-12": "23,775.30"
+          "2026-12": "23,775.13"
         },
         "regular": {
           "2026-08": "11",
@@ -15930,28 +15930,28 @@
           "2026-09": "198,318.49",
           "2026-10": "444,117.68",
           "2026-11": "364,532.40",
-          "2026-12": "310,004.56"
+          "2026-12": "258,877.21"
         },
         "reg_eff": {
           "2026-08": "36,564.20",
           "2026-09": "16,526.54",
           "2026-10": "37,009.81",
           "2026-11": "40,503.60",
-          "2026-12": "28,182.23"
+          "2026-12": "23,534.29"
         },
         "nonreg_output": {
           "2026-08": "81,438.47",
           "2026-09": "136,611.11",
           "2026-10": "160,128.19",
           "2026-11": "32,992.10",
-          "2026-12": "58,846.98"
+          "2026-12": "109,971.32"
         },
         "nonreg_eff": {
           "2026-08": "11,634.07",
           "2026-09": "34,152.78",
           "2026-10": "53,376.06",
           "2026-11": "4,713.16",
-          "2026-12": "11,769.40"
+          "2026-12": "21,994.26"
         }
       },
       "newbies": [
@@ -16025,7 +16025,7 @@
           "sep": "4,025.56 ✗",
           "oct": "71,861.55 ✓",
           "nov": "3,379.19",
-          "dec": "9,941.16"
+          "dec": "9,940.72"
         },
         {
           "name": "赵紫菀",
@@ -16076,21 +16076,21 @@
               "2026-09": "226,752.64",
               "2026-10": "285,995.55",
               "2026-11": "261,243.85",
-              "2026-12": "211,306.52"
+              "2026-12": "160,180.72"
             },
             "rate": {
               "2026-08": "41.40%",
               "2026-09": "48.25%",
               "2026-10": "51.07%",
               "2026-11": "50.2%",
-              "2026-12": "53.2%"
+              "2026-12": "40.3%"
             },
             "avg_eff": {
               "2026-08": "31,741.77",
               "2026-09": "32,393.23",
               "2026-10": "43,999.32",
               "2026-11": "52,248.77",
-              "2026-12": "35,217.75"
+              "2026-12": "26,696.79"
             },
             "regular": {
               "2026-08": "4",
@@ -16118,14 +16118,14 @@
               "2026-09": "98,724.38",
               "2026-10": "216,906.84",
               "2026-11": "215,031.47",
-              "2026-12": "203,757.36"
+              "2026-12": "152,631.56"
             },
             "reg_eff": {
               "2026-08": "29,994.07",
               "2026-09": "19,744.88",
               "2026-10": "43,381.37",
               "2026-11": "53,757.87",
-              "2026-12": "40,751.47"
+              "2026-12": "30,526.31"
             },
             "nonreg_output": {
               "2026-08": "70,474.34",
@@ -16256,7 +16256,7 @@
               "2026-09": "60,815.39",
               "2026-10": "234,511.16",
               "2026-11": "181,630.15",
-              "2026-12": "103,137.44"
+              "2026-12": "103,135.90"
             },
             "rate": {
               "2026-08": "72.59%",
@@ -16270,7 +16270,7 @@
               "2026-09": "15,203.85",
               "2026-10": "58,627.79",
               "2026-11": "36,326.03",
-              "2026-12": "20,627.49"
+              "2026-12": "20,627.18"
             },
             "regular": {
               "2026-08": "3",
@@ -16298,14 +16298,14 @@
               "2026-09": "56,789.83",
               "2026-10": "162,649.61",
               "2026-11": "149,500.93",
-              "2026-12": "95,270.01"
+              "2026-12": "95,268.47"
             },
             "reg_eff": {
               "2026-08": "53,236.05",
               "2026-09": "18,929.94",
               "2026-10": "54,216.54",
               "2026-11": "37,375.23",
-              "2026-12": "23,817.50"
+              "2026-12": "23,817.12"
             },
             "nonreg_output": {
               "2026-08": "0.00",
@@ -16417,7 +16417,7 @@
       ],
       "nb_nov": {
         "live": 2,
-        "live_amt": 35912.74,
+        "live_amt": 35912.29,
         "exit": 8,
         "exit_amt": 0.0,
         "noreg": 0,
@@ -18256,7 +18256,7 @@
         "优小可漱口水": 4525.8200000000015,
         "优小可维生素": 6554.889999999999,
         "元气友滑板": 15714.120000000003,
-        "元气友缝纫机": 131928.7,
+        "元气友缝纫机": 131905.7,
         "冬马猫粮": 100369.33000000002,
         "冬马维生素": 3013.4900000000002,
         "冬马试吃50g": 6241.04,
@@ -18738,7 +18738,7 @@
         "虎太郎升级猫粮": 30569.359999999997,
         "虎太郎夹心猫粮": 32751.36,
         "虎太郎夹心试吃": 3223.02,
-        "虎太郎漱口水": 66798.10999999999,
+        "虎太郎漱口水": 66795.10999999999,
         "虎太郎猫条": 1702.9300000000003,
         "虎太郎生骨肉猫粮": 121991.9,
         "虎太郎生骨肉试吃": 2211.2700000000004,
@@ -23695,7 +23695,7 @@
         }
       },
       "2026-12-19": {
-        "t": 38740.62,
+        "t": 38728.62,
         "p": {
           "uiko化毛球片": 589.89,
           "uiko南极磷虾油": 389.14,
@@ -23706,7 +23706,7 @@
           "优小可漱口水": 66.64,
           "优小可维生素": 362.5,
           "元气友滑板": 1680.69,
-          "元气友缝纫机": 8100.74,
+          "元气友缝纫机": 8088.74,
           "冬马仓鼠粮": 36.9,
           "冬马化毛卵磷脂": 75.45,
           "冬马满分粮": 87.9,
@@ -23742,7 +23742,7 @@
         }
       },
       "2026-12-21": {
-        "t": 26034.18,
+        "t": 26023.18,
         "p": {
           "uiko化毛球片": 238.57,
           "uiko南极磷虾油": 355.48,
@@ -23753,7 +23753,7 @@
           "uiko鱼油": 80.67,
           "优小可维生素": 220.5,
           "元气友滑板": 607.96,
-          "元气友缝纫机": 5514.2,
+          "元气友缝纫机": 5503.2,
           "冬马猫粮": 6070.84,
           "冬马维生素": 151.4,
           "冬马试吃50g": 116.04,
@@ -29182,7 +29182,7 @@
         }
       },
       "2026-12-21": {
-        "t": 13837.08,
+        "t": 13834.08,
         "p": {
           "冬马漱口水": 1144.29,
           "幽兔漱口水": 763.17,
@@ -29193,7 +29193,7 @@
           "虎太郎升级猫粮": 1667.8,
           "虎太郎夹心猫粮": 1281.12,
           "虎太郎夹心试吃": 254.11,
-          "虎太郎漱口水": 884.75,
+          "虎太郎漱口水": 881.75,
           "虎太郎生骨肉猫粮": 5756.36,
           "虎太郎维生素": 810.39
         }
@@ -52577,6 +52577,61 @@
         "creator": null,
         "created": "2026/12/21",
         "deadline": "",
+        "done": "",
+        "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "酒水项目架构调整",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/22",
+        "deadline": "2026/12/22 19:00",
+        "done": "",
+        "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "星辰二部崔彤团队情况面谈",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/22",
+        "deadline": "2026/12/22 19:00",
+        "done": "",
+        "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "星辰二部王玥面谈",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/22",
+        "deadline": "2026/12/22 19:00",
+        "done": "",
+        "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "星辰四部张彩霞面谈",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/22",
+        "deadline": "2026/12/22 19:00",
+        "done": "",
+        "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": null,
+        "owner": null,
+        "creator": null,
+        "created": "2026/12/22",
+        "deadline": "2026/12/22 19:00",
         "done": "",
         "progress": null,
         "interviewee": null,
@@ -76423,6 +76478,15 @@
     "zaizhi_note": "XMT在职人员sheet4（前500条，超过500条时需分页补拉）",
     "shigang": [
       {
+        "name": "杨哲",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "",
+        "offer": "",
+        "days": "0",
+        "time": "2026/12/22"
+      },
+      {
         "name": "马颖莹",
         "post": "新媒体编辑",
         "chushi": "是",
@@ -76454,7 +76518,7 @@
         "post": "新媒体编辑",
         "chushi": "是",
         "fushi": "是",
-        "offer": "",
+        "offer": "未接",
         "days": "0",
         "time": "2026/12/21"
       },
@@ -83612,23 +83676,1021 @@
         "offer": "已接",
         "days": "54",
         "time": "2026/10/24"
-      },
-      {
-        "name": "郭梓琪",
-        "post": "TK带货主播",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "20",
-        "time": "2026/10/23"
       }
     ],
     "shigang_note": "来源：sheet153 招聘数据表派生（sheet3「面试+试岗」已从文档移除）",
-    "ziliao": [],
-    "ziliao_note": "来自BP资料表(sheet118)，共0条资料记录、0个文档链接，每条含多类文档链接",
+    "ziliao": [
+      {
+        "1-1": [
+          {
+            "name": "业绩目标",
+            "url": "https://www.kdocs.cn/l/cfRTm5cdjmbL"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "新媒体产品人员对照表",
+            "url": "https://www.kdocs.cn/l/cuFQs7zrhLsj"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "一部积分统计表",
+            "url": "https://www.kdocs.cn/l/ccerNszvecBV"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "二、三部积分统计表",
+            "url": "https://www.kdocs.cn/l/ctBKjN3XFep4"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "六部积分统计表",
+            "url": "https://www.kdocs.cn/l/cir7QCepiOD3"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "七部积分统计表",
+            "url": "https://www.kdocs.cn/l/cjSwFd9lWuNm"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "八部积分统计表",
+            "url": "https://www.kdocs.cn/l/ci8pYOHKmolf"
+          }
+        ],
+        "1-6": [
+          {
+            "name": "宠元气友积分统计表",
+            "url": "https://www.kdocs.cn/l/ciFdociTVLhR"
+          }
+        ],
+        "1-7": [
+          {
+            "name": "猫粮复购",
+            "url": "https://www.kdocs.cn/l/cha9RklT404N"
+          }
+        ],
+        "1-8": [
+          {
+            "name": "超可萌积分统计表",
+            "url": "https://www.kdocs.cn/l/cbDqOp4w4R1Y"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "一部积分提成",
+            "url": "https://www.kdocs.cn/l/cmAiCytxKsIL"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "二部积分提成",
+            "url": "https://www.kdocs.cn/l/cmJwJLosXFaA"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "三部积分提成",
+            "url": "https://www.kdocs.cn/l/ctDhJHAPEds8"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "六部积分提成",
+            "url": "https://www.kdocs.cn/l/cvXNE68jQDUB"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "七部积分提成",
+            "url": "https://www.kdocs.cn/l/cpKJkXcnqKBV"
+          }
+        ],
+        "1-6": [
+          {
+            "name": "宠元气友组积分提成",
+            "url": "https://www.kdocs.cn/l/cumL8YY0N4Uk"
+          }
+        ],
+        "1-7": [
+          {
+            "name": "八部积分提成",
+            "url": "https://www.kdocs.cn/l/cqC5aeL7FJCg"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "话费",
+            "url": "https://www.kdocs.cn/wo/sl/v14RGyLz"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "宠物一部·王雪娅代发代评表",
+            "url": "https://www.kdocs.cn/l/cryIt0bpAGSO"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "宠物二部·高营代发代评表",
+            "url": "https://www.kdocs.cn/l/cqELtPcy6EzF"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "宠物三部·潘景丽代发代评表",
+            "url": "https://www.kdocs.cn/l/clooYukLOhUH"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "宠物六部·李秀琦代发代评表",
+            "url": "https://www.kdocs.cn/l/civMjFAVBSzo"
+          }
+        ],
+        "1-6": [
+          {
+            "name": "宠物七部·韩晴代发代评表",
+            "url": "https://www.kdocs.cn/l/cjb7eB3d03t0"
+          }
+        ],
+        "1-7": [
+          {
+            "name": "居家百货组报销明细",
+            "url": "https://www.kdocs.cn/l/cdCQ1xj7p4VV"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "个人工作清单",
+            "url": "https://www.kdocs.cn/l/cqIV3EFe70Fg"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "众辉工作进度表",
+            "url": "https://www.kdocs.cn/l/cuQ5Bw53qBgC"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "乐乐个人待办",
+            "url": "https://www.kdocs.cn/l/cpr7JxSxFSf3"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "人资周例会",
+            "url": "https://www.kdocs.cn/l/clNl79cJkTEG"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "宠物团队待办事项",
+            "url": "https://www.kdocs.cn/l/chOZ9h9aFjZg"
+          }
+        ],
+        "1-6": [
+          {
+            "name": "新媒体周例会",
+            "url": "https://www.kdocs.cn/l/cmCmsXAYkaBb"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "晋级/降级",
+            "url": "https://www.kdocs.cn/l/cceOPwhS8yxC"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "新媒体专员激励方案",
+            "url": "https://www.kdocs.cn/wo/sl/v11cMJHy"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "新媒体主管增量激励",
+            "url": "https://www.kdocs.cn/wo/sl/v1247NBo"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "一部假期激励制度",
+            "url": "https://www.kdocs.cn/l/ck2S0bRH7I4I"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "六部假期激励制度",
+            "url": "https://www.kdocs.cn/l/coTtXyH04eMg"
+          }
+        ],
+        "1-6": [
+          {
+            "name": "新媒体提成计算",
+            "url": "https://www.kdocs.cn/l/cciUv0gBmIZr"
+          }
+        ],
+        "1-7": [
+          {
+            "name": "新媒体主管增量激励--新",
+            "url": "https://www.kdocs.cn/l/cicvAUhMQg7w"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "PR每日日代发量统计表",
+            "url": "https://www.kdocs.cn/l/cpJJHP6K5xCA"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "五部工作日志",
+            "url": "https://www.kdocs.cn/l/coqkMzgtOjWJ"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "五部数据表",
+            "url": "https://www.kdocs.cn/l/ceYxsU18U3kY"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "商务部每周业绩表",
+            "url": "https://www.kdocs.cn/l/ckNQMNcbe9Ck"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "新媒体职级薪资架构",
+            "url": "https://www.kdocs.cn/wo/sl/v14KmVbz"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "最新职级薪级表",
+            "url": "https://www.kdocs.cn/l/cg92EEcFI1y7"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "招聘数据表",
+            "url": "https://www.kdocs.cn/l/cul0OY2O6BoT"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "招聘需求表",
+            "url": "https://www.kdocs.cn/l/cvv9IqA5DzYz"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "众辉花名册",
+            "url": "https://www.kdocs.cn/l/coCi3YfG7wKA"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "主管组长绩效表",
+            "url": "https://www.kdocs.cn/l/ckWe2NfaygZr"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "组员绩效表",
+            "url": "https://www.kdocs.cn/l/caDKaXO9Dneh"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "8月主管组长绩效",
+            "url": "https://www.kdocs.cn/l/cc5MxsWzaFaR"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "8月组员绩效",
+            "url": "https://www.kdocs.cn/l/cqrP58aiY89K"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "十月组员绩效",
+            "url": "https://www.kdocs.cn/l/cbl3Fzf0xSu0"
+          }
+        ],
+        "1-6": [
+          {
+            "name": "HRBP绩效表",
+            "url": "https://www.kdocs.cn/l/cfPF3TKqBjEA"
+          }
+        ],
+        "1-7": [
+          {
+            "name": "PR代发组每月绩效",
+            "url": "https://www.kdocs.cn/l/chTejXDuwTRh"
+          }
+        ],
+        "1-8": [
+          {
+            "name": "绩效",
+            "url": "https://www.kdocs.cn/l/cfnqhToc7fjH"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "潜力人才/优秀员工标准及激励",
+            "url": "https://www.kdocs.cn/l/ccR364Jy0EfF"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "9月组员绩效",
+            "url": "https://www.kdocs.cn/l/conkZM140owm"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "一季度奖金发放",
+            "url": "https://www.kdocs.cn/l/ceXOWTQf752S"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "二季度奖金",
+            "url": "https://www.kdocs.cn/l/csPZ725Y8UeI"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "备用金",
+            "url": "https://www.kdocs.cn/l/cbndKNqhFdYq"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "1~4月薪资表",
+            "url": "https://www.kdocs.cn/l/clagGukfYKp8"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "5-9月薪资表",
+            "url": "https://www.kdocs.cn/l/ciXnv0mdIQxN"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "薪资绩效底表",
+            "url": "https://www.kdocs.cn/l/cfnqhToc7fjH"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "9月绩效",
+            "url": "https://www.kdocs.cn/l/chC5QDC76ffu"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "10月绩效",
+            "url": "https://www.kdocs.cn/l/ckYzknigStBu"
+          }
+        ],
+        "1-6": [
+          {
+            "name": "各绩效",
+            "url": "https://www.kdocs.cn/l/ckYzknigStBu"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "HRBP培训带教",
+            "url": "https://www.kdocs.cn/l/cl5bIVnSmXaK"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "各部门业绩表",
+            "url": "https://www.kdocs.cn/l/cpnGMUUUg6OR"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "利润表",
+            "url": "https://www.kdocs.cn/l/ctMZKWF5ifHy"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "宠物成本",
+            "url": "https://www.kdocs.cn/l/cqDQyB7o1cZ2"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "26.8~26.10人效表",
+            "url": "https://www.kdocs.cn/l/cdA6KVCvYUiP"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "薪资费用表",
+            "url": "https://www.kdocs.cn/l/cl2TM7jxNsuN"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "内容表",
+            "url": "https://www.kdocs.cn/l/ckhnmOIR8Ct3"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "宠元气友组",
+            "url": "https://www.kdocs.cn/l/cupgGz8o2MJx"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "宠物",
+            "url": "https://www.kdocs.cn/l/cdOWZelNJDGK"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "百货",
+            "url": "https://www.kdocs.cn/l/ckGwIzZFUGZz"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "乐乐资料表",
+            "url": "https://www.kdocs.cn/l/cjjhkaEbErtS"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "跨保一组业绩表",
+            "url": "https://www.kdocs.cn/l/crTgZveYhkhx"
+          }
+        ],
+        "1-3": [
+          {
+            "name": "贡献毛利",
+            "url": "https://www.kdocs.cn/wo/sl/v11Sz0BL"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "二季度奖金总额",
+            "url": "https://www.kdocs.cn/l/csHHPL9xR5GM"
+          }
+        ],
+        "1-5": [
+          {
+            "name": "二季度奖金方案",
+            "url": "https://www.kdocs.cn/l/cpHZLQHfVLuA"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "雨馨资料表",
+            "url": "https://www.kdocs.cn/l/cl8UOMZtSDre"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "跨保业绩统计表",
+            "url": "https://www.kdocs.cn/l/cj1qhlhlQA7B"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "跨境利润表",
+            "url": "跨境利润表"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "https://www.kdocs.cn/l/ciDT6povf93g",
+            "url": "https://www.kdocs.cn/l/ciDT6povf93g"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "新媒体宠物利润表",
+            "url": "新媒体宠物利润表"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "https://www.kdocs.cn/l/ctMZKWF5ifHy",
+            "url": "https://www.kdocs.cn/l/ctMZKWF5ifHy"
+          }
+        ],
+        "1-4": [
+          {
+            "name": "宠物种草经营计划表",
+            "url": "https://www.kdocs.cn/l/cechWAfs4BoY"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "新媒体百货利润表",
+            "url": "新媒体百货利润表"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "https://www.kdocs.cn/l/cg6fpZL6MdkS",
+            "url": "https://www.kdocs.cn/l/cg6fpZL6MdkS"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "运营复购利润表",
+            "url": "运营复购利润表"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "https://www.kdocs.cn/l/cc5SVWzbmzcl",
+            "url": "https://www.kdocs.cn/l/cc5SVWzbmzcl"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "跨境保健品项目报表明细",
+            "url": "跨境保健品项目报表明细"
+          }
+        ],
+        "1-2": [
+          {
+            "name": "https://www.kdocs.cn/l/cu4BXi5ur8wU",
+            "url": "https://www.kdocs.cn/l/cu4BXi5ur8wU"
+          }
+        ]
+      },
+      {
+        "1-1": [
+          {
+            "name": "雨馨新表盘",
+            "url": "https://www.kdocs.cn/l/cdcE6VQnRJuX"
+          }
+        ]
+      }
+    ],
+    "ziliao_note": "来自BP资料表(sheet118)，共24条资料记录、94个文档链接，每条含多类文档链接",
     "ziliao_categorized": {
-      "common": [],
-      "by_dept": {}
+      "common": [
+        {
+          "name": "业绩目标",
+          "url": "https://www.kdocs.cn/l/cfRTm5cdjmbL"
+        },
+        {
+          "name": "新媒体产品人员对照表",
+          "url": "https://www.kdocs.cn/l/cuFQs7zrhLsj"
+        },
+        {
+          "name": "八部积分统计表",
+          "url": "https://www.kdocs.cn/l/ci8pYOHKmolf"
+        },
+        {
+          "name": "宠元气友积分统计表",
+          "url": "https://www.kdocs.cn/l/ciFdociTVLhR"
+        },
+        {
+          "name": "猫粮复购",
+          "url": "https://www.kdocs.cn/l/cha9RklT404N"
+        },
+        {
+          "name": "超可萌积分统计表",
+          "url": "https://www.kdocs.cn/l/cbDqOp4w4R1Y"
+        },
+        {
+          "name": "八部积分提成",
+          "url": "https://www.kdocs.cn/l/cqC5aeL7FJCg"
+        },
+        {
+          "name": "话费",
+          "url": "https://www.kdocs.cn/wo/sl/v14RGyLz"
+        },
+        {
+          "name": "个人工作清单",
+          "url": "https://www.kdocs.cn/l/cqIV3EFe70Fg"
+        },
+        {
+          "name": "众辉工作进度表",
+          "url": "https://www.kdocs.cn/l/cuQ5Bw53qBgC"
+        },
+        {
+          "name": "乐乐个人待办",
+          "url": "https://www.kdocs.cn/l/cpr7JxSxFSf3"
+        },
+        {
+          "name": "人资周例会",
+          "url": "https://www.kdocs.cn/l/clNl79cJkTEG"
+        },
+        {
+          "name": "宠物团队待办事项",
+          "url": "https://www.kdocs.cn/l/chOZ9h9aFjZg"
+        },
+        {
+          "name": "新媒体周例会",
+          "url": "https://www.kdocs.cn/l/cmCmsXAYkaBb"
+        },
+        {
+          "name": "晋级/降级",
+          "url": "https://www.kdocs.cn/l/cceOPwhS8yxC"
+        },
+        {
+          "name": "新媒体专员激励方案",
+          "url": "https://www.kdocs.cn/wo/sl/v11cMJHy"
+        },
+        {
+          "name": "新媒体主管增量激励",
+          "url": "https://www.kdocs.cn/wo/sl/v1247NBo"
+        },
+        {
+          "name": "新媒体提成计算",
+          "url": "https://www.kdocs.cn/l/cciUv0gBmIZr"
+        },
+        {
+          "name": "新媒体主管增量激励--新",
+          "url": "https://www.kdocs.cn/l/cicvAUhMQg7w"
+        },
+        {
+          "name": "PR每日日代发量统计表",
+          "url": "https://www.kdocs.cn/l/cpJJHP6K5xCA"
+        },
+        {
+          "name": "商务部每周业绩表",
+          "url": "https://www.kdocs.cn/l/ckNQMNcbe9Ck"
+        },
+        {
+          "name": "新媒体职级薪资架构",
+          "url": "https://www.kdocs.cn/wo/sl/v14KmVbz"
+        },
+        {
+          "name": "最新职级薪级表",
+          "url": "https://www.kdocs.cn/l/cg92EEcFI1y7"
+        },
+        {
+          "name": "招聘数据表",
+          "url": "https://www.kdocs.cn/l/cul0OY2O6BoT"
+        },
+        {
+          "name": "招聘需求表",
+          "url": "https://www.kdocs.cn/l/cvv9IqA5DzYz"
+        },
+        {
+          "name": "众辉花名册",
+          "url": "https://www.kdocs.cn/l/coCi3YfG7wKA"
+        },
+        {
+          "name": "主管组长绩效表",
+          "url": "https://www.kdocs.cn/l/ckWe2NfaygZr"
+        },
+        {
+          "name": "组员绩效表",
+          "url": "https://www.kdocs.cn/l/caDKaXO9Dneh"
+        },
+        {
+          "name": "8月主管组长绩效",
+          "url": "https://www.kdocs.cn/l/cc5MxsWzaFaR"
+        },
+        {
+          "name": "8月组员绩效",
+          "url": "https://www.kdocs.cn/l/cqrP58aiY89K"
+        },
+        {
+          "name": "十月组员绩效",
+          "url": "https://www.kdocs.cn/l/cbl3Fzf0xSu0"
+        },
+        {
+          "name": "HRBP绩效表",
+          "url": "https://www.kdocs.cn/l/cfPF3TKqBjEA"
+        },
+        {
+          "name": "PR代发组每月绩效",
+          "url": "https://www.kdocs.cn/l/chTejXDuwTRh"
+        },
+        {
+          "name": "绩效",
+          "url": "https://www.kdocs.cn/l/cfnqhToc7fjH"
+        },
+        {
+          "name": "潜力人才/优秀员工标准及激励",
+          "url": "https://www.kdocs.cn/l/ccR364Jy0EfF"
+        },
+        {
+          "name": "9月组员绩效",
+          "url": "https://www.kdocs.cn/l/conkZM140owm"
+        },
+        {
+          "name": "一季度奖金发放",
+          "url": "https://www.kdocs.cn/l/ceXOWTQf752S"
+        },
+        {
+          "name": "二季度奖金",
+          "url": "https://www.kdocs.cn/l/csPZ725Y8UeI"
+        },
+        {
+          "name": "备用金",
+          "url": "https://www.kdocs.cn/l/cbndKNqhFdYq"
+        },
+        {
+          "name": "1~4月薪资表",
+          "url": "https://www.kdocs.cn/l/clagGukfYKp8"
+        },
+        {
+          "name": "5-9月薪资表",
+          "url": "https://www.kdocs.cn/l/ciXnv0mdIQxN"
+        },
+        {
+          "name": "薪资绩效底表",
+          "url": "https://www.kdocs.cn/l/cfnqhToc7fjH"
+        },
+        {
+          "name": "9月绩效",
+          "url": "https://www.kdocs.cn/l/chC5QDC76ffu"
+        },
+        {
+          "name": "10月绩效",
+          "url": "https://www.kdocs.cn/l/ckYzknigStBu"
+        },
+        {
+          "name": "各绩效",
+          "url": "https://www.kdocs.cn/l/ckYzknigStBu"
+        },
+        {
+          "name": "HRBP培训带教",
+          "url": "https://www.kdocs.cn/l/cl5bIVnSmXaK"
+        },
+        {
+          "name": "各部门业绩表",
+          "url": "https://www.kdocs.cn/l/cpnGMUUUg6OR"
+        },
+        {
+          "name": "利润表",
+          "url": "https://www.kdocs.cn/l/ctMZKWF5ifHy"
+        },
+        {
+          "name": "宠物成本",
+          "url": "https://www.kdocs.cn/l/cqDQyB7o1cZ2"
+        },
+        {
+          "name": "26.8~26.10人效表",
+          "url": "https://www.kdocs.cn/l/cdA6KVCvYUiP"
+        },
+        {
+          "name": "薪资费用表",
+          "url": "https://www.kdocs.cn/l/cl2TM7jxNsuN"
+        },
+        {
+          "name": "内容表",
+          "url": "https://www.kdocs.cn/l/ckhnmOIR8Ct3"
+        },
+        {
+          "name": "宠物",
+          "url": "https://www.kdocs.cn/l/cdOWZelNJDGK"
+        },
+        {
+          "name": "百货",
+          "url": "https://www.kdocs.cn/l/ckGwIzZFUGZz"
+        },
+        {
+          "name": "乐乐资料表",
+          "url": "https://www.kdocs.cn/l/cjjhkaEbErtS"
+        },
+        {
+          "name": "跨保一组业绩表",
+          "url": "https://www.kdocs.cn/l/crTgZveYhkhx"
+        },
+        {
+          "name": "贡献毛利",
+          "url": "https://www.kdocs.cn/wo/sl/v11Sz0BL"
+        },
+        {
+          "name": "二季度奖金总额",
+          "url": "https://www.kdocs.cn/l/csHHPL9xR5GM"
+        },
+        {
+          "name": "二季度奖金方案",
+          "url": "https://www.kdocs.cn/l/cpHZLQHfVLuA"
+        },
+        {
+          "name": "雨馨资料表",
+          "url": "https://www.kdocs.cn/l/cl8UOMZtSDre"
+        },
+        {
+          "name": "跨保业绩统计表",
+          "url": "https://www.kdocs.cn/l/cj1qhlhlQA7B"
+        },
+        {
+          "name": "跨境利润表",
+          "url": "跨境利润表"
+        },
+        {
+          "name": "https://www.kdocs.cn/l/ciDT6povf93g",
+          "url": "https://www.kdocs.cn/l/ciDT6povf93g"
+        },
+        {
+          "name": "新媒体宠物利润表",
+          "url": "新媒体宠物利润表"
+        },
+        {
+          "name": "https://www.kdocs.cn/l/ctMZKWF5ifHy",
+          "url": "https://www.kdocs.cn/l/ctMZKWF5ifHy"
+        },
+        {
+          "name": "宠物种草经营计划表",
+          "url": "https://www.kdocs.cn/l/cechWAfs4BoY"
+        },
+        {
+          "name": "新媒体百货利润表",
+          "url": "新媒体百货利润表"
+        },
+        {
+          "name": "https://www.kdocs.cn/l/cg6fpZL6MdkS",
+          "url": "https://www.kdocs.cn/l/cg6fpZL6MdkS"
+        },
+        {
+          "name": "运营复购利润表",
+          "url": "运营复购利润表"
+        },
+        {
+          "name": "https://www.kdocs.cn/l/cc5SVWzbmzcl",
+          "url": "https://www.kdocs.cn/l/cc5SVWzbmzcl"
+        },
+        {
+          "name": "跨境保健品项目报表明细",
+          "url": "跨境保健品项目报表明细"
+        },
+        {
+          "name": "https://www.kdocs.cn/l/cu4BXi5ur8wU",
+          "url": "https://www.kdocs.cn/l/cu4BXi5ur8wU"
+        },
+        {
+          "name": "雨馨新表盘",
+          "url": "https://www.kdocs.cn/l/cdcE6VQnRJuX"
+        }
+      ],
+      "by_dept": {
+        "一部": [
+          {
+            "name": "一部积分统计表",
+            "url": "https://www.kdocs.cn/l/ccerNszvecBV"
+          },
+          {
+            "name": "一部积分提成",
+            "url": "https://www.kdocs.cn/l/cmAiCytxKsIL"
+          },
+          {
+            "name": "宠物一部·王雪娅代发代评表",
+            "url": "https://www.kdocs.cn/l/cryIt0bpAGSO"
+          },
+          {
+            "name": "一部假期激励制度",
+            "url": "https://www.kdocs.cn/l/ck2S0bRH7I4I"
+          }
+        ],
+        "二部": [
+          {
+            "name": "二部积分提成",
+            "url": "https://www.kdocs.cn/l/cmJwJLosXFaA"
+          },
+          {
+            "name": "宠物二部·高营代发代评表",
+            "url": "https://www.kdocs.cn/l/cqELtPcy6EzF"
+          }
+        ],
+        "三部": [
+          {
+            "name": "二、三部积分统计表",
+            "url": "https://www.kdocs.cn/l/ctBKjN3XFep4"
+          },
+          {
+            "name": "三部积分提成",
+            "url": "https://www.kdocs.cn/l/ctDhJHAPEds8"
+          },
+          {
+            "name": "宠物三部·潘景丽代发代评表",
+            "url": "https://www.kdocs.cn/l/clooYukLOhUH"
+          }
+        ],
+        "五部": [
+          {
+            "name": "五部工作日志",
+            "url": "https://www.kdocs.cn/l/coqkMzgtOjWJ"
+          },
+          {
+            "name": "五部数据表",
+            "url": "https://www.kdocs.cn/l/ceYxsU18U3kY"
+          }
+        ],
+        "六部": [
+          {
+            "name": "六部积分统计表",
+            "url": "https://www.kdocs.cn/l/cir7QCepiOD3"
+          },
+          {
+            "name": "六部积分提成",
+            "url": "https://www.kdocs.cn/l/cvXNE68jQDUB"
+          },
+          {
+            "name": "宠物六部·李秀琦代发代评表",
+            "url": "https://www.kdocs.cn/l/civMjFAVBSzo"
+          },
+          {
+            "name": "六部假期激励制度",
+            "url": "https://www.kdocs.cn/l/coTtXyH04eMg"
+          }
+        ],
+        "七部": [
+          {
+            "name": "七部积分统计表",
+            "url": "https://www.kdocs.cn/l/cjSwFd9lWuNm"
+          },
+          {
+            "name": "七部积分提成",
+            "url": "https://www.kdocs.cn/l/cpKJkXcnqKBV"
+          },
+          {
+            "name": "宠物七部·韩晴代发代评表",
+            "url": "https://www.kdocs.cn/l/cjb7eB3d03t0"
+          }
+        ],
+        "宠元气友组": [
+          {
+            "name": "宠元气友组积分提成",
+            "url": "https://www.kdocs.cn/l/cumL8YY0N4Uk"
+          },
+          {
+            "name": "宠元气友组",
+            "url": "https://www.kdocs.cn/l/cupgGz8o2MJx"
+          }
+        ],
+        "居家百货组": [
+          {
+            "name": "居家百货组报销明细",
+            "url": "https://www.kdocs.cn/l/cdCQ1xj7p4VV"
+          }
+        ]
+      }
     }
   },
   "personnel": {
@@ -92132,7 +93194,7 @@
           "net": 0.0,
           "jf": 0.0,
           "group": "百货一组",
-          "n": 52
+          "n": 53
         },
         "马赛赛": {
           "net": 0.0,
@@ -92529,10 +93591,10 @@
           "n": 6
         },
         "王静": {
-          "net": 171.5,
-          "jf": 1.72,
+          "net": 1086.6999999999998,
+          "jf": 10.869999999999997,
           "group": "",
-          "n": 3
+          "n": 11
         }
       },
       "虎太郎升级猫粮试吃": {
@@ -92549,10 +93611,10 @@
           "n": 6
         },
         "王静": {
-          "net": 171.5,
-          "jf": 1.72,
+          "net": 1086.6999999999998,
+          "jf": 10.869999999999997,
           "group": "",
-          "n": 3
+          "n": 11
         }
       },
       "虎太郎升级猫粮": {
@@ -92569,10 +93631,10 @@
           "n": 6
         },
         "王静": {
-          "net": 171.5,
-          "jf": 1.72,
+          "net": 1086.6999999999998,
+          "jf": 10.869999999999997,
           "group": "",
-          "n": 3
+          "n": 11
         }
       },
       "虎太郎150g猫粮": {
@@ -92589,10 +93651,10 @@
           "n": 6
         },
         "王静": {
-          "net": 171.5,
-          "jf": 1.72,
+          "net": 1086.6999999999998,
+          "jf": 10.869999999999997,
           "group": "",
-          "n": 3
+          "n": 11
         }
       },
       "虎太郎牙膏": {
@@ -92959,7 +94021,7 @@
         "group": "百货一组"
       },
       "张甜静": {
-        "n": 52,
+        "n": 53,
         "ks": 0.0,
         "jf": 0.0,
         "group": "百货一组"
@@ -93072,8 +94134,8 @@
       },
       "王静": {
         "n": 11,
-        "ks": 179.18,
-        "jf": 1.72,
+        "ks": 1086.7,
+        "jf": 10.87,
         "group": ""
       },
       "田荣娴": {
@@ -93279,7 +94341,7 @@
           "group": "百货一组"
         },
         "张甜静": {
-          "n": 52,
+          "n": 53,
           "ks": 0.0,
           "jf": 0.0,
           "group": "百货一组"
@@ -93392,8 +94454,8 @@
         },
         "王静": {
           "n": 11,
-          "ks": 179.18,
-          "jf": 1.72,
+          "ks": 1086.7,
+          "jf": 10.87,
           "group": ""
         },
         "田荣娴": {
@@ -93704,7 +94766,7 @@
         "王静": {
           "n": 25,
           "ks": 64.28,
-          "jf": 0.0,
+          "jf": 0.65,
           "group": ""
         },
         "田荣娴": {
@@ -94042,7 +95104,7 @@
         "王静": {
           "n": 2,
           "ks": 4.0,
-          "jf": 0.0,
+          "jf": 0.04,
           "group": ""
         },
         "邵静芳": {
@@ -94888,7 +95950,7 @@
             "net": 0.0,
             "jf": 0.0,
             "group": "百货一组",
-            "n": 52
+            "n": 53
           },
           "马赛赛": {
             "net": 0.0,
@@ -95285,10 +96347,10 @@
             "n": 6
           },
           "王静": {
-            "net": 171.5,
-            "jf": 1.72,
+            "net": 1086.6999999999998,
+            "jf": 10.869999999999997,
             "group": "",
-            "n": 3
+            "n": 11
           }
         },
         "虎太郎升级猫粮试吃": {
@@ -95305,10 +96367,10 @@
             "n": 6
           },
           "王静": {
-            "net": 171.5,
-            "jf": 1.72,
+            "net": 1086.6999999999998,
+            "jf": 10.869999999999997,
             "group": "",
-            "n": 3
+            "n": 11
           }
         },
         "虎太郎生骨肉猫粮": {
@@ -95325,10 +96387,10 @@
             "n": 6
           },
           "王静": {
-            "net": 171.5,
-            "jf": 1.72,
+            "net": 1086.6999999999998,
+            "jf": 10.869999999999997,
             "group": "",
-            "n": 3
+            "n": 11
           }
         },
         "虎太郎升级猫粮": {
@@ -95345,10 +96407,10 @@
             "n": 6
           },
           "王静": {
-            "net": 171.5,
-            "jf": 1.72,
+            "net": 1086.6999999999998,
+            "jf": 10.869999999999997,
             "group": "",
-            "n": 3
+            "n": 11
           }
         },
         "虎太郎150g猫粮": {
@@ -95365,10 +96427,10 @@
             "n": 6
           },
           "王静": {
-            "net": 171.5,
-            "jf": 1.72,
+            "net": 1086.6999999999998,
+            "jf": 10.869999999999997,
             "group": "",
-            "n": 3
+            "n": 11
           }
         },
         "虎太郎牙膏": {
@@ -95928,6 +96990,12 @@
             "jf": 1.5,
             "group": "一组",
             "n": 2
+          },
+          "王静": {
+            "net": 64.28,
+            "jf": 0.6500000000000001,
+            "group": "",
+            "n": 25
           }
         },
         "虎太郎升级猫粮试吃": {
@@ -95948,6 +97016,12 @@
             "jf": 1.5,
             "group": "一组",
             "n": 2
+          },
+          "王静": {
+            "net": 64.28,
+            "jf": 0.6500000000000001,
+            "group": "",
+            "n": 25
           }
         },
         "虎太郎生骨肉猫粮": {
@@ -95968,6 +97042,12 @@
             "jf": 1.5,
             "group": "一组",
             "n": 2
+          },
+          "王静": {
+            "net": 64.28,
+            "jf": 0.6500000000000001,
+            "group": "",
+            "n": 25
           }
         },
         "虎太郎升级猫粮": {
@@ -95988,6 +97068,12 @@
             "jf": 1.5,
             "group": "一组",
             "n": 2
+          },
+          "王静": {
+            "net": 64.28,
+            "jf": 0.6500000000000001,
+            "group": "",
+            "n": 25
           }
         },
         "虎太郎150g猫粮": {
@@ -96008,6 +97094,12 @@
             "jf": 1.5,
             "group": "一组",
             "n": 2
+          },
+          "王静": {
+            "net": 64.28,
+            "jf": 0.6500000000000001,
+            "group": "",
+            "n": 25
           }
         },
         "冬马漱口水": {
@@ -96746,6 +97838,12 @@
             "jf": 400.67,
             "group": "一组",
             "n": 7
+          },
+          "王静": {
+            "net": 4.0,
+            "jf": 0.04,
+            "group": "",
+            "n": 2
           }
         },
         "虎太郎升级猫粮试吃": {
@@ -96766,6 +97864,12 @@
             "jf": 400.67,
             "group": "一组",
             "n": 7
+          },
+          "王静": {
+            "net": 4.0,
+            "jf": 0.04,
+            "group": "",
+            "n": 2
           }
         },
         "虎太郎生骨肉猫粮": {
@@ -96786,6 +97890,12 @@
             "jf": 400.67,
             "group": "一组",
             "n": 7
+          },
+          "王静": {
+            "net": 4.0,
+            "jf": 0.04,
+            "group": "",
+            "n": 2
           }
         },
         "虎太郎升级猫粮": {
@@ -96806,6 +97916,12 @@
             "jf": 400.67,
             "group": "一组",
             "n": 7
+          },
+          "王静": {
+            "net": 4.0,
+            "jf": 0.04,
+            "group": "",
+            "n": 2
           }
         },
         "虎太郎150g猫粮": {
@@ -96826,6 +97942,12 @@
             "jf": 400.67,
             "group": "一组",
             "n": 7
+          },
+          "王静": {
+            "net": 4.0,
+            "jf": 0.04,
+            "group": "",
+            "n": 2
           }
         },
         "虎太郎牙膏": {
@@ -98811,7 +99933,7 @@
               "s": 44.735,
               "jf": 0.0,
               "net": 0.0,
-              "c": 52
+              "c": 53
             },
             {
               "n": "张吉祥",
@@ -99318,9 +100440,17 @@
           },
           "people": [
             {
+              "n": "王静",
+              "g": "",
+              "s": 44.9545,
+              "jf": 10.87,
+              "net": 1086.7,
+              "c": 11
+            },
+            {
               "n": "甘佳欣",
               "g": "一组",
-              "s": 54.4245,
+              "s": 33.8296,
               "jf": 8.18,
               "net": 817.81,
               "c": 9
@@ -99328,18 +100458,10 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 34.1317,
+              "s": 21.2159,
               "jf": 5.13,
               "net": 512.9,
               "c": 6
-            },
-            {
-              "n": "王静",
-              "g": "",
-              "s": 11.4438,
-              "jf": 1.72,
-              "net": 171.5,
-              "c": 3
             }
           ]
         },
@@ -99371,9 +100493,17 @@
           },
           "people": [
             {
+              "n": "王静",
+              "g": "",
+              "s": 44.9545,
+              "jf": 10.87,
+              "net": 1086.7,
+              "c": 11
+            },
+            {
               "n": "甘佳欣",
               "g": "一组",
-              "s": 54.4245,
+              "s": 33.8296,
               "jf": 8.18,
               "net": 817.81,
               "c": 9
@@ -99381,18 +100511,10 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 34.1317,
+              "s": 21.2159,
               "jf": 5.13,
               "net": 512.9,
               "c": 6
-            },
-            {
-              "n": "王静",
-              "g": "",
-              "s": 11.4438,
-              "jf": 1.72,
-              "net": 171.5,
-              "c": 3
             }
           ]
         },
@@ -99412,9 +100534,17 @@
           },
           "people": [
             {
+              "n": "王静",
+              "g": "",
+              "s": 44.9545,
+              "jf": 10.87,
+              "net": 1086.7,
+              "c": 11
+            },
+            {
               "n": "甘佳欣",
               "g": "一组",
-              "s": 54.4245,
+              "s": 33.8296,
               "jf": 8.18,
               "net": 817.81,
               "c": 9
@@ -99422,18 +100552,10 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 34.1317,
+              "s": 21.2159,
               "jf": 5.13,
               "net": 512.9,
               "c": 6
-            },
-            {
-              "n": "王静",
-              "g": "",
-              "s": 11.4438,
-              "jf": 1.72,
-              "net": 171.5,
-              "c": 3
             }
           ]
         },
@@ -99663,9 +100785,17 @@
           },
           "people": [
             {
+              "n": "王静",
+              "g": "",
+              "s": 44.9545,
+              "jf": 10.87,
+              "net": 1086.7,
+              "c": 11
+            },
+            {
               "n": "甘佳欣",
               "g": "一组",
-              "s": 54.4245,
+              "s": 33.8296,
               "jf": 8.18,
               "net": 817.81,
               "c": 9
@@ -99673,18 +100803,10 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 34.1317,
+              "s": 21.2159,
               "jf": 5.13,
               "net": 512.9,
               "c": 6
-            },
-            {
-              "n": "王静",
-              "g": "",
-              "s": 11.4438,
-              "jf": 1.72,
-              "net": 171.5,
-              "c": 3
             }
           ]
         },
@@ -99704,9 +100826,17 @@
           },
           "people": [
             {
+              "n": "王静",
+              "g": "",
+              "s": 44.9545,
+              "jf": 10.87,
+              "net": 1086.7,
+              "c": 11
+            },
+            {
               "n": "甘佳欣",
               "g": "一组",
-              "s": 54.4245,
+              "s": 33.8296,
               "jf": 8.18,
               "net": 817.81,
               "c": 9
@@ -99714,18 +100844,10 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 34.1317,
+              "s": 21.2159,
               "jf": 5.13,
               "net": 512.9,
               "c": 6
-            },
-            {
-              "n": "王静",
-              "g": "",
-              "s": 11.4438,
-              "jf": 1.72,
-              "net": 171.5,
-              "c": 3
             }
           ]
         },
@@ -101413,7 +102535,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 63.0425,
+              "s": 61.2609,
               "jf": 14.09,
               "net": 1407.95,
               "c": 8
@@ -101421,7 +102543,7 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 30.2461,
+              "s": 29.3913,
               "jf": 6.76,
               "net": 675.47,
               "c": 7
@@ -101429,10 +102551,18 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 6.7114,
+              "s": 6.5217,
               "jf": 1.5,
               "net": 150.0,
               "c": 2
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 2.8261,
+              "jf": 0.65,
+              "net": 64.28,
+              "c": 25
             }
           ]
         },
@@ -101466,7 +102596,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 63.0425,
+              "s": 61.2609,
               "jf": 14.09,
               "net": 1407.95,
               "c": 8
@@ -101474,7 +102604,7 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 30.2461,
+              "s": 29.3913,
               "jf": 6.76,
               "net": 675.47,
               "c": 7
@@ -101482,10 +102612,18 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 6.7114,
+              "s": 6.5217,
               "jf": 1.5,
               "net": 150.0,
               "c": 2
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 2.8261,
+              "jf": 0.65,
+              "net": 64.28,
+              "c": 25
             }
           ]
         },
@@ -101507,7 +102645,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 63.0425,
+              "s": 61.2609,
               "jf": 14.09,
               "net": 1407.95,
               "c": 8
@@ -101515,7 +102653,7 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 30.2461,
+              "s": 29.3913,
               "jf": 6.76,
               "net": 675.47,
               "c": 7
@@ -101523,10 +102661,18 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 6.7114,
+              "s": 6.5217,
               "jf": 1.5,
               "net": 150.0,
               "c": 2
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 2.8261,
+              "jf": 0.65,
+              "net": 64.28,
+              "c": 25
             }
           ]
         },
@@ -101754,7 +102900,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 63.0425,
+              "s": 61.2609,
               "jf": 14.09,
               "net": 1407.95,
               "c": 8
@@ -101762,7 +102908,7 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 30.2461,
+              "s": 29.3913,
               "jf": 6.76,
               "net": 675.47,
               "c": 7
@@ -101770,10 +102916,18 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 6.7114,
+              "s": 6.5217,
               "jf": 1.5,
               "net": 150.0,
               "c": 2
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 2.8261,
+              "jf": 0.65,
+              "net": 64.28,
+              "c": 25
             }
           ]
         },
@@ -101795,7 +102949,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 63.0425,
+              "s": 61.2609,
               "jf": 14.09,
               "net": 1407.95,
               "c": 8
@@ -101803,7 +102957,7 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 30.2461,
+              "s": 29.3913,
               "jf": 6.76,
               "net": 675.47,
               "c": 7
@@ -101811,10 +102965,18 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 6.7114,
+              "s": 6.5217,
               "jf": 1.5,
               "net": 150.0,
               "c": 2
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 2.8261,
+              "jf": 0.65,
+              "net": 64.28,
+              "c": 25
             }
           ]
         },
@@ -103584,7 +104746,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 57.5924,
+              "s": 57.589,
               "jf": 400.67,
               "net": 12767.82,
               "c": 7
@@ -103592,7 +104754,7 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 32.3458,
+              "s": 32.344,
               "jf": 225.03,
               "net": 4302.81,
               "c": 10
@@ -103600,10 +104762,18 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 10.0618,
+              "s": 10.0612,
               "jf": 70.0,
               "net": 876.67,
               "c": 6
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 0.0057,
+              "jf": 0.04,
+              "net": 4.0,
+              "c": 2
             }
           ]
         },
@@ -103643,7 +104813,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 57.5924,
+              "s": 57.589,
               "jf": 400.67,
               "net": 12767.82,
               "c": 7
@@ -103651,7 +104821,7 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 32.3458,
+              "s": 32.344,
               "jf": 225.03,
               "net": 4302.81,
               "c": 10
@@ -103659,10 +104829,18 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 10.0618,
+              "s": 10.0612,
               "jf": 70.0,
               "net": 876.67,
               "c": 6
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 0.0057,
+              "jf": 0.04,
+              "net": 4.0,
+              "c": 2
             }
           ]
         },
@@ -103684,7 +104862,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 57.5924,
+              "s": 57.589,
               "jf": 400.67,
               "net": 12767.82,
               "c": 7
@@ -103692,7 +104870,7 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 32.3458,
+              "s": 32.344,
               "jf": 225.03,
               "net": 4302.81,
               "c": 10
@@ -103700,10 +104878,18 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 10.0618,
+              "s": 10.0612,
               "jf": 70.0,
               "net": 876.67,
               "c": 6
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 0.0057,
+              "jf": 0.04,
+              "net": 4.0,
+              "c": 2
             }
           ]
         },
@@ -103953,7 +105139,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 57.5924,
+              "s": 57.589,
               "jf": 400.67,
               "net": 12767.82,
               "c": 7
@@ -103961,7 +105147,7 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 32.3458,
+              "s": 32.344,
               "jf": 225.03,
               "net": 4302.81,
               "c": 10
@@ -103969,10 +105155,18 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 10.0618,
+              "s": 10.0612,
               "jf": 70.0,
               "net": 876.67,
               "c": 6
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 0.0057,
+              "jf": 0.04,
+              "net": 4.0,
+              "c": 2
             }
           ]
         },
@@ -103994,7 +105188,7 @@
             {
               "n": "冯蔺城",
               "g": "一组",
-              "s": 57.5924,
+              "s": 57.589,
               "jf": 400.67,
               "net": 12767.82,
               "c": 7
@@ -104002,7 +105196,7 @@
             {
               "n": "马怡琪",
               "g": "一组",
-              "s": 32.3458,
+              "s": 32.344,
               "jf": 225.03,
               "net": 4302.81,
               "c": 10
@@ -104010,10 +105204,18 @@
             {
               "n": "甘佳欣",
               "g": "",
-              "s": 10.0618,
+              "s": 10.0612,
               "jf": 70.0,
               "net": 876.67,
               "c": 6
+            },
+            {
+              "n": "王静",
+              "g": "",
+              "s": 0.0057,
+              "jf": 0.04,
+              "net": 4.0,
+              "c": 2
             }
           ]
         },
@@ -109212,8 +110414,8 @@
     "一部": {
       "file": "_xc_jfdet_yibu.json",
       "kind": "detail",
-      "records": 2074,
-      "kept": 283,
+      "records": 2080,
+      "kept": 284,
       "det_person": {
         "张吉祥": 0.0,
         "王馨毅": 44.91,
@@ -109239,7 +110441,7 @@
       "file": "_xc_jfdet_erbu.json",
       "kind": "detail",
       "records": 860,
-      "kept": 76,
+      "kept": 84,
       "det_person": {
         "许晓宁": 119.38,
         "王常红": 42.72,
@@ -109256,7 +110458,7 @@
         "张楠楠": 2.35,
         "冯蔺城": 5.13,
         "陈文广": 139.24,
-        "王静": 1.72
+        "王静": 10.87
       }
     },
     "三部": {
@@ -109343,11 +110545,11 @@
       "田荣娴": 22.73,
       "郭孝亮": 14.66,
       "翟文裕": 13.09,
+      "王静": 10.87,
       "甘佳欣": 8.18,
       "邵静芳": 5.55,
       "冯蔺城": 5.13,
       "张楠楠": 2.35,
-      "王静": 1.72,
       "黄鹏倩": 0.0
     },
     "六部": {
@@ -124282,8 +125484,8 @@
       {
         "id": 134,
         "name": "BP工作进度表",
-        "expected": 1394,
-        "local": 1394,
+        "expected": 1399,
+        "local": 1399,
         "state": "正常",
         "file": "_hr_bp.json",
         "cat": "HR流程",
@@ -124322,8 +125524,8 @@
       {
         "id": 153,
         "name": "招聘数据表",
-        "expected": 6062,
-        "local": 6062,
+        "expected": 6063,
+        "local": 6063,
         "state": "正常",
         "file": "_hr_ziliao153.json",
         "cat": "招聘",
@@ -124352,8 +125554,8 @@
       {
         "id": 187,
         "name": "一部积分表",
-        "expected": 2074,
-        "local": 2074,
+        "expected": 2080,
+        "local": 2080,
         "state": "正常",
         "file": "_xc_jfdet_yibu.json",
         "cat": "积分明细",
@@ -124362,8 +125564,8 @@
       {
         "id": 188,
         "name": "一部月度积分统计表",
-        "expected": 134,
-        "local": 134,
+        "expected": 135,
+        "local": 135,
         "state": "正常",
         "file": "_xc_jf_yibu.json",
         "cat": "积分月度",
@@ -124574,8 +125776,8 @@
       {
         "id": 227,
         "name": "二部月度积分统计表",
-        "expected": 111,
-        "local": 111,
+        "expected": 112,
+        "local": 112,
         "state": "正常",
         "file": "_xc_jf_erbu.json",
         "cat": "积分月度",
@@ -124584,8 +125786,8 @@
       {
         "id": 228,
         "name": "招聘数据表(2)",
-        "expected": 6062,
-        "local": 6062,
+        "expected": 6063,
+        "local": 6063,
         "state": "正常",
         "file": "_ex_228.json",
         "cat": "招聘",
@@ -124602,12 +125804,12 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-22 11:00:36",
+    "time": "2026-12-22 11:50:40",
     "total": 35,
     "ok": 35,
     "bad": [],
     "bad_names": [],
-    "records_total": 24606,
+    "records_total": 24621,
     "by_cat": {
       "HR流程": 2,
       "产品人员": 2,
@@ -124628,7 +125830,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 360.2,
+      "age_h": 361.0,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -124639,10 +125841,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 211,
-      "fail_streak": 79,
+      "runs": 213,
+      "fail_streak": 81,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（360.2 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（361.0 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -129253,7 +130455,7 @@
         "post": "",
         "level": "P3—M0",
         "need": 1.0,
-        "interview": 16.0,
+        "interview": 17.0,
         "offer": 2.0,
         "arrive": 1.0,
         "status": "已完成",
@@ -147595,7 +148797,7 @@
         "need": 1.0,
         "interview": 1.0,
         "offer": 1.0,
-        "arrive": 0.0,
+        "arrive": 1.0,
         "status": "",
         "urgency": "s",
         "import": "一类",
@@ -147850,11 +149052,11 @@
     "stat": {
       "total": 961,
       "need_total": 961.0,
-      "interview_total": 2261.0,
+      "interview_total": 2262.0,
       "offer_total": 920.0,
-      "arrive_total": 691.0,
-      "gap": 270.0,
-      "fill_rate": 71.9,
+      "arrive_total": 692.0,
+      "gap": 269.0,
+      "fill_rate": 72.01,
       "by_status": {
         "已完成": 691,
         "终止": 155,
@@ -147889,7 +149091,7 @@
         "组织效能中心": {
           "cnt": 57,
           "need": 57.0,
-          "arrive": 46.0
+          "arrive": 47.0
         },
         "太乙品牌运营中心": {
           "cnt": 44,
@@ -147927,9 +149129,9 @@
   },
   "recruit_funnel": {
     "stat": {
-      "total": 6062,
+      "total": 6063,
       "by_source": {
-        "BOSS": 5288,
+        "BOSS": 5289,
         "(未填)": 507,
         "内推": 122,
         "转介绍": 62,
@@ -147941,9 +149143,9 @@
       },
       "by_stage": {
         "其他/未推进": 2169,
-        "到岗": 1446,
-        "过初试": 1224,
-        "已发offer未到岗": 737,
+        "到岗": 1447,
+        "过初试": 1225,
+        "已发offer未到岗": 736,
         "过复试": 486
       },
       "interview_months": {
@@ -147968,7 +149170,7 @@
         "2026年09月": 334,
         "2026年10月": 555,
         "2026年11月": 637,
-        "2026年12月": 287
+        "2026年12月": 288
       },
       "arrive_months": {
         "2025年04月": 39,
@@ -148676,7 +149878,7 @@
         "month": "0"
       }
     ],
-    "src": "招聘数据表（sheet228）共 6062 条候选人记录"
+    "src": "招聘数据表（sheet228）共 6063 条候选人记录"
   },
   "recruit_ledger": {
     "rows": [
@@ -166110,7 +167312,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」",
-      "generated_at": "2026-12-22 11:01:20",
+      "generated_at": "2026-12-22 11:51:22",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -169613,7 +170815,7 @@
         "2026-09": 1796091.65,
         "2026-10": 2195773.27,
         "2026-11": 1764563.83,
-        "2026-12": 1338855.22
+        "2026-12": 1338829.22
       },
       "regular": {
         "2026-08": 36.0,
@@ -169641,48 +170843,48 @@
         "2026-09": 1119507.04,
         "2026-10": 1502681.88,
         "2026-11": 1274218.41,
-        "2026-12": 938704.2
+        "2026-12": 887553.85
       },
       "nonreg_output": {
         "2026-08": 594958.84,
         "2026-09": 468685.27,
         "2026-10": 474321.05,
         "2026-11": 118802.58,
-        "2026-12": 282306.64
+        "2026-12": 333430.98
       },
       "rate": {
         "2026-08": 79.55,
         "2026-09": 62.04,
         "2026-10": 71.06,
         "2026-11": 61.81,
-        "2026-12": 52.1
+        "2026-12": 52.09
       },
       "avg_eff": {
         "2026-08": 36786.62,
         "2026-09": 27421.25,
         "2026-10": 33269.29,
         "2026-11": 27571.31,
-        "2026-12": 24566.15
+        "2026-12": 24565.67
       },
       "reg_eff": {
         "2026-08": 47590.93,
         "2026-09": 27305.05,
         "2026-10": 38530.3,
         "2026-11": 37477.01,
-        "2026-12": 29334.51
+        "2026-12": 27736.06
       },
       "nonreg_eff": {
         "2026-08": 17498.79,
         "2026-09": 22318.35,
         "2026-10": 15300.68,
         "2026-11": 4950.11,
-        "2026-12": 14858.24
+        "2026-12": 17549.0
       }
     },
     "note": "八部无人效表数据，人效合计仅含 5 个部门；当月列为工作台实时核算（MTD），历史月为源表/归档权威值"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-22 11:01:33",
+    "generated_at": "2026-12-22 11:51:36",
     "months": [
       "2026-02",
       "2026-03",
@@ -170643,7 +171845,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-22 11:01:20",
+      "generated_at": "2026-12-22 11:51:23",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -171711,7 +172913,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-22 11:01:33"
+      "generated_at": "2026-12-22 11:51:36"
     },
     "by_dept": {
       "一部": {
@@ -171973,7 +173175,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-22 11:01:33"
+      "generated_at": "2026-12-22 11:51:36"
     },
     "monthly": [
       {
@@ -172278,18 +173480,18 @@
       },
       {
         "month": "2026-12",
-        "interview": 287,
-        "pass1": 202,
-        "pass2": 141,
-        "trial": 98,
+        "interview": 288,
+        "pass1": 203,
+        "pass2": 142,
+        "trial": 99,
         "onboard": 51,
         "offer": 112,
-        "r1": 70.38,
-        "r2": 69.8,
-        "r3": 69.5,
-        "r4": 52.04,
-        "r_offer": 39.02,
-        "r_all": 17.77
+        "r1": 70.49,
+        "r2": 69.95,
+        "r3": 69.72,
+        "r4": 51.52,
+        "r_offer": 38.89,
+        "r_all": 17.71
       }
     ],
     "weekly": [
@@ -172395,9 +173597,9 @@
       {
         "week": "2026-W52",
         "date": "2026-12-21",
-        "interview": 12,
-        "pass": 7,
-        "trial": 8,
+        "interview": 13,
+        "pass": 8,
+        "trial": 9,
         "offer": 5,
         "keep": 7
       }
@@ -173103,18 +174305,18 @@
     ],
     "latest": {
       "month": "2026-12",
-      "interview": 287,
-      "pass1": 202,
-      "pass2": 141,
-      "trial": 98,
+      "interview": 288,
+      "pass1": 203,
+      "pass2": 142,
+      "trial": 99,
       "onboard": 51,
       "offer": 112,
-      "r1": 70.38,
-      "r2": 69.8,
-      "r3": 69.5,
-      "r4": 52.04,
-      "r_offer": 39.02,
-      "r_all": 17.77
+      "r1": 70.49,
+      "r2": 69.95,
+      "r3": 69.72,
+      "r4": 51.52,
+      "r_offer": 38.89,
+      "r_all": 17.71
     }
   },
   "talent_perf": [
@@ -175004,34 +176206,34 @@
     "r1": {
       "center": {
         "tgt": 2570000.0,
-        "act": 1346977.7,
+        "act": 1346951.7,
         "rate": 52.41,
         "prog": 71.0,
         "dev_pp": -18.59,
-        "gap": 1223022.3,
-        "need_day": 135891.37
+        "gap": 1223048.3,
+        "need_day": 135894.26
       },
       "depts": [
         {
           "dept": "一部",
           "tgt": 840000.0,
-          "act": 577717.44,
-          "rate": 68.78,
+          "act": 577694.44,
+          "rate": 68.77,
           "prog": 71.0,
-          "dev_pp": -2.22,
-          "gap": 262282.56,
-          "need_day": 29142.51,
-          "rel_pp": 16.37
+          "dev_pp": -2.23,
+          "gap": 262305.56,
+          "need_day": 29145.06,
+          "rel_pp": 16.36
         },
         {
           "dept": "二部",
           "tgt": 920000.0,
-          "act": 427955.41,
+          "act": 427952.41,
           "rate": 46.52,
           "prog": 71.0,
           "dev_pp": -24.48,
-          "gap": 492044.59,
-          "need_day": 54671.62,
+          "gap": 492047.59,
+          "need_day": 54671.95,
           "rel_pp": -5.89
         },
         {
@@ -175294,9 +176496,9 @@
         {
           "dept": "一部",
           "name": "沈雪妮",
-          "mtd": 3425.32,
+          "mtd": 3425.19,
           "ratio": 11.3,
-          "dept_avg": 30405.0,
+          "dept_avg": 30403.79,
           "cover": 58.4,
           "owner": "MGR",
           "action": "部门负责人做绩效改进沟通；若连续两月低于 25%，BP 启动调岗/淘汰评估"
@@ -175306,7 +176508,7 @@
           "name": "翟文裕",
           "mtd": 5040.21,
           "ratio": 17.7,
-          "dept_avg": 28530.03,
+          "dept_avg": 28529.83,
           "cover": 86.2,
           "owner": "MGR",
           "action": "部门负责人做绩效改进沟通；若连续两月低于 25%，BP 启动调岗/淘汰评估"
@@ -175369,7 +176571,7 @@
           "left_names": [],
           "nonreg_n": 5,
           "nonreg_avg": 2777.8,
-          "dept_avg": 30405.0,
+          "dept_avg": 30403.79,
           "eff_ratio": 9.1
         },
         {
