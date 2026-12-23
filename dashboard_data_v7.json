@@ -220,7 +220,7 @@
       ]
     },
     "data_through_day": 22,
-    "generated_at": "2026-12-23 11:53",
+    "generated_at": "2026-12-23 14:44",
     "expect_day": 22,
     "dept_last_day": {
       "一部": 22,
@@ -125110,7 +125110,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 385.0,
+      "age_h": 387.9,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -125121,10 +125121,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 220,
-      "fail_streak": 88,
+      "runs": 221,
+      "fail_streak": 89,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（385.0 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（387.9 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -173715,6 +173715,8 @@
       "person_stretch": 40000,
       "person_base10": 50000.0,
       "person_stretch10": 60000.0,
+      "person_base11": 60000.0,
+      "person_stretch11": 70000.0,
       "jul": 280450.6,
       "aug": 303050.45,
       "sep": 218960.75,
@@ -173739,7 +173741,12 @@
       "m10_comm_tc": 1281.51,
       "m10_person_comm_tc": 1281.51,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 18014.54,
+      "m11_comm_tc": 540.44,
+      "m11_person_comm_tc": 540.44,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "吴璐阳",
@@ -173752,6 +173759,8 @@
       "person_stretch": 80000,
       "person_base10": 60000.0,
       "person_stretch10": 70000.0,
+      "person_base11": 60000.0,
+      "person_stretch11": 70000.0,
       "jul": 803427.59,
       "aug": 423990.23,
       "sep": 228847.7,
@@ -173776,7 +173785,12 @@
       "m10_comm_tc": 1092.35,
       "m10_person_comm_tc": 1027.97,
       "m10_mgmt_tc": 64.38,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 62598.25,
+      "m11_comm_tc": 2154.99,
+      "m11_person_comm_tc": 2103.93,
+      "m11_mgmt_tc": 51.06,
+      "m11_comm_bad": false
     },
     {
       "name": "蔺姣",
@@ -173789,6 +173803,8 @@
       "person_stretch": 50000,
       "person_base10": 30000.0,
       "person_stretch10": 40000.0,
+      "person_base11": 50000.0,
+      "person_stretch11": 60000.0,
       "jul": 39604.85,
       "aug": 26563.45,
       "sep": 9809.57,
@@ -173813,7 +173829,12 @@
       "m10_comm_tc": 1106.6,
       "m10_person_comm_tc": 1106.6,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 10219.7,
+      "m11_comm_tc": 204.39,
+      "m11_person_comm_tc": 204.39,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "汪燕姿",
@@ -173826,6 +173847,8 @@
       "person_stretch": 70000,
       "person_base10": 40000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 50000.0,
+      "person_stretch11": 60000.0,
       "jul": 226285.98,
       "aug": 74405.83,
       "sep": 22735.25,
@@ -173850,7 +173873,12 @@
       "m10_comm_tc": 882.16,
       "m10_person_comm_tc": 882.16,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 30044.18,
+      "m11_comm_tc": 901.33,
+      "m11_person_comm_tc": 901.33,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "吴若寒",
@@ -173863,6 +173891,8 @@
       "person_stretch": 60000,
       "person_base10": 50000.0,
       "person_stretch10": 60000.0,
+      "person_base11": 50000.0,
+      "person_stretch11": 60000.0,
       "jul": 90792.17,
       "aug": 66128.78,
       "sep": 27232.52,
@@ -173887,7 +173917,12 @@
       "m10_comm_tc": 977.21,
       "m10_person_comm_tc": 977.21,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 8904.49,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "张颖柯",
@@ -173900,6 +173935,8 @@
       "person_stretch": 70000,
       "person_base10": 60000.0,
       "person_stretch10": 70000.0,
+      "person_base11": 60000.0,
+      "person_stretch11": 70000.0,
       "jul": 127418.85,
       "aug": 100520.2,
       "sep": 45298.68,
@@ -173924,7 +173961,12 @@
       "m10_comm_tc": 2315.81,
       "m10_person_comm_tc": 2315.81,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 60092.62,
+      "m11_comm_tc": 1903.24,
+      "m11_person_comm_tc": 1903.24,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "许晓宁",
@@ -173937,6 +173979,8 @@
       "person_stretch": 60000,
       "person_base10": 50000.0,
       "person_stretch10": 60000.0,
+      "person_base11": 50000.0,
+      "person_stretch11": 60000.0,
       "jul": 127418.85,
       "aug": 100520.2,
       "sep": 45298.68,
@@ -173961,7 +174005,12 @@
       "m10_comm_tc": 1212.92,
       "m10_person_comm_tc": 1212.92,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 55381.62,
+      "m11_comm_tc": 1738.36,
+      "m11_person_comm_tc": 1738.36,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "马怡琪",
@@ -173974,6 +174023,8 @@
       "person_stretch": 50000,
       "person_base10": 45000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 50000.0,
+      "person_stretch11": 60000.0,
       "jul": 151724.27,
       "aug": 126202.95,
       "sep": 113534.82,
@@ -173998,7 +174049,12 @@
       "m10_comm_tc": 1696.12,
       "m10_person_comm_tc": 1696.12,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 8442.62,
+      "m11_comm_tc": 253.28,
+      "m11_person_comm_tc": 253.28,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "张楠楠",
@@ -174011,6 +174067,8 @@
       "person_stretch": 70000,
       "person_base10": 50000.0,
       "person_stretch10": 60000.0,
+      "person_base11": 50000.0,
+      "person_stretch11": 60000.0,
       "jul": 34523.85,
       "aug": 12102.98,
       "sep": 2060.57,
@@ -174035,7 +174093,12 @@
       "m10_comm_tc": 695.24,
       "m10_person_comm_tc": 689.39,
       "m10_mgmt_tc": 5.85,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 17188.08,
+      "m11_comm_tc": 527.55,
+      "m11_person_comm_tc": 515.64,
+      "m11_mgmt_tc": 11.91,
+      "m11_comm_bad": false
     },
     {
       "name": "陈文广",
@@ -174048,6 +174111,8 @@
       "person_stretch": 100000,
       "person_base10": 80000.0,
       "person_stretch10": 90000.0,
+      "person_base11": 70000.0,
+      "person_stretch11": 80000.0,
       "jul": 83928.51,
       "aug": 167665.45,
       "sep": 106401.35,
@@ -174072,7 +174137,12 @@
       "m10_comm_tc": 845.06,
       "m10_person_comm_tc": 477.14,
       "m10_mgmt_tc": 367.92,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 3798.67,
+      "m11_comm_tc": 255.7,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 255.7,
+      "m11_comm_bad": false
     },
     {
       "name": "韩艳艳",
@@ -174085,6 +174155,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -174109,7 +174181,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "李寰珠",
@@ -174122,6 +174199,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -174146,7 +174225,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "庾云龙",
@@ -174159,6 +174243,8 @@
       "person_stretch": 60000,
       "person_base10": 45000.0,
       "person_stretch10": 60000.0,
+      "person_base11": 40000.0,
+      "person_stretch11": 50000.0,
       "jul": 257804.06,
       "aug": 158698.54,
       "sep": 130035.98,
@@ -174183,7 +174269,12 @@
       "m10_comm_tc": 273.92,
       "m10_person_comm_tc": 273.92,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 8024.06,
+      "m11_comm_tc": 240.72,
+      "m11_person_comm_tc": 240.72,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "于鹏展",
@@ -174196,6 +174287,8 @@
       "person_stretch": 65000,
       "person_base10": 55000.0,
       "person_stretch10": 65000.0,
+      "person_base11": 50000.0,
+      "person_stretch11": 60000.0,
       "jul": 257804.06,
       "aug": 158698.54,
       "sep": 130035.98,
@@ -174220,7 +174313,12 @@
       "m10_comm_tc": 818.68,
       "m10_person_comm_tc": 612.89,
       "m10_mgmt_tc": 205.79,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 42507.21,
+      "m11_comm_tc": 1392.48,
+      "m11_person_comm_tc": 1300.29,
+      "m11_mgmt_tc": 92.19,
+      "m11_comm_bad": false
     },
     {
       "name": "韦向前",
@@ -174233,6 +174331,8 @@
       "person_stretch": 60000,
       "person_base10": 60000.0,
       "person_stretch10": 70000.0,
+      "person_base11": 40000.0,
+      "person_stretch11": 50000.0,
       "jul": 117263.36,
       "aug": 124934.75,
       "sep": 118084.64,
@@ -174257,7 +174357,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0.0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "甘佳欣",
@@ -174270,6 +174375,8 @@
       "person_stretch": 50000,
       "person_base10": 45000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 50000.0,
+      "person_stretch11": 60000.0,
       "jul": 400554.38,
       "aug": 366808.02,
       "sep": 332007.45,
@@ -174294,7 +174401,12 @@
       "m10_comm_tc": 507.67,
       "m10_person_comm_tc": 507.67,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 19605.14,
+      "m11_comm_tc": 588.15,
+      "m11_person_comm_tc": 588.15,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "史梦棋",
@@ -174307,6 +174419,8 @@
       "person_stretch": 50000,
       "person_base10": 40000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 40000.0,
+      "person_stretch11": 50000.0,
       "jul": 34523.85,
       "aug": 12102.98,
       "sep": 2060.57,
@@ -174331,7 +174445,12 @@
       "m10_comm_tc": 35.13,
       "m10_person_comm_tc": 35.13,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 2381.82,
+      "m11_comm_tc": 71.45,
+      "m11_person_comm_tc": 71.45,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "翟文裕",
@@ -174344,6 +174463,8 @@
       "person_stretch": 50000,
       "person_base10": 40000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 40000.0,
+      "person_stretch11": 50000.0,
       "jul": 83928.51,
       "aug": 167665.45,
       "sep": 106401.35,
@@ -174368,7 +174489,12 @@
       "m10_comm_tc": 919.8,
       "m10_person_comm_tc": 919.8,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 25570.41,
+      "m11_comm_tc": 639.26,
+      "m11_person_comm_tc": 639.26,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "宋一鸣",
@@ -174381,6 +174507,8 @@
       "person_stretch": 60000,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 126495.76,
       "aug": 130684.37,
       "sep": 118809.24,
@@ -174405,7 +174533,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "张吉祥",
@@ -174418,6 +174551,8 @@
       "person_stretch": 50000,
       "person_base10": 40000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 40000.0,
+      "person_stretch11": 50000.0,
       "jul": 76224.69,
       "aug": 117946.45,
       "sep": 79586.22,
@@ -174442,7 +174577,12 @@
       "m10_comm_tc": 956.4,
       "m10_person_comm_tc": 956.4,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 62826.08,
+      "m11_comm_tc": 1256.52,
+      "m11_person_comm_tc": 1256.52,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "邵静芳",
@@ -174455,6 +174595,8 @@
       "person_stretch": 70000,
       "person_base10": 70000.0,
       "person_stretch10": 80000.0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 168614.93,
       "aug": 119404.36,
       "sep": 101315.61,
@@ -174479,7 +174621,12 @@
       "m10_comm_tc": 2229.13,
       "m10_person_comm_tc": 2015.91,
       "m10_mgmt_tc": 213.22,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 12251.16,
+      "m11_comm_tc": 367.53,
+      "m11_person_comm_tc": 367.53,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "李佳音",
@@ -174492,6 +174639,8 @@
       "person_stretch": 50000,
       "person_base10": 40000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 51436.3,
       "aug": 38047.02,
       "sep": 22748.74,
@@ -174516,7 +174665,12 @@
       "m10_comm_tc": 413.65,
       "m10_person_comm_tc": 413.65,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0.0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "李依晨",
@@ -174529,6 +174683,8 @@
       "person_stretch": 40000,
       "person_base10": 50000.0,
       "person_stretch10": 60000.0,
+      "person_base11": 40000.0,
+      "person_stretch11": 50000.0,
       "jul": 117263.36,
       "aug": 124934.75,
       "sep": 118084.64,
@@ -174553,7 +174709,12 @@
       "m10_comm_tc": 1304.21,
       "m10_person_comm_tc": 1304.21,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 51834.14,
+      "m11_comm_tc": 1673.37,
+      "m11_person_comm_tc": 1673.37,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "王硕硕",
@@ -174566,6 +174727,8 @@
       "person_stretch": 30000,
       "person_base10": 40000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 40000.0,
+      "person_stretch11": 50000.0,
       "jul": 0.0,
       "aug": 7663.45,
       "sep": -2964.0,
@@ -174590,7 +174753,12 @@
       "m10_comm_tc": 1161.57,
       "m10_person_comm_tc": 1161.57,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 43923.73,
+      "m11_comm_tc": 878.47,
+      "m11_person_comm_tc": 878.47,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "赖佳",
@@ -174603,6 +174771,8 @@
       "person_stretch": 30000,
       "person_base10": 20000.0,
       "person_stretch10": 30000.0,
+      "person_base11": 60000.0,
+      "person_stretch11": 70000.0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -174627,19 +174797,26 @@
       "m10_comm_tc": 1014.72,
       "m10_person_comm_tc": 1014.72,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 23084.21,
+      "m11_comm_tc": 461.68,
+      "m11_person_comm_tc": 461.68,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "谢宇辰",
       "type": "潜力",
       "url": "",
-      "dept": "",
+      "dept": "一部",
       "matched": false,
       "product": "",
       "person_base": 0,
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 30000.0,
+      "person_stretch11": 40000.0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -174664,7 +174841,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0.0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "张甜静",
@@ -174677,6 +174859,8 @@
       "person_stretch": 50000,
       "person_base10": 40000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 40000.0,
+      "person_stretch11": 50000.0,
       "jul": 76224.69,
       "aug": 117946.45,
       "sep": 79586.22,
@@ -174701,7 +174885,12 @@
       "m10_comm_tc": 1039.62,
       "m10_person_comm_tc": 1039.62,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 86788.13,
+      "m11_comm_tc": 1735.76,
+      "m11_person_comm_tc": 1735.76,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "王常红",
@@ -174714,6 +174903,8 @@
       "person_stretch": 40000,
       "person_base10": 30000.0,
       "person_stretch10": 40000.0,
+      "person_base11": 40000.0,
+      "person_stretch11": 50000.0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -174738,7 +174929,12 @@
       "m10_comm_tc": 2315.15,
       "m10_person_comm_tc": 2315.15,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 3379.19,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "贾怡凡",
@@ -174751,6 +174947,8 @@
       "person_stretch": 80000,
       "person_base10": 70000.0,
       "person_stretch10": 80000.0,
+      "person_base11": 70000.0,
+      "person_stretch11": 80000.0,
       "jul": 264747.61,
       "aug": 282460.86,
       "sep": 209803.88,
@@ -174775,7 +174973,12 @@
       "m10_comm_tc": 3461.35,
       "m10_person_comm_tc": 2893.63,
       "m10_mgmt_tc": 567.72,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 70347.75,
+      "m11_comm_tc": 2711.06,
+      "m11_person_comm_tc": 2413.91,
+      "m11_mgmt_tc": 297.15,
+      "m11_comm_bad": false
     },
     {
       "name": "杨兰兰",
@@ -174788,6 +174991,8 @@
       "person_stretch": 50000,
       "person_base10": 40000.0,
       "person_stretch10": 50000.0,
+      "person_base11": 70000.0,
+      "person_stretch11": 80000.0,
       "jul": 365473.97,
       "aug": 331618.5,
       "sep": 232437.49,
@@ -174812,7 +175017,12 @@
       "m10_comm_tc": 1916.77,
       "m10_person_comm_tc": 1031.11,
       "m10_mgmt_tc": 885.66,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 15026.54,
+      "m11_comm_tc": 1055.95,
+      "m11_person_comm_tc": 450.8,
+      "m11_mgmt_tc": 605.15,
+      "m11_comm_bad": false
     },
     {
       "name": "高营",
@@ -174825,6 +175035,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -174849,7 +175061,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0.0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "庄盼盼",
@@ -174862,6 +175079,8 @@
       "person_stretch": 60000,
       "person_base10": 60000.0,
       "person_stretch10": 70000.0,
+      "person_base11": 80000.0,
+      "person_stretch11": 90000.0,
       "jul": 242516.44,
       "aug": 192331.73,
       "sep": 140767.34,
@@ -174886,7 +175105,12 @@
       "m10_comm_tc": 3108.06,
       "m10_person_comm_tc": 1181.8,
       "m10_mgmt_tc": 1926.26,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 74880.52,
+      "m11_comm_tc": 3576.76,
+      "m11_person_comm_tc": 2595.22,
+      "m11_mgmt_tc": 981.54,
+      "m11_comm_bad": false
     },
     {
       "name": "吴俊豪",
@@ -174899,6 +175123,8 @@
       "person_stretch": 70000,
       "person_base10": 60000.0,
       "person_stretch10": 70000.0,
+      "person_base11": 70000.0,
+      "person_stretch11": 80000.0,
       "jul": 1493.42,
       "aug": 1394.51,
       "sep": 2764.47,
@@ -174923,7 +175149,12 @@
       "m10_comm_tc": 1510.59,
       "m10_person_comm_tc": 504.07,
       "m10_mgmt_tc": 1006.52,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 26181.84,
+      "m11_comm_tc": 1090.63,
+      "m11_person_comm_tc": 754.99,
+      "m11_mgmt_tc": 335.64,
+      "m11_comm_bad": false
     },
     {
       "name": "胡宵雪",
@@ -174936,6 +175167,8 @@
       "person_stretch": 70000,
       "person_base10": 60000.0,
       "person_stretch10": 70000.0,
+      "person_base11": 70000.0,
+      "person_stretch11": 80000.0,
       "jul": 86274.96,
       "aug": 63541.52,
       "sep": 21103.73,
@@ -174960,7 +175193,12 @@
       "m10_comm_tc": 4325.67,
       "m10_person_comm_tc": 1564.01,
       "m10_mgmt_tc": 2761.66,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 41930.43,
+      "m11_comm_tc": 3050.36,
+      "m11_person_comm_tc": 1267.56,
+      "m11_mgmt_tc": 1782.8,
+      "m11_comm_bad": false
     },
     {
       "name": "付一鸣",
@@ -174973,6 +175211,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -174997,7 +175237,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "李秀琦",
@@ -175010,6 +175255,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -175034,7 +175281,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "李晓乐",
@@ -175047,6 +175299,8 @@
       "person_stretch": 70000,
       "person_base10": 60000.0,
       "person_stretch10": 70000.0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 114526.56,
       "aug": 121130.53,
       "sep": 31127.8,
@@ -175071,7 +175325,12 @@
       "m10_comm_tc": 565.15,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 565.15,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0.0,
+      "m11_comm_tc": 330.85,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 330.85,
+      "m11_comm_bad": false
     },
     {
       "name": "张楠",
@@ -175084,6 +175343,8 @@
       "person_stretch": 80000,
       "person_base10": 70000.0,
       "person_stretch10": 80000.0,
+      "person_base11": 70000.0,
+      "person_stretch11": 80000.0,
       "jul": 310596.82,
       "aug": 180607.33,
       "sep": 130035.98,
@@ -175108,7 +175369,12 @@
       "m10_comm_tc": 1775.16,
       "m10_person_comm_tc": 920.18,
       "m10_mgmt_tc": 854.98,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 22907.16,
+      "m11_comm_tc": 1629.55,
+      "m11_person_comm_tc": 687.21,
+      "m11_mgmt_tc": 942.34,
+      "m11_comm_bad": false
     },
     {
       "name": "韩晴",
@@ -175121,6 +175387,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -175145,7 +175413,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0.0,
+      "m11_comm_tc": 305.0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 305.0,
+      "m11_comm_bad": false
     },
     {
       "name": "段云洁",
@@ -175158,6 +175431,8 @@
       "person_stretch": 70000,
       "person_base10": 70000.0,
       "person_stretch10": 80000.0,
+      "person_base11": 60000.0,
+      "person_stretch11": 70000.0,
       "jul": 249945.03,
       "aug": 264407.72,
       "sep": 244480.04,
@@ -175182,7 +175457,12 @@
       "m10_comm_tc": 3457.73,
       "m10_person_comm_tc": 2413.66,
       "m10_mgmt_tc": 1044.07,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 70233.75,
+      "m11_comm_tc": 3328.27,
+      "m11_person_comm_tc": 2244.1,
+      "m11_mgmt_tc": 1084.17,
+      "m11_comm_bad": false
     },
     {
       "name": "王雪娅",
@@ -175195,6 +175475,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -175219,7 +175501,12 @@
       "m10_comm_tc": 10116.0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 10116.0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0.0,
+      "m11_comm_tc": 4350.0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 4350.0,
+      "m11_comm_bad": false
     },
     {
       "name": "魏谣鑫",
@@ -175232,6 +175519,8 @@
       "person_stretch": 100000,
       "person_base10": 70000.0,
       "person_stretch10": 80000.0,
+      "person_base11": 80000.0,
+      "person_stretch11": 90000.0,
       "jul": 10254.44,
       "aug": 6137.96,
       "sep": 6306.81,
@@ -175256,7 +175545,12 @@
       "m10_comm_tc": 8299.26,
       "m10_person_comm_tc": 4732.15,
       "m10_mgmt_tc": 3567.11,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 60062.11,
+      "m11_comm_tc": 4818.81,
+      "m11_person_comm_tc": 1851.58,
+      "m11_mgmt_tc": 2967.23,
+      "m11_comm_bad": false
     },
     {
       "name": "李春利",
@@ -175269,6 +175563,8 @@
       "person_stretch": 60000,
       "person_base10": 80000.0,
       "person_stretch10": 90000.0,
+      "person_base11": 80000.0,
+      "person_stretch11": 90000.0,
       "jul": 24463.0,
       "aug": 59133.02,
       "sep": 45029.12,
@@ -175293,7 +175589,12 @@
       "m10_comm_tc": 2556.9,
       "m10_person_comm_tc": 2460.9,
       "m10_mgmt_tc": 96.0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 72648.04,
+      "m11_comm_tc": 2685.47,
+      "m11_person_comm_tc": 2685.47,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "马赛赛",
@@ -175306,6 +175607,8 @@
       "person_stretch": 40000,
       "person_base10": 30000.0,
       "person_stretch10": 40000.0,
+      "person_base11": 70000.0,
+      "person_stretch11": 80000.0,
       "jul": 76224.69,
       "aug": 125609.9,
       "sep": 76622.22,
@@ -175330,7 +175633,12 @@
       "m10_comm_tc": 3943.65,
       "m10_person_comm_tc": 324.8,
       "m10_mgmt_tc": 3618.85,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 3526.85,
+      "m11_comm_tc": 3319.87,
+      "m11_person_comm_tc": 70.54,
+      "m11_mgmt_tc": 3249.33,
+      "m11_comm_bad": false
     },
     {
       "name": "朱叶杰",
@@ -175343,6 +175651,8 @@
       "person_stretch": 80000,
       "person_base10": 60000.0,
       "person_stretch10": 80000.0,
+      "person_base11": 70000.0,
+      "person_stretch11": 80000.0,
       "jul": 803427.59,
       "aug": 423990.23,
       "sep": 228847.7,
@@ -175367,7 +175677,12 @@
       "m10_comm_tc": 6456.63,
       "m10_person_comm_tc": 6399.61,
       "m10_mgmt_tc": 57.02,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 94123.02,
+      "m11_comm_tc": 3511.56,
+      "m11_person_comm_tc": 3506.15,
+      "m11_mgmt_tc": 5.41,
+      "m11_comm_bad": false
     },
     {
       "name": "李紫怡",
@@ -175380,6 +175695,8 @@
       "person_stretch": 40000,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 5379.86,
       "aug": 1751.07,
       "sep": 9618.87,
@@ -175404,7 +175721,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "胡帅",
@@ -175417,6 +175739,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -175441,7 +175765,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "路正阳",
@@ -175454,6 +175783,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -175478,7 +175809,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "时露",
@@ -175491,6 +175827,8 @@
       "person_stretch": 0,
       "person_base10": 0,
       "person_stretch10": 0,
+      "person_base11": 0,
+      "person_stretch11": 0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -175515,7 +175853,12 @@
       "m10_comm_tc": 0,
       "m10_person_comm_tc": 0,
       "m10_mgmt_tc": 0,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 0,
+      "m11_comm_tc": 0,
+      "m11_person_comm_tc": 0,
+      "m11_mgmt_tc": 0,
+      "m11_comm_bad": false
     },
     {
       "name": "冯蔺城",
@@ -175528,6 +175871,8 @@
       "person_stretch": 60000,
       "person_base10": 60000.0,
       "person_stretch10": 70000.0,
+      "person_base11": 70000.0,
+      "person_stretch11": 80000.0,
       "jul": 0.0,
       "aug": 0.0,
       "sep": 0.0,
@@ -175552,7 +175897,12 @@
       "m10_comm_tc": 3230.22,
       "m10_person_comm_tc": 3143.31,
       "m10_mgmt_tc": 86.91,
-      "m10_comm_bad": false
+      "m10_comm_bad": false,
+      "m11_tc": 47999.94,
+      "m11_comm_tc": 1684.46,
+      "m11_person_comm_tc": 1520.0,
+      "m11_mgmt_tc": 164.46,
+      "m11_comm_bad": false
     }
   ],
   "warn_pack": {
