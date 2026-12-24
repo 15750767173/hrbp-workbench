@@ -220,7 +220,7 @@
       ]
     },
     "data_through_day": 23,
-    "generated_at": "2026-12-24 17:31",
+    "generated_at": "2026-12-24 18:02",
     "expect_day": 23,
     "dept_last_day": {
       "一部": 24,
@@ -52901,13 +52901,13 @@
         "record": null
       },
       {
-        "task": "跟雨馨对接工作",
-        "owner": "罗思会",
+        "task": null,
+        "owner": null,
         "creator": null,
         "created": "2026/12/23",
-        "deadline": "2026/12/23 19:00",
-        "done": "12/23",
-        "progress": "已完成",
+        "deadline": "",
+        "done": "",
+        "progress": null,
         "interviewee": null,
         "record": null
       },
@@ -53111,17 +53111,6 @@
       },
       {
         "task": null,
-        "owner": "罗思会",
-        "creator": null,
-        "created": "2026/12/24",
-        "deadline": "",
-        "done": "",
-        "progress": null,
-        "interviewee": null,
-        "record": null
-      },
-      {
-        "task": null,
         "owner": "朱思雨",
         "creator": null,
         "created": "2026/12/24",
@@ -53172,6 +53161,28 @@
         "deadline": "2026/12/23 19:00",
         "done": "",
         "progress": null,
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "跟雨馨对接工作",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/24",
+        "deadline": "2026/12/24 19:00",
+        "done": "12/24",
+        "progress": "已完成",
+        "interviewee": null,
+        "record": null
+      },
+      {
+        "task": "员工社保问题处理",
+        "owner": "罗思会",
+        "creator": null,
+        "created": "2026/12/24",
+        "deadline": "2026/12/24 19:00",
+        "done": "12/24",
+        "progress": "已完成",
         "interviewee": null,
         "record": null
       }
@@ -93842,7 +93853,7 @@
           "net": 0.0,
           "jf": 0.0,
           "group": "百货一组",
-          "n": 55
+          "n": 56
         },
         "马赛赛": {
           "net": 0.0,
@@ -94669,7 +94680,7 @@
         "group": "百货一组"
       },
       "张甜静": {
-        "n": 55,
+        "n": 56,
         "ks": 0.0,
         "jf": 0.0,
         "group": "百货一组"
@@ -94990,7 +95001,7 @@
           "group": "百货一组"
         },
         "张甜静": {
-          "n": 55,
+          "n": 56,
           "ks": 0.0,
           "jf": 0.0,
           "group": "百货一组"
@@ -96600,7 +96611,7 @@
             "net": 0.0,
             "jf": 0.0,
             "group": "百货一组",
-            "n": 55
+            "n": 56
           },
           "马赛赛": {
             "net": 0.0,
@@ -100463,7 +100474,7 @@
               "s": 44.735,
               "jf": 0.0,
               "net": 0.0,
-              "c": 55
+              "c": 56
             },
             {
               "n": "张吉祥",
@@ -110758,8 +110769,8 @@
     "一部": {
       "file": "_xc_jfdet_yibu.json",
       "kind": "detail",
-      "records": 2087,
-      "kept": 286,
+      "records": 2088,
+      "kept": 287,
       "det_person": {
         "张吉祥": 0.0,
         "王馨毅": 44.91,
@@ -126018,8 +126029,8 @@
       {
         "id": 134,
         "name": "BP工作进度表",
-        "expected": 1438,
-        "local": 1438,
+        "expected": 1439,
+        "local": 1439,
         "state": "正常",
         "file": "_hr_bp.json",
         "cat": "HR流程",
@@ -126088,8 +126099,8 @@
       {
         "id": 187,
         "name": "一部积分表",
-        "expected": 2087,
-        "local": 2087,
+        "expected": 2088,
+        "local": 2088,
         "state": "正常",
         "file": "_xc_jfdet_yibu.json",
         "cat": "积分明细",
@@ -126338,12 +126349,12 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-24 17:30:47",
+    "time": "2026-12-24 18:01:39",
     "total": 35,
     "ok": 35,
     "bad": [],
     "bad_names": [],
-    "records_total": 24792,
+    "records_total": 24794,
     "by_cat": {
       "HR流程": 2,
       "产品人员": 2,
@@ -126364,7 +126375,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 414.7,
+      "age_h": 415.2,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -126375,10 +126386,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 225,
-      "fail_streak": 93,
+      "runs": 226,
+      "fail_streak": 94,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（414.7 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（415.2 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -167920,7 +167931,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」",
-      "generated_at": "2026-12-24 17:31:34",
+      "generated_at": "2026-12-24 18:02:22",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -171672,7 +171683,7 @@
     "note": "八部无人效表数据，人效合计仅含 5 个部门；当月列为工作台实时核算（MTD），历史月为源表/归档权威值"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-24 17:31:47",
+    "generated_at": "2026-12-24 18:02:35",
     "months": [
       "2026-02",
       "2026-03",
@@ -172633,7 +172644,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-24 17:31:34",
+      "generated_at": "2026-12-24 18:02:23",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -173701,7 +173712,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-24 17:31:47"
+      "generated_at": "2026-12-24 18:02:35"
     },
     "by_dept": {
       "一部": {
@@ -173963,7 +173974,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-24 17:31:47"
+      "generated_at": "2026-12-24 18:02:35"
     },
     "monthly": [
       {
