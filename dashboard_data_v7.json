@@ -220,7 +220,7 @@
       ]
     },
     "data_through_day": 24,
-    "generated_at": "2026-12-25 14:06",
+    "generated_at": "2026-12-25 14:14",
     "expect_day": 24,
     "dept_last_day": {
       "一部": 24,
@@ -127193,7 +127193,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 435.3,
+      "age_h": 435.4,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -127204,10 +127204,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 231,
-      "fail_streak": 99,
+      "runs": 232,
+      "fail_streak": 100,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（435.3 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（435.4 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -168745,7 +168745,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」",
-      "generated_at": "2026-12-25 14:05:56",
+      "generated_at": "2026-12-25 14:14:03",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -168766,9 +168766,12 @@
         "2026-08",
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
-      "pending_months": [],
+      "pending_months": [
+        "2026-12"
+      ],
       "raw_records": 1758
     },
     "by_month": {
@@ -168829,9 +168832,9 @@
           "nonreg_headcount": 5,
           "nonreg_wage": 19818.48,
           "nonreg_cost": 19878.48,
-          "net_output": 0.0,
-          "cost_ratio": null,
-          "wage_ratio": null
+          "net_output": 347701.71,
+          "cost_ratio": 18.23,
+          "wage_ratio": 17.63
         },
         {
           "dept_raw": "和煦八部",
@@ -169071,9 +169074,9 @@
           "nonreg_headcount": 7,
           "nonreg_wage": 12538.86,
           "nonreg_cost": 12622.86,
-          "net_output": 0.0,
-          "cost_ratio": null,
-          "wage_ratio": null
+          "net_output": 620054.74,
+          "cost_ratio": 14.67,
+          "wage_ratio": 14.06
         },
         {
           "dept_raw": "和煦八部",
@@ -169353,9 +169356,9 @@
           "nonreg_headcount": 6,
           "nonreg_wage": 18475.02,
           "nonreg_cost": 18547.02,
-          "net_output": 0.0,
-          "cost_ratio": null,
-          "wage_ratio": null
+          "net_output": 820057.53,
+          "cost_ratio": 13.2,
+          "wage_ratio": 12.62
         },
         {
           "dept_raw": "慧晟三部",
@@ -169615,9 +169618,9 @@
           "nonreg_headcount": 7,
           "nonreg_wage": 25083.24,
           "nonreg_cost": 25167.24,
-          "net_output": 0.0,
-          "cost_ratio": null,
-          "wage_ratio": null
+          "net_output": 1341028.4,
+          "cost_ratio": 12.23,
+          "wage_ratio": 11.93
         },
         {
           "dept_raw": "慧晟三部",
@@ -169857,9 +169860,9 @@
           "nonreg_headcount": 3,
           "nonreg_wage": 23866.43,
           "nonreg_cost": 23902.43,
-          "net_output": 1423561.3,
-          "cost_ratio": 12.5,
-          "wage_ratio": 12.1
+          "net_output": 1218728.77,
+          "cost_ratio": 14.6,
+          "wage_ratio": 14.14
         },
         {
           "dept_raw": "慧晟三部",
@@ -172251,6 +172254,118 @@
           "cost_ratio": null,
           "wage_ratio": null
         }
+      ],
+      "2026-12": [
+        {
+          "dept_raw": "创晖一部",
+          "lvl1": "",
+          "pending": true,
+          "mtd": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 668563.55,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "昭荣二部",
+          "lvl1": "",
+          "pending": true,
+          "mtd": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 474299.04,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "晗盛六部",
+          "lvl1": "",
+          "pending": true,
+          "mtd": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 88022.08,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "昱升七部",
+          "lvl1": "",
+          "pending": true,
+          "mtd": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 306548.28,
+          "cost_ratio": null,
+          "wage_ratio": null
+        },
+        {
+          "dept_raw": "和煦八部",
+          "lvl1": "",
+          "pending": true,
+          "mtd": true,
+          "headcount": null,
+          "fixed_cost": null,
+          "float_cost": null,
+          "total_cost": null,
+          "wage": null,
+          "avg_cost": null,
+          "avg_wage": null,
+          "reg_headcount": null,
+          "reg_wage": null,
+          "reg_cost": null,
+          "nonreg_headcount": null,
+          "nonreg_wage": null,
+          "nonreg_cost": null,
+          "net_output": 9358.46,
+          "cost_ratio": null,
+          "wage_ratio": null
+        }
       ]
     }
   },
@@ -172261,8 +172376,8 @@
       "total_cost": 303087.1,
       "wage": 288221.98,
       "avg_cost": 6448.66,
-      "net_output": 1304480.05,
-      "cost_ratio": 23.23,
+      "net_output": 1652181.76,
+      "cost_ratio": 18.34,
       "reg_headcount": 31,
       "reg_cost": 239760.47,
       "nonreg_headcount": 16,
@@ -172274,8 +172389,8 @@
       "total_cost": 406296.39,
       "wage": 386947.03,
       "avg_cost": 6156.01,
-      "net_output": 2082058.13,
-      "cost_ratio": 19.51,
+      "net_output": 2702112.87,
+      "cost_ratio": 15.04,
       "reg_headcount": 34,
       "reg_cost": 332660.24,
       "nonreg_headcount": 32,
@@ -172287,8 +172402,8 @@
       "total_cost": 385973.88,
       "wage": 364330.78,
       "avg_cost": 5760.8,
-      "net_output": 1570137.52,
-      "cost_ratio": 24.58,
+      "net_output": 2390195.05,
+      "cost_ratio": 16.15,
       "reg_headcount": 33,
       "reg_cost": 299914.91,
       "nonreg_headcount": 34,
@@ -172300,8 +172415,8 @@
       "total_cost": 514740.15,
       "wage": 495433.19,
       "avg_cost": 7682.69,
-      "net_output": 2393753.13,
-      "cost_ratio": 21.5,
+      "net_output": 3734781.53,
+      "cost_ratio": 13.78,
       "reg_headcount": 35,
       "reg_cost": 418676.25,
       "nonreg_headcount": 32,
@@ -172313,8 +172428,8 @@
       "total_cost": 445184.77,
       "wage": 425508.46,
       "avg_cost": 6956.01,
-      "net_output": 2979394.39,
-      "cost_ratio": 14.94,
+      "net_output": 2774561.86,
+      "cost_ratio": 16.05,
       "reg_headcount": 41,
       "reg_cost": 362927.3,
       "nonreg_headcount": 23,
@@ -172384,6 +172499,20 @@
       "reg_cost": 255577.8,
       "nonreg_headcount": 47,
       "nonreg_cost": 101258.4
+    },
+    "2026-12": {
+      "depts": 5,
+      "pending": true,
+      "headcount": null,
+      "total_cost": null,
+      "wage": null,
+      "avg_cost": null,
+      "net_output": 1546791.41,
+      "cost_ratio": null,
+      "reg_headcount": null,
+      "reg_cost": null,
+      "nonreg_headcount": null,
+      "nonreg_cost": null
     }
   },
   "eff_total": {
