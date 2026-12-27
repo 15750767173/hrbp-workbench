@@ -235,7 +235,7 @@
       ]
     },
     "data_through_day": 26,
-    "generated_at": "2026-12-27 14:07",
+    "generated_at": "2026-12-27 14:21",
     "expect_day": 26,
     "dept_last_day": {
       "一部": 26,
@@ -127977,7 +127977,7 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-27 14:05:08",
+    "time": "2026-12-27 14:20:41",
     "total": 35,
     "ok": 35,
     "bad": [],
@@ -128003,7 +128003,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 483.3,
+      "age_h": 483.5,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -128014,10 +128014,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 239,
-      "fail_streak": 107,
+      "runs": 240,
+      "fail_streak": 108,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（483.3 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（483.5 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -170127,7 +170127,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」",
-      "generated_at": "2026-12-27 14:07:42",
+      "generated_at": "2026-12-27 14:21:23",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -173656,7 +173656,7 @@
           "nonreg_headcount": null,
           "nonreg_wage": null,
           "nonreg_cost": null,
-          "net_output": 695211.17,
+          "net_output": 732950.39,
           "cost_ratio": null,
           "wage_ratio": null
         },
@@ -173678,7 +173678,7 @@
           "nonreg_headcount": null,
           "nonreg_wage": null,
           "nonreg_cost": null,
-          "net_output": 494649.88,
+          "net_output": 520931.58,
           "cost_ratio": null,
           "wage_ratio": null
         },
@@ -173700,7 +173700,7 @@
           "nonreg_headcount": null,
           "nonreg_wage": null,
           "nonreg_cost": null,
-          "net_output": 93716.14,
+          "net_output": 97533.36,
           "cost_ratio": null,
           "wage_ratio": null
         },
@@ -173722,7 +173722,7 @@
           "nonreg_headcount": null,
           "nonreg_wage": null,
           "nonreg_cost": null,
-          "net_output": 321245.66,
+          "net_output": 333317.72,
           "cost_ratio": null,
           "wage_ratio": null
         },
@@ -173744,7 +173744,7 @@
           "nonreg_headcount": null,
           "nonreg_wage": null,
           "nonreg_cost": null,
-          "net_output": 9446.86,
+          "net_output": 9863.38,
           "cost_ratio": null,
           "wage_ratio": null
         }
@@ -173889,7 +173889,7 @@
       "total_cost": null,
       "wage": null,
       "avg_cost": null,
-      "net_output": 1614269.71,
+      "net_output": 1694596.43,
       "cost_ratio": null,
       "reg_headcount": null,
       "reg_cost": null,
@@ -174014,7 +174014,7 @@
     "note": "八部无人效表数据，人效合计仅含 5 个部门；当月列为工作台实时核算（MTD），历史月为源表/归档权威值"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-27 14:07:54",
+    "generated_at": "2026-12-27 14:21:36",
     "months": [
       "2026-02",
       "2026-03",
@@ -174975,7 +174975,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-27 14:07:42",
+      "generated_at": "2026-12-27 14:21:23",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -176043,7 +176043,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-27 14:07:54"
+      "generated_at": "2026-12-27 14:21:36"
     },
     "by_dept": {
       "一部": {
@@ -176305,7 +176305,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-27 14:07:54"
+      "generated_at": "2026-12-27 14:21:36"
     },
     "monthly": [
       {
