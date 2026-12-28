@@ -301,7 +301,7 @@
       ]
     },
     "data_through_day": 27,
-    "generated_at": "2026-12-28 17:32",
+    "generated_at": "2026-12-28 18:02",
     "expect_day": 27,
     "dept_last_day": {
       "一部": 28,
@@ -54314,7 +54314,7 @@
         "record": null
       },
       {
-        "task": "员工手机病毒对接技术部",
+        "task": "员工电脑病毒对接技术部",
         "owner": "罗思会",
         "creator": null,
         "created": "2026/12/28",
@@ -77614,11 +77614,11 @@
         "dept1": "望辰-Crown事业部",
         "dept2": "星辰一部",
         "dept3": "三组",
-        "status": "在职",
+        "status": "优化",
         "stage": "试用期",
         "hire_date": "2026-12-15",
         "onboard_date": "2026-12-08",
-        "leave_date": "",
+        "leave_date": "2026-12-26",
         "emp_no": "ZH20261208378"
       },
       {
@@ -78118,13 +78118,13 @@
       },
       {
         "name": "程镜宇",
-        "nick": null,
+        "nick": "安生",
         "dept1": "创新项目部",
         "dept2": "AMZ-卓越",
-        "dept3": null,
+        "dept3": "AMZ·破浪",
         "status": "在职",
-        "stage": "试岗",
-        "hire_date": "",
+        "stage": "试用期",
+        "hire_date": "2026-12-28",
         "onboard_date": "2026-12-21",
         "leave_date": "",
         "emp_no": "ZH20261221419"
@@ -78678,6 +78678,33 @@
         "fushi": "是",
         "offer": "已接",
         "days": "-6",
+        "time": "2026/12/28"
+      },
+      {
+        "name": "范纪友",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "否",
+        "offer": "",
+        "days": "0",
+        "time": "2026/12/28"
+      },
+      {
+        "name": "李坤",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "",
+        "offer": "",
+        "days": "0",
+        "time": "2026/12/28"
+      },
+      {
+        "name": "秦一鸣",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "",
+        "offer": "",
+        "days": "0",
         "time": "2026/12/28"
       },
       {
@@ -85843,33 +85870,6 @@
         "offer": "",
         "days": "0",
         "time": "2026/10/24"
-      },
-      {
-        "name": "朱先超",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "否",
-        "offer": "",
-        "days": "0",
-        "time": "2026/10/24"
-      },
-      {
-        "name": "吴师文",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "3",
-        "time": "2026/10/24"
-      },
-      {
-        "name": "张晴",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "已接",
-        "days": "2",
-        "time": "2026/10/24"
       }
     ],
     "shigang_note": "来源：sheet153 招聘数据表派生（sheet3「面试+试岗」已从文档移除）",
@@ -88684,9 +88684,9 @@
         },
         {
           "name": "程镜宇",
-          "nick": null,
-          "stage": "试岗",
-          "hire_date": "",
+          "nick": "安生",
+          "stage": "试用期",
+          "hire_date": "2026-12-28",
           "onboard_date": "2026-12-21",
           "status": "在职"
         },
@@ -88700,8 +88700,8 @@
         }
       ],
       "counts": {
-        "试岗": 2,
-        "试用期": 3,
+        "试岗": 1,
+        "试用期": 4,
         "正式员工": 3,
         "其他": 0
       }
@@ -88829,14 +88829,6 @@
           "status": "在职"
         },
         {
-          "name": "杨淑焕01",
-          "nick": "焕子",
-          "stage": "试用期",
-          "hire_date": "2026-12-15",
-          "onboard_date": "2026-12-08",
-          "status": "在职"
-        },
-        {
           "name": "杨艳如",
           "nick": "索小如",
           "stage": "试用期",
@@ -88847,7 +88839,7 @@
       ],
       "counts": {
         "试岗": 0,
-        "试用期": 11,
+        "试用期": 10,
         "正式员工": 6,
         "其他": 0
       }
@@ -113531,9 +113523,9 @@
     "humingce": {
       "total": 1291,
       "by_zaizhi_status": {
-        "优化": 373,
+        "优化": 374,
         "自离": 548,
-        "在职": 370
+        "在职": 369
       },
       "by_yiji": {
         "绒光-Elite事业部": 353,
@@ -113552,11 +113544,11 @@
         "销售部": 2
       },
       "by_stage": {
-        "试用期": 616,
+        "试用期": 617,
         "正式员工": 256,
-        "试岗": 419
+        "试岗": 418
       },
-      "zaizhi_count": 370
+      "zaizhi_count": 369
     },
     "zhuanzheng": {
       "total": 199,
@@ -122304,8 +122296,11 @@
           }
         },
         "2026-12-28": {
-          "net": 0.0,
-          "p": {}
+          "net": -377.0,
+          "p": {
+            "YRKL人体工学椅": -86.0,
+            "YRKL途风300": -291.0
+          }
         }
       },
       "gross_daily": {
@@ -122580,7 +122575,7 @@
         "2026-12-25": 41852.95,
         "2026-12-26": 43233.56,
         "2026-12-27": 59261.36,
-        "2026-12-28": 0.0
+        "2026-12-28": -86.0
       },
       "months": {
         "2026-04": {
@@ -122624,8 +122619,8 @@
           "days": 30
         },
         "2026-12": {
-          "net": 2794919.7800000007,
-          "gross": 1566145.6800000002,
+          "net": 2794542.7800000007,
+          "gross": 1566059.6800000002,
           "days": 28
         }
       },
@@ -122683,7 +122678,7 @@
         "音次元碳素琴弦",
         "音次元调音器"
       ],
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-28",
       "recon_gap_days": 0,
       "recon_sample": {},
       "gross_gap_days": 0,
@@ -127966,7 +127961,7 @@
         "code": "ZHB052",
         "name": "星辰四部",
         "level": "二级机构",
-        "bg": "创新项目部",
+        "bg": "望辰-Crown事业部",
         "nature": "业务",
         "owner": "王雨馨",
         "remark": ""
@@ -128603,8 +128598,8 @@
       {
         "id": 153,
         "name": "招聘数据表",
-        "expected": 5511,
-        "local": 5511,
+        "expected": 5513,
+        "local": 5513,
         "state": "正常",
         "file": "_hr_ziliao153.json",
         "cat": "招聘",
@@ -128865,8 +128860,8 @@
       {
         "id": 228,
         "name": "招聘数据表(2)",
-        "expected": 5511,
-        "local": 5511,
+        "expected": 5513,
+        "local": 5513,
         "state": "正常",
         "file": "_ex_228.json",
         "cat": "招聘",
@@ -128883,12 +128878,12 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-28 17:30:49",
+    "time": "2026-12-28 18:01:09",
     "total": 35,
     "ok": 35,
     "bad": [],
     "bad_names": [],
-    "records_total": 23973,
+    "records_total": 23977,
     "by_cat": {
       "HR流程": 2,
       "产品人员": 2,
@@ -128909,7 +128904,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 510.7,
+      "age_h": 511.2,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -128920,10 +128915,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 245,
-      "fail_streak": 113,
+      "runs": 246,
+      "fail_streak": 114,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（510.7 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（511.2 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -144108,9 +144103,9 @@
         "post": "新媒体编辑",
         "level": "P1-P3",
         "need": 1.0,
-        "interview": 2.0,
-        "offer": 2.0,
-        "arrive": 2.0,
+        "interview": 1.0,
+        "offer": 1.0,
+        "arrive": 1.0,
         "status": "已完成",
         "urgency": "b",
         "import": "一类",
@@ -144119,7 +144114,7 @@
         "deadline": "2026/11/30",
         "salary": "4000-4500",
         "progress": 0.0,
-        "pass": 2.0
+        "pass": 1.0
       },
       {
         "no": "ZH2611046",
@@ -147968,9 +147963,9 @@
         "post": "新媒体编辑",
         "level": "p1-p3",
         "need": 1.0,
-        "interview": 2.0,
-        "offer": 1.0,
-        "arrive": 1.0,
+        "interview": 3.0,
+        "offer": 2.0,
+        "arrive": 2.0,
         "status": "已完成",
         "urgency": "b",
         "import": "一类",
@@ -147979,7 +147974,7 @@
         "deadline": "2026/11/30",
         "salary": "4000-4500",
         "progress": 0.0,
-        "pass": 2.0
+        "pass": 3.0
       },
       {
         "no": "ZH2611218",
@@ -152248,7 +152243,7 @@
         "post": "新媒体编辑",
         "level": "P2-P3",
         "need": 1.0,
-        "interview": 4.0,
+        "interview": 7.0,
         "offer": 1.0,
         "arrive": 1.0,
         "status": "已完成",
@@ -152288,10 +152283,10 @@
         "post": "新媒体编辑组长",
         "level": "M1",
         "need": 1.0,
-        "interview": 0.0,
-        "offer": 0.0,
-        "arrive": 0.0,
-        "status": "",
+        "interview": 1.0,
+        "offer": 1.0,
+        "arrive": 1.0,
+        "status": "已完成",
         "urgency": "b",
         "import": "二类",
         "owner": "",
@@ -152299,7 +152294,7 @@
         "deadline": "2026/12/31",
         "salary": "5000-6000",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       },
       {
         "no": "ZH2612179",
@@ -152308,10 +152303,10 @@
         "post": "新媒体推广主管",
         "level": "M2",
         "need": 1.0,
-        "interview": 0.0,
-        "offer": 0.0,
-        "arrive": 0.0,
-        "status": "",
+        "interview": 1.0,
+        "offer": 1.0,
+        "arrive": 1.0,
+        "status": "已完成",
         "urgency": "b",
         "import": "三类",
         "owner": "",
@@ -152319,19 +152314,19 @@
         "deadline": "2026/12/31",
         "salary": "",
         "progress": 0.0,
-        "pass": 0.0
+        "pass": 1.0
       }
     ],
     "stat": {
       "total": 969,
       "need_total": 969.0,
-      "interview_total": 2317.0,
-      "offer_total": 945.0,
-      "arrive_total": 715.0,
-      "gap": 254.0,
-      "fill_rate": 73.79,
+      "interview_total": 2322.0,
+      "offer_total": 947.0,
+      "arrive_total": 717.0,
+      "gap": 252.0,
+      "fill_rate": 73.99,
       "by_status": {
-        "已完成": 715,
+        "已完成": 717,
         "终止": 162,
         "未完成": 60
       },
@@ -152339,12 +152334,12 @@
         "双启": {
           "cnt": 233,
           "need": 233.0,
-          "arrive": 154.0
+          "arrive": 155.0
         },
         "绒光-Elite事业部": {
           "cnt": 183,
           "need": 183.0,
-          "arrive": 141.0
+          "arrive": 142.0
         },
         "望辰-Crown事业部": {
           "cnt": 166,
@@ -152402,9 +152397,9 @@
   },
   "recruit_funnel": {
     "stat": {
-      "total": 5511,
+      "total": 5513,
       "by_source": {
-        "BOSS": 4964,
+        "BOSS": 4966,
         "(未填)": 289,
         "内推": 118,
         "海鸥": 59,
@@ -152415,9 +152410,9 @@
         "猎聘": 1
       },
       "by_stage": {
-        "其他/未推进": 1824,
+        "其他/未推进": 1823,
         "到岗": 1375,
-        "过初试": 1176,
+        "过初试": 1179,
         "已发offer未到岗": 683,
         "过复试": 453
       },
@@ -152443,7 +152438,7 @@
         "2026年09月": 299,
         "2026年10月": 506,
         "2026年11月": 616,
-        "2026年12月": 337
+        "2026年12月": 339
       },
       "arrive_months": {
         "2025年04月": 36,
@@ -153152,7 +153147,7 @@
         "month": "0"
       }
     ],
-    "src": "招聘数据表（sheet228）共 5511 条候选人记录"
+    "src": "招聘数据表（sheet228）共 5513 条候选人记录"
   },
   "recruit_ledger": {
     "rows": [
@@ -171213,9 +171208,9 @@
   },
   "org_xcheck": {
     "dingtalk_count": 263,
-    "humingce_active_count": 370,
-    "both_count": 247,
-    "dingtalk_only_count": 16,
+    "humingce_active_count": 369,
+    "both_count": 246,
+    "dingtalk_only_count": 17,
     "humingce_only_count": 123,
     "dingtalk_only": [
       "六六",
@@ -171227,6 +171222,7 @@
       "尧婕",
       "张旭辉",
       "李军锋",
+      "杨淑焕01",
       "樊红玉",
       "田荣娴",
       "罗祥磊",
@@ -171609,11 +171605,6 @@
         "humingce_top": "望辰-Crown事业部"
       },
       {
-        "name": "杨淑焕01",
-        "dingtalk_top": "望辰_Crown事业部",
-        "humingce_top": "望辰-Crown事业部"
-      },
-      {
         "name": "杨艳如",
         "dingtalk_top": "望辰_Crown事业部",
         "humingce_top": "望辰-Crown事业部"
@@ -171657,6 +171648,11 @@
         "name": "沈雪妮",
         "dingtalk_top": "绒光_Elite事业部",
         "humingce_top": "绒光-Elite事业部"
+      },
+      {
+        "name": "王乐乐",
+        "dingtalk_top": "渠道运营部",
+        "humingce_top": "绒光-Elite事业部"
       }
     ],
     "dept_mismatch_count": 60,
@@ -171666,7 +171662,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」",
-      "generated_at": "2026-12-28 17:31:54",
+      "generated_at": "2026-12-28 18:02:18",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -175217,7 +175213,7 @@
           "nonreg_headcount": null,
           "nonreg_wage": null,
           "nonreg_cost": null,
-          "net_output": 546088.17,
+          "net_output": 546083.17,
           "cost_ratio": null,
           "wage_ratio": null
         },
@@ -175428,7 +175424,7 @@
       "total_cost": null,
       "wage": null,
       "avg_cost": null,
-      "net_output": 1784025.28,
+      "net_output": 1784020.28,
       "cost_ratio": null,
       "reg_headcount": null,
       "reg_cost": null,
@@ -175561,7 +175557,7 @@
     "note": "八部无人效表数据，人效合计仅含 5 个部门；全部月份平均人效 = Σ净业绩 ÷ Σ实际出勤人次（8月起历史月按钉钉考勤折算，当月为实时核算 MTD）"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-28 17:32:07",
+    "generated_at": "2026-12-28 18:02:30",
     "months": [
       "2026-02",
       "2026-03",
@@ -176522,7 +176518,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-28 17:31:54",
+      "generated_at": "2026-12-28 18:02:18",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -177590,7 +177586,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-28 17:32:07"
+      "generated_at": "2026-12-28 18:02:30"
     },
     "by_dept": {
       "一部": {
@@ -177852,7 +177848,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-28 17:32:07"
+      "generated_at": "2026-12-28 18:02:30"
     },
     "monthly": [
       {
@@ -178157,18 +178153,18 @@
       },
       {
         "month": "2026-12",
-        "interview": 348,
-        "pass1": 249,
-        "pass2": 177,
+        "interview": 350,
+        "pass1": 252,
+        "pass2": 179,
         "trial": 124,
-        "onboard": 60,
+        "onboard": 61,
         "offer": 140,
-        "r1": 71.55,
-        "r2": 71.08,
-        "r3": 70.06,
-        "r4": 48.39,
-        "r_offer": 40.23,
-        "r_all": 17.24
+        "r1": 72.0,
+        "r2": 71.03,
+        "r3": 69.27,
+        "r4": 49.19,
+        "r_offer": 40.0,
+        "r_all": 17.43
       }
     ],
     "weekly": [
@@ -178274,8 +178270,8 @@
       {
         "week": "2026-W53",
         "date": "2026-12-28",
-        "interview": 2,
-        "pass": 1,
+        "interview": 4,
+        "pass": 3,
         "trial": 13,
         "offer": 1,
         "keep": 13
@@ -178327,8 +178323,8 @@
         "pass": 117,
         "offer": 96,
         "onboard": 44,
-        "pass_rate": 74.05,
-        "interview": 158
+        "pass_rate": 73.58,
+        "interview": 159
       },
       {
         "name": "崔彤",
@@ -178982,18 +178978,18 @@
     ],
     "latest": {
       "month": "2026-12",
-      "interview": 348,
-      "pass1": 249,
-      "pass2": 177,
+      "interview": 350,
+      "pass1": 252,
+      "pass2": 179,
       "trial": 124,
-      "onboard": 60,
+      "onboard": 61,
       "offer": 140,
-      "r1": 71.55,
-      "r2": 71.08,
-      "r3": 70.06,
-      "r4": 48.39,
-      "r_offer": 40.23,
-      "r_all": 17.24
+      "r1": 72.0,
+      "r2": 71.03,
+      "r3": 69.27,
+      "r4": 49.19,
+      "r_offer": 40.0,
+      "r_all": 17.43
     }
   },
   "talent_perf": [
