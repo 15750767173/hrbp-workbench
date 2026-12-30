@@ -301,7 +301,7 @@
       ]
     },
     "data_through_day": 29,
-    "generated_at": "2026-12-30 17:23",
+    "generated_at": "2026-12-30 17:31",
     "expect_day": 29,
     "dept_last_day": {
       "一部": 30,
@@ -78570,13 +78570,13 @@
       },
       {
         "name": "黄耀威",
-        "nick": null,
+        "nick": "玛卡",
         "dept1": "创新项目部",
         "dept2": "盛视",
         "dept3": null,
         "status": "在职",
-        "stage": "试岗",
-        "hire_date": "",
+        "stage": "试用期",
+        "hire_date": "2026-12-30",
         "onboard_date": "2026-12-23",
         "leave_date": "",
         "emp_no": "ZH20261223426"
@@ -79063,6 +79063,15 @@
         "post": "新媒体编辑",
         "chushi": "是",
         "fushi": "是",
+        "offer": "",
+        "days": "0",
+        "time": "2026/12/30"
+      },
+      {
+        "name": "李清淼",
+        "post": "新媒体编辑",
+        "chushi": "是",
+        "fushi": "",
         "offer": "",
         "days": "0",
         "time": "2026/12/30"
@@ -86248,15 +86257,6 @@
         "offer": "未接",
         "days": "0",
         "time": "2026/10/26"
-      },
-      {
-        "name": "李艺歌",
-        "post": "新媒体编辑",
-        "chushi": "是",
-        "fushi": "是",
-        "offer": "未接",
-        "days": "0",
-        "time": "2026/10/26"
       }
     ],
     "shigang_note": "来源：sheet153 招聘数据表派生（sheet3「面试+试岗」已从文档移除）",
@@ -90257,16 +90257,16 @@
         },
         {
           "name": "黄耀威",
-          "nick": null,
-          "stage": "试岗",
-          "hire_date": "",
+          "nick": "玛卡",
+          "stage": "试用期",
+          "hire_date": "2026-12-30",
           "onboard_date": "2026-12-23",
           "status": "在职"
         }
       ],
       "counts": {
-        "试岗": 1,
-        "试用期": 8,
+        "试岗": 0,
+        "试用期": 9,
         "正式员工": 0,
         "其他": 0
       }
@@ -113771,9 +113771,9 @@
         "销售部": 2
       },
       "by_stage": {
-        "试用期": 602,
+        "试用期": 603,
         "正式员工": 276,
-        "试岗": 416
+        "试岗": 415
       },
       "zaizhi_count": 359
     },
@@ -129187,7 +129187,7 @@
         "fields": 25
       }
     ],
-    "time": "2026-12-30 17:22:41",
+    "time": "2026-12-30 17:30:34",
     "total": 35,
     "ok": 35,
     "bad": [],
@@ -129213,7 +129213,7 @@
     "full_pull": {
       "ok": false,
       "last_at": "2026-12-07 10:51:05",
-      "age_h": 558.5,
+      "age_h": 558.7,
       "today_count": 0,
       "daily": {
         "2026-12-01": 2,
@@ -129224,10 +129224,10 @@
         "2026-12-06": 2,
         "2026-12-07": 2
       },
-      "runs": 261,
-      "fail_streak": 129,
+      "runs": 262,
+      "fail_streak": 130,
       "gap_h": 8,
-      "note": "最近一次全量 2026-12-07 10:51:05（558.5 小时前）· 今日已完成 0 轮"
+      "note": "最近一次全量 2026-12-07 10:51:05（558.7 小时前）· 今日已完成 0 轮"
     }
   },
   "dingtalk_org": {
@@ -146555,7 +146555,7 @@
         "post": "新媒体编辑",
         "level": "P1",
         "need": 1.0,
-        "interview": 3.0,
+        "interview": 4.0,
         "offer": 2.0,
         "arrive": 1.0,
         "status": "已完成",
@@ -152432,7 +152432,7 @@
     "stat": {
       "total": 969,
       "need_total": 969.0,
-      "interview_total": 2325.0,
+      "interview_total": 2326.0,
       "offer_total": 949.0,
       "arrive_total": 718.0,
       "gap": 251.0,
@@ -152522,9 +152522,9 @@
         "猎聘": 1
       },
       "by_stage": {
-        "其他/未推进": 1845,
+        "其他/未推进": 1844,
         "到岗": 1376,
-        "过初试": 1178,
+        "过初试": 1179,
         "已发offer未到岗": 687,
         "过复试": 454
       },
@@ -152611,7 +152611,7 @@
         "原桠栋": 385,
         "李盼盼": 297,
         "李彦鹏": 283,
-        "张珂": 239,
+        "张珂": 240,
         "高秋慧": 220,
         "康豫盈": 217,
         "晋素敏": 197
@@ -171771,7 +171771,7 @@
     "meta": {
       "source": "薪资分析表 https://www.kdocs.cn/l/cl2TM7jxNsuN",
       "net_source": "净业绩取《众辉-宠物各部门汇总》sheet13「各部门净业绩汇总」",
-      "generated_at": "2026-12-30 17:23:41",
+      "generated_at": "2026-12-30 17:31:17",
       "scope": "仅部门级汇总；不含任何个人薪资明细",
       "show_from": "2026-05",
       "metric_note": {
@@ -175666,7 +175666,7 @@
     "note": "八部无人效表数据，人效合计仅含 5 个部门；全部月份平均人效 = Σ净业绩 ÷ Σ实际出勤人次（8月起历史月按钉钉考勤折算，当月为实时核算 MTD）"
   },
   "profit_monthly": {
-    "generated_at": "2026-12-30 17:23:54",
+    "generated_at": "2026-12-30 17:31:30",
     "months": [
       "2026-02",
       "2026-03",
@@ -175754,16 +175754,16 @@
       "2026-06": {
         "month": "2026-06",
         "dept": "合计",
-        "headcount": 64.0,
+        "headcount": 84.0,
         "net_output": 2770977.6,
         "revenue": 3063925.4099999997,
         "net_profit": 942442.9199999999,
-        "per_head_output": 43296.525,
-        "per_head_profit": 14725.670624999999,
+        "per_head_output": 32987.828571428574,
+        "per_head_profit": 11219.55857142857,
         "net_margin": 30.759329744910467,
-        "mom_headcount": -4.477611940298509,
-        "mom_per_output": -22.229374846829288,
-        "mom_per_profit": -41.100878523302654,
+        "mom_headcount": 25.373134328358216,
+        "mom_per_output": -40.74619035948898,
+        "mom_per_profit": -55.124478874897264,
         "mom_output": -25.711641644732453,
         "mom_profit": -43.73815261927418
       },
@@ -175777,9 +175777,9 @@
         "per_head_output": 33735.55038461538,
         "per_head_profit": 9811.826923076924,
         "net_margin": 32.18296635317435,
-        "mom_headcount": 62.5,
-        "mom_per_output": -22.082544997282394,
-        "mom_per_profit": -33.369235446437095,
+        "mom_headcount": 23.809523809523814,
+        "mom_per_output": 2.2666596910668524,
+        "mom_per_profit": -12.54712152344869,
         "mom_output": 26.61586437941612,
         "mom_profit": 8.274992399539705
       },
@@ -175913,17 +175913,17 @@
         "2026-06": {
           "month": "2026-06",
           "dept": "一部",
-          "headcount": 15.0,
+          "headcount": 18.0,
           "net_output": 1215730.14,
           "revenue": 1311110.64,
           "net_profit": 547537.09,
           "profit_src": "xmt_profit_sheet4",
-          "per_head_output": 81048.67599999999,
-          "per_head_profit": 36502.47266666666,
+          "per_head_output": 67540.56333333332,
+          "per_head_profit": 30418.72722222222,
           "net_margin": 41.76131848033817,
-          "mom_headcount": -6.25,
-          "mom_per_output": -3.0086967870919024,
-          "mom_per_profit": -11.528993443762925
+          "mom_headcount": 12.5,
+          "mom_per_output": -19.173913989243264,
+          "mom_per_profit": -26.27416120313577
         },
         "2026-07": {
           "month": "2026-07",
@@ -175936,9 +175936,9 @@
           "per_head_output": 63473.8552,
           "per_head_profit": 27901.9948,
           "net_margin": 48.663410402199894,
-          "mom_headcount": 66.66666666666667,
-          "mom_per_output": -21.684278716656635,
-          "mom_per_profit": -23.56135691191257
+          "mom_headcount": 38.888888888888886,
+          "mom_per_output": -6.021134459987964,
+          "mom_per_profit": -8.273628294295088
         },
         "2026-08": {
           "month": "2026-08",
@@ -176065,17 +176065,17 @@
         "2026-06": {
           "month": "2026-06",
           "dept": "二部",
-          "headcount": 20.0,
+          "headcount": 22.0,
           "net_output": 795874.37,
           "revenue": 803926.34,
           "net_profit": 180064.34,
           "profit_src": "xmt_profit_sheet4",
-          "per_head_output": 39793.7185,
-          "per_head_profit": 9003.217,
+          "per_head_output": 36176.10772727273,
+          "per_head_profit": 8184.742727272727,
           "net_margin": 22.398114235192246,
-          "mom_headcount": -13.043478260869568,
-          "mom_per_output": -35.94048701047847,
-          "mom_per_profit": -64.09524029482637
+          "mom_headcount": -4.347826086956519,
+          "mom_per_output": -41.764079100434984,
+          "mom_per_profit": -67.35930935893306
         },
         "2026-07": {
           "month": "2026-07",
@@ -176088,9 +176088,9 @@
           "per_head_output": 33698.78214285714,
           "per_head_profit": 5759.061785714286,
           "net_margin": 21.335189158571648,
-          "mom_headcount": 39.99999999999999,
-          "mom_per_output": -15.316327769526893,
-          "mom_per_profit": -36.033289148597824
+          "mom_headcount": 27.27272727272727,
+          "mom_per_output": -6.847960546479581,
+          "mom_per_profit": -29.636618063457597
         },
         "2026-08": {
           "month": "2026-08",
@@ -176217,17 +176217,17 @@
         "2026-06": {
           "month": "2026-06",
           "dept": "三部",
-          "headcount": 10.0,
+          "headcount": 15.0,
           "net_output": 137847.55,
           "revenue": 227083.27,
           "net_profit": 89818.2,
           "profit_src": "xmt_profit_sheet4",
-          "per_head_output": 13784.755,
-          "per_head_profit": 8981.82,
+          "per_head_output": 9189.836666666666,
+          "per_head_profit": 5987.88,
           "net_margin": 39.552979838629234,
-          "mom_headcount": -9.090909090909093,
+          "mom_headcount": 36.36363636363635,
           "mom_per_output": null,
-          "mom_per_profit": -11.00394555099986
+          "mom_per_profit": -40.66929703399991
         },
         "2026-07": {
           "month": "2026-07",
@@ -176240,9 +176240,9 @@
           "per_head_output": 10973.73625,
           "per_head_profit": 2604.073125,
           "net_margin": 20.609034679029627,
-          "mom_headcount": 60.00000000000001,
-          "mom_per_output": -20.3922285887562,
-          "mom_per_profit": -71.00728889022491
+          "mom_headcount": 6.666666666666665,
+          "mom_per_output": 19.411657116865698,
+          "mom_per_profit": -56.510933335337384
         },
         "2026-08": {
           "month": "2026-08",
@@ -176369,17 +176369,17 @@
         "2026-06": {
           "month": "2026-06",
           "dept": "六部",
-          "headcount": 12.0,
+          "headcount": 15.0,
           "net_output": 353039.45,
           "revenue": 414917.71,
           "net_profit": 92442.69,
           "profit_src": "xmt_profit_sheet4",
-          "per_head_output": 29419.954166666666,
-          "per_head_profit": 7703.5575,
+          "per_head_output": 23535.963333333333,
+          "per_head_profit": 6162.8460000000005,
           "net_margin": 22.27976482372854,
-          "mom_headcount": 19.999999999999996,
-          "mom_per_output": -49.193503170978516,
-          "mom_per_profit": -64.69658167757328
+          "mom_headcount": 50.0,
+          "mom_per_output": -59.35480253678281,
+          "mom_per_profit": -71.75726534205863
         },
         "2026-07": {
           "month": "2026-07",
@@ -176392,9 +176392,9 @@
           "per_head_output": 30662.869411764706,
           "per_head_profit": 5679.324705882354,
           "net_margin": 18.980227744992888,
-          "mom_headcount": 41.66666666666667,
-          "mom_per_output": 4.224735490942022,
-          "mom_per_profit": -26.276597456663964
+          "mom_headcount": 13.33333333333333,
+          "mom_per_output": 30.280919363677516,
+          "mom_per_profit": -7.8457468208299685
         },
         "2026-08": {
           "month": "2026-08",
@@ -176521,17 +176521,17 @@
         "2026-06": {
           "month": "2026-06",
           "dept": "七部",
-          "headcount": 7.0,
+          "headcount": 14.0,
           "net_output": 268486.09,
           "revenue": 306887.45,
           "net_profit": 32580.6,
           "profit_src": "xmt_profit_sheet4",
-          "per_head_output": 38355.15571428572,
-          "per_head_profit": 4654.371428571429,
+          "per_head_output": 19177.57785714286,
+          "per_head_profit": 2327.1857142857143,
           "net_margin": 10.616465417533364,
-          "mom_headcount": 0.0,
-          "mom_per_output": -30.300840532340167,
-          "mom_per_profit": -70.10840046739398
+          "mom_headcount": 100.0,
+          "mom_per_output": -65.15042026617009,
+          "mom_per_profit": -85.05420023369699
         },
         "2026-07": {
           "month": "2026-07",
@@ -176544,9 +176544,9 @@
           "per_head_output": 15624.244444444446,
           "per_head_profit": 1300.706111111111,
           "net_margin": 8.650964526319923,
-          "mom_headcount": 157.14285714285717,
-          "mom_per_output": -59.26429145319554,
-          "mom_per_profit": -72.05409729170802
+          "mom_headcount": 28.57142857142858,
+          "mom_per_output": -18.52858290639109,
+          "mom_per_profit": -44.10819458341604
         },
         "2026-08": {
           "month": "2026-08",
@@ -176627,7 +176627,7 @@
     "meta": {
       "source": "《宠物种草经营计划表》https://www.kdocs.cn/l/cechWAfs4BoY",
       "source_sheets": "sheet9 部门一级科目 / sheet10 部门二级科目 / sheet7 偏差度",
-      "generated_at": "2026-12-30 17:23:41",
+      "generated_at": "2026-12-30 17:31:17",
       "scope": "仅部门级与科目级汇总；不含任何个人金额",
       "caliber_note": {
         "revenue": "财务确认的主营业务收入；与工作台「净业绩」同源但确认口径略严（实测 2026-10 各部门差 +0.9%~+6.3%），两者不可互相替换、不并入四源门禁",
@@ -177695,7 +177695,7 @@
       "scope_note": "仅取项目为「宠物种草－宠物中心 / 宠元气友」的行；源表为全公司口径（10 个一级架构），全量计入会把中心满编率稀释成全公司数。",
       "dimension_note": "此为组织岗位编制（Q3应编 vs 现存），与同页签「潜力/核心人才编制」（人才梯队储备）是不同维度，不可相加。",
       "formula": "满编率 = 现存 ÷ Q3编制；差额 = 现存 − Q3编制（负=缺编，正=超编）",
-      "generated_at": "2026-12-30 17:23:54"
+      "generated_at": "2026-12-30 17:31:30"
     },
     "by_dept": {
       "一部": {
@@ -177955,7 +177955,7 @@
         "招聘进度表自 2026-07 起停更，仅留档不呈现。",
         "与既有「招聘漏斗 / 需求台账」互补：那两块是候选人明细与需求审批，本块是过程效率。"
       ],
-      "generated_at": "2026-12-30 17:23:54"
+      "generated_at": "2026-12-30 17:31:30"
     },
     "monthly": [
       {
@@ -178261,17 +178261,17 @@
       {
         "month": "2026-12",
         "interview": 373,
-        "pass1": 257,
-        "pass2": 183,
+        "pass1": 258,
+        "pass2": 184,
         "trial": 125,
-        "onboard": 66,
+        "onboard": 67,
         "offer": 145,
-        "r1": 68.9,
-        "r2": 71.21,
-        "r3": 68.31,
-        "r4": 52.8,
+        "r1": 69.17,
+        "r2": 71.32,
+        "r3": 67.93,
+        "r4": 53.6,
         "r_offer": 38.87,
-        "r_all": 17.69
+        "r_all": 17.96
       }
     ],
     "weekly": [
@@ -178378,7 +178378,7 @@
         "week": "2026-W53",
         "date": "2026-12-28",
         "interview": 16,
-        "pass": 9,
+        "pass": 10,
         "trial": 14,
         "offer": 6,
         "keep": 12
@@ -178405,7 +178405,7 @@
         "name": "高营",
         "pass": 183,
         "offer": 140,
-        "onboard": 51,
+        "onboard": 52,
         "pass_rate": 64.44,
         "interview": 284
       },
@@ -179086,17 +179086,17 @@
     "latest": {
       "month": "2026-12",
       "interview": 373,
-      "pass1": 257,
-      "pass2": 183,
+      "pass1": 258,
+      "pass2": 184,
       "trial": 125,
-      "onboard": 66,
+      "onboard": 67,
       "offer": 145,
-      "r1": 68.9,
-      "r2": 71.21,
-      "r3": 68.31,
-      "r4": 52.8,
+      "r1": 69.17,
+      "r2": 71.32,
+      "r3": 67.93,
+      "r4": 53.6,
       "r_offer": 38.87,
-      "r_all": 17.69
+      "r_all": 17.96
     }
   },
   "talent_perf": [
